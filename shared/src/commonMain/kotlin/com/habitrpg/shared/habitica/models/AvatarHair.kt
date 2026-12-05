@@ -1,0 +1,12 @@
+package com.habitrpg.shared.habitica.models
+
+interface AvatarHair {
+    var mustache: Int
+    var beard: Int
+    var bangs: Int
+    var base: Int
+    var flower: Int
+    var color: String?
+
+    fun isAvailable(hairId: Int): Boolean = hairId > 0
+}

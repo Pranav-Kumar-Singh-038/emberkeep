@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <bool name="edge_to_edge">false</bool>
+
+    <string-array name="repeatables_frequencies">
+        <item>@string/repeatables_frequency_daily</item>
+        <item>@string/repeatables_frequency_weekly</item>
+        <item>@string/repeatables_frequency_monthly</item>
+        <item>@string/repeatables_frequency_yearly</item>
+    </string-array>
+
+    <string-array name="weekdays">
+        <item>@string/monday</item>
+        <item>@string/tuesday</item>
+        <item>@string/wednesday</item>
+        <item>@string/thursday</item>
+        <item>@string/friday</item>
+        <item>@string/saturday</item>
+        <item>@string/sunday</item>
+    </string-array>
+
+    <string-array name="weekdayValues">
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>1</item>
+    </string-array>
+
+    <string-array name="cds_labels">
+        <item>Default (12:00 AM)</item>
+        <item>+1 Hour (01:00 AM)</item>
+        <item>+2 Hours (02:00 AM)</item>
+        <item>+3 Hours (03:00 AM)</item>
+        <item>+4 Hours (04:00 AM)</item>
+        <item>+5 Hours (05:00 AM)</item>
+        <item>+6 Hours (06:00 AM)</item>
+        <item>+7 Hours (07:00 AM)</item>
+        <item>+8 Hours (08:00 AM)</item>
+        <item>+9 Hours (09:00 AM)</item>
+        <item>+10 Hours (10:00 AM)</item>
+        <item>+11 Hours (11:00 AM)</item>
+        <item>+12 Hours (12:00 PM)</item>
+
+    </string-array>
+
+    <string-array name="cds_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+    </string-array>
+
+    <string-array name="avatar_sizes">
+        <item>@string/avatar_size_slim</item>
+        <item>@string/avatar_size_broad</item>
+    </string-array>
+
+    <string-array name="TaskDisplayTypes">
+        <item>Standard</item>
+        <item>Compact</item>
+        <item>Minimal</item>
+    </string-array>
+
+    <string-array name="TaskDisplayValues">
+        <item>standard</item>
+        <item>compact</item>
+        <item>minimal</item>
+    </string-array>
+
+    <string-array name="Language">
+        <item>English</item>
+        <item>Български</item>
+        <item>Deutsch</item>
+        <item>British English</item>
+        <item>Español</item>
+        <item>Français</item>
+        <item>עברית</item>
+        <item>Hrvatski</item>
+        <item>Magyar</item>
+        <item>Bahasa Indonesia</item>
+        <item>Italiano</item>
+        <item>日本語</item>
+        <item>Nederlands</item>
+        <item>Polski</item>
+        <item>Português</item>
+        <item>Português Brasileiro</item>
+        <item>Русский</item>
+        <item>Українська</item>
+        <item>Türk</item>
+        <item>中文（简体）</item>
+        <item>中文（正體）</item>
+        <item>한국어</item>
+    </string-array>
+
+    <string-array name="LanguageValues">
+        <item>en</item>
+        <item>bg</item>
+        <item>de</item>
+        <item>en_GB</item>
+        <item>es</item>
+        <item>fr</item>
+        <item>iw</item>
+        <item>hr</item>
+        <item>hu</item>
+        <item>in</item>
+        <item>it</item>
+        <item>ja</item>
+        <item>nl</item>
+        <item>pl</item>
+        <item>pt</item>
+        <item>pt_BR</item>
+        <item>ru</item>
+        <item>uk</item>
+        <item>tr</item>
+        <item>zh</item>
+        <item>zh_TW</item>
+        <item>ko</item>
+    </string-array>
+
+
+    <string-array name="AudioThemes">
+        <item>Off</item>
+        <item>Daniel the Bard</item>
+        <item>Watts\' Theme</item>
+        <item>Gokul Theme</item>
+        <item>LuneFox\'s Theme</item>
+        <item>Rosstavo\'s Theme</item>
+        <item>Dewin\'s Theme</item>
+        <item>Airu\'s Theme</item>
+        <item>Beatscribe\'s NES Theme</item>
+        <item>Arashi\'s Theme</item>
+        <item>Triumph Theme</item>
+        <item>Lunasol Theme</item>
+        <item>SpacePenguin\'s Theme</item>
+        <item>MAFL Theme</item>
+        <item>Pizilden\'s Theme</item>
+        <item>Farvoid Theme</item>
+    </string-array>
+
+    <string-array name="AudioValues">
+        <item>off</item>
+        <item>danielTheBard</item>
+        <item>wattsTheme</item>
+        <item>gokulTheme</item>
+        <item>luneFoxTheme</item>
+        <item>rosstavoTheme</item>
+        <item>dewinTheme</item>
+        <item>airuTheme</item>
+        <item>beatscribeNesTheme</item>
+        <item>arashiTheme</item>
+        <item>triumphTheme</item>
+        <item>lunasolTheme</item>
+        <item>spacePenguinTheme</item>
+        <item>maflTheme</item>
+        <item>pizildenTheme</item>
+        <item>farvoidTheme</item>
+    </string-array>
+
+
+    <string-array name="AppThemes">
+        <item>Default</item>
+        <item>Maroon</item>
+        <item>Red</item>
+        <item>Orange</item>
+        <item>Green</item>
+        <item>Teal</item>
+        <item>Blue</item>
+    </string-array>
+
+    <string-array name="AppThemeValues">
+        <item>purple</item>
+        <item>maroon</item>
+        <item>red</item>
+        <item>orange</item>
+        <item>green</item>
+        <item>teal</item>
+        <item>blue</item>
+    </string-array>
+
+    <string-array name="AppThemeModes">
+        <item>Follow System</item>
+        <item>Always Light</item>
+        <item>Always Dark</item>
+    </string-array>
+
+    <string-array name="AppThemeModeValues">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+    </string-array>
+
+
+    <string-array name="launch_screen_types">
+        <item>@string/habits</item>
+        <item>@string/dailies</item>
+        <item>@string/todos</item>
+        <item>@string/rewards</item>
+        <item>@string/party</item>
+    </string-array>
+
+    <string-array name="launch_screen_values">
+        <item>/user/tasks/habits</item>
+        <item>/user/tasks/dailies</item>
+        <item>/user/tasks/todos</item>
+        <item>/user/tasks/rewards</item>
+        <item>/party</item>
+    </string-array>
+
+    <string-array name="server_urls">
+        <item>https://habitica.com</item>
+        <item>https://staging.habitica.com</item>
+        <item>https://bat.habitica.com</item>
+        <item>https://frog.habitica.com</item>
+        <item>https://llama.habitica.com</item>
+        <item>https://monkey.habitica.com</item>
+        <item>https://seal.habitica.com</item>
+        <item>https://shrimp.habitica.com</item>
+        <item>https://starfish.habitica.com</item>
+        <item>https://turtle.habitica.com</item>
+    </string-array>
+
+    <string-array name="active_promo_keys">
+        <item />
+        <item>spring_extra_gems</item>
+        <item>summer_extra_gems</item>
+        <item>fall_extra_gems</item>
+        <item>spooky_extra_gems</item>
+        <item>winter_extra_gems</item>
+        <item>flash_extra_gems</item>
+        <item>g1g1</item>
+    </string-array>
+
+    <string-array name="active_promo">
+        <item>None (Follow Server)</item>
+        <item>Spring Extra Gems</item>
+        <item>Summer Extra Gems</item>
+        <item>Fall Extra Gems</item>
+        <item>Spooky Extra Gems</item>
+        <item>Winter Extra Gems</item>
+        <item>Flash Extra Gems</item>
+        <item>Gift One Get One</item>
+    </string-array>
+
+    <string-array name="task_list_modes">
+        <item>@string/standard</item>
+        <item>@string/compact</item>
+        <item>@string/minimal</item>
+    </string-array>
+
+    <string-array name="task_list_modes_values">
+        <item>standard</item>
+        <item>compact</item>
+        <item>minimal</item>
+    </string-array>
+
+    <string-array name="challenge_category_values">
+        <item>habitica_official</item>
+        <item>academics</item>
+        <item>advocacy_causes</item>
+        <item>creativity</item>
+        <item>entertainment</item>
+        <item>finance</item>
+        <item>health_fitness</item>
+        <item>hobbies_occupations</item>
+        <item>location_based</item>
+        <item>mental_health</item>
+        <item>getting_organized</item>
+        <item>self_improvement</item>
+        <item>spirituality</item>
+        <item>time_management</item>
+    </string-array>
+
+    <string-array name="challenge_category_labels">
+        <item>@string/habitica_official</item>
+        <item>@string/academics</item>
+        <item>@string/advocacy_causes</item>
+        <item>@string/creativity</item>
+        <item>@string/entertainment</item>
+        <item>@string/finance</item>
+        <item>@string/health_fitness</item>
+        <item>@string/hobbies_occupations</item>
+        <item>@string/location_based</item>
+        <item>@string/mental_health</item>
+        <item>@string/getting_organized</item>
+        <item>@string/self_improvement</item>
+        <item>@string/spirituality</item>
+        <item>@string/time_management</item>
+    </string-array>
+</resources>

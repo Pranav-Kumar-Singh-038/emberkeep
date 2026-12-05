@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:id="@+id/subscriptionDetails"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        tools:background="@color/content_background"
+        android:paddingBottom="16dp">
+
+    <ImageView
+        android:id="@+id/heart_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal" />
+    <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+        android:text="@string/thanks_for_subscribing"
+        android:textColor="@color/white"
+        android:textSize="17sp"
+            android:gravity="center_horizontal"
+        android:fontFamily="@string/font_family_medium"
+            android:layout_marginBottom="14dp"/>
+
+    <com.google.android.material.card.MaterialCardView
+            android:id="@+id/subscription_credit_card"
+            android:layout_width="match_parent"
+            android:layout_height="75dp"
+            android:layout_marginBottom="8dp"
+            app:cardBackgroundColor="@color/transparent"
+            app:cardCornerRadius="8dp"
+            app:strokeColor="@color/green_100"
+            app:strokeWidth="3dp">
+
+        <TextView
+                android:id="@+id/subscription_credit_text_view"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:textSize="15sp"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="4dp"
+                android:text="@string/subscription_credit_canceling"
+                android:textColor="@color/green_500" />
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <LinearLayout
+        style="@style/subscriptionBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+            <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                <TextView
+                        style="@style/subscriptionBoxText.Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/subscription" />
+                <TextView
+                        android:id="@+id/subscriptionDurationTextView"
+                        style="@style/subscriptionBoxText.Subtitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        tools:text="Recurring every 3 months" />
+                <TextView
+                    android:id="@+id/subscriptionChangeNotif"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/plan_changing_next_renewal"
+                    style="@style/subscriptionBoxText.Subtitle"
+                    android:visibility="gone"
+                    android:textColor="@color/text_yellow"/>
+            </LinearLayout>
+            <TextView
+                    android:id="@+id/subscriptionStatusActive"
+                    style="@style/Pill.Selected.Green"
+                    android:background="@drawable/pill_bg_green_10"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/active" />
+            <TextView
+                    android:id="@+id/subscriptionStatusNotRecurring"
+                    style="@style/Pill.Selected.Yellow.Bright"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/gifted"
+                    android:visibility="gone" />
+            <TextView
+                    android:id="@+id/subscriptionStatusInactive"
+                    style="@style/Pill.Selected.Red"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/inactive"
+                    android:visibility="gone" />
+            <TextView
+                    android:id="@+id/subscriptionStatusCancelled"
+                    style="@style/Pill.Selected.Red"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/cancelled"
+                    android:visibility="gone" />
+            <TextView
+                    android:id="@+id/subscription_status_group_plan"
+                    style="@style/Pill.Selected"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/group_plan"
+                    android:visibility="gone" />
+        </LinearLayout>
+        <Button
+            android:id="@+id/update_subscription_button"
+            style="@style/HabiticaButton.Yellow"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:textColor="@color/brand_100"
+            android:layout_marginTop="@dimen/spacing_medium" />
+    </LinearLayout>
+
+    <LinearLayout
+            android:id="@+id/payment_processor_wrapper"
+            style="@style/subscriptionBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+        <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+            <TextView
+                    style="@style/subscriptionBoxText.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/payment_method" />
+
+            <TextView
+                    android:id="@+id/subscription_payment_method_textview"
+                    style="@style/subscriptionBoxText.Subtitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="Recurring every 3 months" />
+        </LinearLayout>
+
+        <ImageView
+                android:id="@+id/paymentProcessorImageView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical" />
+    </LinearLayout>
+
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+        <View
+                android:id="@+id/divider"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:visibility="invisible" />
+
+        <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:baselineAligned="false">
+
+            <LinearLayout
+                    android:id="@+id/months_subscribed_layout"
+                    style="@style/subscriptionBox"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="fill_parent"
+                    android:orientation="vertical"
+                    android:layout_marginEnd="@dimen/spacing_medium"
+                    android:gravity="center">
+
+                <TextView
+                        android:id="@+id/monthsSubscribedTextView"
+                        style="@style/subscriptionBoxCompactNumber"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:drawableStartCompat="@drawable/calendar_ic"
+                        android:layout_marginBottom="2dp"
+                        android:drawablePadding="@dimen/spacing_small"
+                        android:gravity="center"
+                        tools:text="2" />
+
+                <TextView
+                        style="@style/subscriptionBoxCompactText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/months_subscribed"
+                        android:gravity="center" />
+            </LinearLayout>
+
+            <LinearLayout
+                    style="@style/subscriptionBox"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="fill_parent"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                <TextView
+                        android:id="@+id/gemCapTextView"
+                        style="@style/subscriptionBoxCompactNumber"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:drawableStartCompat="@drawable/gem_ic"
+                        android:drawablePadding="@dimen/spacing_small"
+                        android:gravity="center"
+                        android:layout_marginBottom="2dp"
+                        tools:text="2" />
+
+                <TextView
+                        style="@style/subscriptionBoxCompactText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/monthly_gem_cap"
+                        android:gravity="center" />
+            </LinearLayout>
+        </LinearLayout>
+
+
+        <RelativeLayout
+                android:id="@+id/next_hourglass_container"
+                style="@style/subscriptionBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+            <ImageView
+                    android:layout_width="53dp"
+                    android:layout_height="53dp"
+                    android:layout_centerVertical="true"
+                    android:scaleType="center"
+                    android:src="@drawable/hourglass_fancy_left" />
+
+            <ImageView
+                    android:layout_width="53dp"
+                    android:layout_height="53dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:scaleType="center"
+                    android:src="@drawable/hourglass_fancy_right" />
+
+            <TextView
+                    android:id="@+id/next_hourglass_textview"
+                    style="@style/subscriptionBoxCompactTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginHorizontal="64dp"
+                    tools:text="4" />
+
+            <TextView
+                    android:id="@+id/next_hourglass_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/next_hourglass_textview"
+                    android:layout_centerHorizontal="true"
+                    android:text="@string/next_hourglass"
+                    android:gravity="center"
+                    style="@style/subscriptionBoxCompactText"
+                    android:layout_marginHorizontal="64dp"
+                    android:textColor="@color/white" />
+
+            <TextView
+                    android:id="@+id/resubscribe_for_hourglasses_label"
+                    style="@style/subscriptionBoxCompactText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:layout_marginHorizontal="64dp"
+                    android:text="@string/resubscribe_for_hourglasses"
+                    android:gravity="center"
+                    android:visibility="gone"/>
+        </RelativeLayout>
+
+    </LinearLayout>
+
+    <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:fontFamily="sans-serif"
+            android:gravity="center"
+            android:paddingStart="30dp"
+            android:paddingEnd="30dp"
+            android:visibility="gone"
+            android:text="@string/subscribers_mythic_hourglasses" />
+
+    <LinearLayout
+            android:id="@+id/change_subscription_wrapper"
+            style="@style/subscriptionBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+        <TextView
+                android:id="@+id/change_subscription_title"
+                style="@style/subscriptionBoxText.Title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/cancel_subscription" />
+
+        <TextView
+                android:id="@+id/change_subscription_description"
+                style="@style/subscriptionBoxText.Subtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:lineHeight="20sp"
+                android:text="@string/cancel_subscription_notgoogle_description" />
+
+        <Button
+                android:id="@+id/change_subscription_button"
+                style="@style/HabiticaButton.Yellow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:textColor="@color/brand_100"
+                android:layout_marginTop="@dimen/spacing_medium" />
+    </LinearLayout>
+
+    <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/subscription_details_footer"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:textStyle="italic"
+            android:lineHeight="18sp"
+            android:layout_marginTop="4dp"
+            android:layout_marginHorizontal="16dp"
+            android:gravity="center" />
+</LinearLayout>
