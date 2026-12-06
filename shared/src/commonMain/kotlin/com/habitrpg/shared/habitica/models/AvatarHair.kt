@@ -1,4 +1,4 @@
-package com.habitrpg.shared.habitica.models
+package com.habitrpg.shared.emberkeep.models
 
 interface AvatarHair {
     var mustache: Int

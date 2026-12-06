@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.ui.activities
+package com.habitrpg.wearos.emberkeep.ui.activities
 
 import android.content.Intent
 import android.os.Bundle
@@ -7,13 +7,13 @@ import androidx.activity.viewModels
 import androidx.core.view.isVisible
 import androidx.lifecycle.Observer
 import androidx.lifecycle.lifecycleScope
-import com.habitrpg.android.habitica.R
-import com.habitrpg.android.habitica.databinding.ActivityRyaBinding
-import com.habitrpg.android.habitica.databinding.RowDailyBinding
-import com.habitrpg.common.habitica.helpers.DeviceCommunication
-import com.habitrpg.wearos.habitica.models.tasks.Task
-import com.habitrpg.wearos.habitica.ui.viewHolders.tasks.DailyViewHolder
-import com.habitrpg.wearos.habitica.ui.viewmodels.RYAViewModel
+import com.habitrpg.android.emberkeep.R
+import com.habitrpg.android.emberkeep.databinding.ActivityRyaBinding
+import com.habitrpg.android.emberkeep.databinding.RowDailyBinding
+import com.habitrpg.common.emberkeep.helpers.DeviceCommunication
+import com.habitrpg.wearos.emberkeep.models.tasks.Task
+import com.habitrpg.wearos.emberkeep.ui.viewHolders.tasks.DailyViewHolder
+import com.habitrpg.wearos.emberkeep.ui.viewmodels.RYAViewModel
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch

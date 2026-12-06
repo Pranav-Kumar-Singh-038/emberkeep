@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica
+package com.habitrpg.wearos.emberkeep
 
 import androidx.arch.core.executor.ArchTaskExecutor
 import androidx.arch.core.executor.TaskExecutor

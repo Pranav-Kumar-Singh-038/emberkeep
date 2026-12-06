@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.ui.activities
+package com.habitrpg.wearos.emberkeep.ui.activities
 
 import android.app.Dialog
 import android.content.Intent
@@ -9,13 +9,13 @@ import androidx.credentials.ClearCredentialStateRequest
 import androidx.credentials.CredentialManager
 import androidx.lifecycle.lifecycleScope
 import androidx.wear.widget.WearableLinearLayoutManager
-import com.habitrpg.android.habitica.R
-import com.habitrpg.android.habitica.databinding.ActivitySettingsBinding
-import com.habitrpg.wearos.habitica.ui.adapters.SettingsAdapter
-import com.habitrpg.wearos.habitica.ui.adapters.SettingsItem
-import com.habitrpg.wearos.habitica.ui.viewmodels.SettingsViewModel
-import com.habitrpg.wearos.habitica.ui.views.TextActionChipView
-import com.habitrpg.wearos.habitica.util.HabiticaScrollingLayoutCallback
+import com.habitrpg.android.emberkeep.R
+import com.habitrpg.android.emberkeep.databinding.ActivitySettingsBinding
+import com.habitrpg.wearos.emberkeep.ui.adapters.SettingsAdapter
+import com.habitrpg.wearos.emberkeep.ui.adapters.SettingsItem
+import com.habitrpg.wearos.emberkeep.ui.viewmodels.SettingsViewModel
+import com.habitrpg.wearos.emberkeep.ui.views.TextActionChipView
+import com.habitrpg.wearos.emberkeep.util.emberkeepScrollingLayoutCallback
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.launch
 
@@ -29,7 +29,7 @@ class SettingsActivity : BaseActivity<ActivitySettingsBinding, SettingsViewModel
         super.onCreate(savedInstanceState)
         binding.recyclerView.apply {
             layoutManager =
-                WearableLinearLayoutManager(this@SettingsActivity, HabiticaScrollingLayoutCallback())
+                WearableLinearLayoutManager(this@SettingsActivity, emberkeepScrollingLayoutCallback())
             adapter = this@SettingsActivity.adapter
         }
 

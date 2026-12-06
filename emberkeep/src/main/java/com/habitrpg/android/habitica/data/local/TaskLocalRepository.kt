@@ -1,0 +1,76 @@
+package com.habitrpg.android.emberkeep.data.local
+
+import com.habitrpg.android.emberkeep.models.tasks.Task
+import com.habitrpg.android.emberkeep.models.tasks.TaskList
+import com.habitrpg.android.emberkeep.models.user.User
+import com.habitrpg.shared.emberkeep.models.responses.TaskDirectionData
+import com.habitrpg.shared.emberkeep.models.tasks.TaskType
+import com.habitrpg.shared.emberkeep.models.tasks.TasksOrder
+import kotlinx.coroutines.flow.Flow
+
+interface TaskLocalRepository : BaseLocalRepository {
+    fun getTasks(
+        taskType: TaskType,
+        userID: String,
+        includedGroupIDs: Array<String>,
+    ): Flow<List<Task>>
+
+    fun getTasks(userId: String): Flow<List<Task>>
+
+    fun saveTasks(
+        ownerID: String,
+        tasksOrder: TasksOrder,
+        tasks: TaskList,
+    )
+
+    fun deleteTask(taskID: String)
+
+    fun getTask(taskId: String): Flow<Task>
+
+    fun getTaskCopy(taskId: String): Flow<Task>
+
+    fun markTaskCompleted(
+        taskId: String,
+        isCompleted: Boolean,
+    )
+
+    fun swapTaskPosition(
+        firstPosition: Int,
+        secondPosition: Int,
+    )
+
+    fun getTaskAtPosition(
+        taskType: String,
+        position: Int,
+    ): Flow<Task>
+
+    fun updateIsdue(daily: TaskList): TaskList
+
+    fun updateTaskPositions(taskOrder: List<String>)
+
+    fun saveCompletedTodos(
+        userId: String,
+        tasks: MutableCollection<Task>,
+    )
+
+    fun getErroredTasks(userID: String): Flow<List<Task>>
+
+    fun clearStaleSavingFlags()
+
+    fun getUser(userID: String): Flow<User>
+
+    fun getTasksForChallenge(
+        challengeID: String?,
+        userID: String?,
+    ): Flow<List<Task>>
+
+    fun getTasksWithTaskId(taskId: String): List<Task>
+
+    fun handleTaskResponse(
+        user: User,
+        res: TaskDirectionData,
+        task: Task,
+        up: Boolean,
+        localDelta: Float,
+    )
+}

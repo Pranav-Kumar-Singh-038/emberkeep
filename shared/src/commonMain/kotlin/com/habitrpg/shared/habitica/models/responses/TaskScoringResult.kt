@@ -1,9 +1,9 @@
-package com.habitrpg.shared.habitica.models.responses
+package com.habitrpg.shared.emberkeep.models.responses
 
-import com.habitrpg.shared.habitica.HParcel
-import com.habitrpg.shared.habitica.HParcelable
-import com.habitrpg.shared.habitica.getClassLoader
-import com.habitrpg.shared.habitica.models.AvatarStats
+import com.habitrpg.shared.emberkeep.HParcel
+import com.habitrpg.shared.emberkeep.HParcelable
+import com.habitrpg.shared.emberkeep.getClassLoader
+import com.habitrpg.shared.emberkeep.models.AvatarStats
 import kotlin.jvm.JvmField
 
 data class TaskScoringResult(

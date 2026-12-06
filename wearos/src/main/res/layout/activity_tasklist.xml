@@ -3,21 +3,21 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     xmlns:app="http://schemas.android.com/apk/res-auto">
-    <com.habitrpg.wearos.habitica.ui.views.HabiticaRecyclerView
+    <com.habitrpg.wearos.emberkeep.ui.views.emberkeepRecyclerView
         android:id="@+id/recycler_view"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:scrollbars="vertical" />
-    <com.habitrpg.wearos.habitica.ui.views.AddTaskButton
+    <com.habitrpg.wearos.emberkeep.ui.views.AddTaskButton
         android:id="@+id/add_task_button"
         android:layout_width="match_parent"
         android:layout_height="39dp"
         android:layout_gravity="center|bottom"
-        app:layout_behavior="com.habitrpg.wearos.habitica.util.ScrollAwayBehavior"/>
-    <com.habitrpg.wearos.habitica.ui.views.TimeText
+        app:layout_behavior="com.habitrpg.wearos.emberkeep.util.ScrollAwayBehavior"/>
+    <com.habitrpg.wearos.emberkeep.ui.views.TimeText
         android:id="@+id/timeText"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:titleTextColor="@color/text_primary"
-        app:layout_behavior="com.habitrpg.wearos.habitica.util.TopScrollAwayBehavior" />
+        app:layout_behavior="com.habitrpg.wearos.emberkeep.util.TopScrollAwayBehavior" />
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

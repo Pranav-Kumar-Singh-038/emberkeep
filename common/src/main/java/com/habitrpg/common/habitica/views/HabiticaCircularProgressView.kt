@@ -1,4 +1,4 @@
-package com.habitrpg.common.habitica.views
+package com.habitrpg.common.emberkeep.views
 
 import androidx.compose.animation.core.CubicBezierEasing
 import androidx.compose.animation.core.animateFloat
@@ -28,10 +28,10 @@ import androidx.compose.ui.res.colorResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import com.habitrpg.common.habitica.R
+import com.habitrpg.common.emberkeep.R
 
 @Composable
-fun HabiticaCircularProgressView(
+fun emberkeepCircularProgressView(
     modifier: Modifier = Modifier,
     partialDisplay: Float = 1f,
     animate: Boolean = true,
@@ -105,9 +105,9 @@ private fun Preview() {
         verticalArrangement = Arrangement.spacedBy(8.dp),
         modifier = Modifier.background(MaterialTheme.colorScheme.surface),
     ) {
-        HabiticaCircularProgressView()
-        HabiticaCircularProgressView(indicatorSize = 40.dp, strokeWidth = 5.dp)
-        HabiticaCircularProgressView(partialDisplay = 0.3f, indicatorSize = 32.dp, strokeWidth = 4.dp)
-        HabiticaCircularProgressView(partialDisplay = 0.91f, indicatorSize = 32.dp, strokeWidth = 4.dp)
+        emberkeepCircularProgressView()
+        emberkeepCircularProgressView(indicatorSize = 40.dp, strokeWidth = 5.dp)
+        emberkeepCircularProgressView(partialDisplay = 0.3f, indicatorSize = 32.dp, strokeWidth = 4.dp)
+        emberkeepCircularProgressView(partialDisplay = 0.91f, indicatorSize = 32.dp, strokeWidth = 4.dp)
     }
 }

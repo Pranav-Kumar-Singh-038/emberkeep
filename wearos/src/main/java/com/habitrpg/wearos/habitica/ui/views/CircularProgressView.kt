@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.ui.views
+package com.habitrpg.wearos.emberkeep.ui.views
 
 import android.animation.PropertyValuesHolder
 import android.animation.ValueAnimator
@@ -10,8 +10,8 @@ import android.graphics.RectF
 import android.util.AttributeSet
 import android.view.View
 import android.view.animation.AccelerateDecelerateInterpolator
-import com.habitrpg.android.habitica.R
-import com.habitrpg.common.habitica.extensions.dpToPx
+import com.habitrpg.android.emberkeep.R
+import com.habitrpg.common.emberkeep.extensions.dpToPx
 
 class CircularProgressView(
     context: Context?,

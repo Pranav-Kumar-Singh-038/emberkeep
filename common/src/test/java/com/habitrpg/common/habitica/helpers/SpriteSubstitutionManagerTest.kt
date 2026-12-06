@@ -1,4 +1,4 @@
-package com.habitrpg.common.habitica.helpers
+package com.habitrpg.common.emberkeep.helpers
 
 import io.kotest.core.spec.style.WordSpec
 import io.kotest.matchers.shouldBe

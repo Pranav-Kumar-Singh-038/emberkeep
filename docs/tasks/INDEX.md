@@ -1,0 +1,9 @@
+# Task Index
+
+Newest first. One line per task record; open the file for detail.
+
+| Date | Task | Status | Summary |
+| --- | --- | --- | --- |
+| 2026-12-06 | [Habitica → Emberkeep rename](2026-12-06-habitica-rename.md) | done | Global rename, module/dir moves, build fixes, install-over data preservation. |
+| 2026-12-06 | [Fix stuck purple sync spinner](2026-12-06-sync-spinner.md) | done | Clear persisted `isSaving` after saves and on repository start. |
+| 2026-12-06 | [Emberkeep product conversion](2026-12-06-emberkeep-conversion.md) | done | Calendar, 5-tab nav, UI cleanup, offline seed sanitization, commit `96c9d66fe`. |

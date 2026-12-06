@@ -1,4 +1,4 @@
-package com.habitrpg.common.habitica.models.notifications
+package com.habitrpg.common.emberkeep.models.notifications
 
 open class PartyInvite {
     var id: String? = null

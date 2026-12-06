@@ -23,7 +23,7 @@
     <string name="some_food">Un po\' di cibo</string>
     <string name="continue_on_your_phone">Continua sul telefono</string>
     <string name="version_info">Versione %1$s (%2$d)</string>
-    <string name="log_out_of_habitica">Vuoi uscire da Emberkeep\?</string>
+    <string name="log_out_of_emberkeep">Vuoi uscire da Emberkeep\?</string>
     <string name="no_tasks">Crea un\' %s da aggiungere a questa lista</string>
     <string name="a_potion">una Pozione</string>
     <string name="levelup_description">Sei salito di livello grazie al tuo duro lavoro!</string>

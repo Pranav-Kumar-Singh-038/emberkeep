@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.ui.views
+package com.habitrpg.wearos.emberkeep.ui.views
 
 import android.content.Context
 import android.content.res.ColorStateList
@@ -7,11 +7,11 @@ import android.util.TypedValue
 import android.view.Gravity
 import android.widget.LinearLayout
 import androidx.core.content.ContextCompat
-import com.habitrpg.android.habitica.R
-import com.habitrpg.android.habitica.databinding.TaskRewardChipBinding
-import com.habitrpg.common.habitica.extensions.layoutInflater
-import com.habitrpg.common.habitica.extensions.setScaledPadding
-import com.habitrpg.shared.habitica.extensions.round
+import com.habitrpg.android.emberkeep.R
+import com.habitrpg.android.emberkeep.databinding.TaskRewardChipBinding
+import com.habitrpg.common.emberkeep.extensions.layoutInflater
+import com.habitrpg.common.emberkeep.extensions.setScaledPadding
+import com.habitrpg.shared.emberkeep.extensions.round
 import java.math.RoundingMode
 import java.text.NumberFormat
 

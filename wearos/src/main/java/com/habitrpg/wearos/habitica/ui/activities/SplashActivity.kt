@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.ui.activities
+package com.habitrpg.wearos.emberkeep.ui.activities
 
 import android.annotation.SuppressLint
 import android.content.Intent
@@ -6,8 +6,8 @@ import android.os.Bundle
 import androidx.activity.viewModels
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.lifecycle.lifecycleScope
-import com.habitrpg.android.habitica.databinding.ActivitySplashBinding
-import com.habitrpg.wearos.habitica.ui.viewmodels.SplashViewModel
+import com.habitrpg.android.emberkeep.databinding.ActivitySplashBinding
+import com.habitrpg.wearos.emberkeep.ui.viewmodels.SplashViewModel
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay

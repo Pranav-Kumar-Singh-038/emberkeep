@@ -1,4 +1,4 @@
-package com.habitrpg.common.habitica.extensions
+package com.habitrpg.common.emberkeep.extensions
 
 import android.content.Context
 import android.graphics.PorterDuff

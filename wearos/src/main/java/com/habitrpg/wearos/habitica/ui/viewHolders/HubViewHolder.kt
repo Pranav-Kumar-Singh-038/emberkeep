@@ -1,11 +1,11 @@
-package com.habitrpg.wearos.habitica.ui.viewHolders
+package com.habitrpg.wearos.emberkeep.ui.viewHolders
 
 import android.content.res.ColorStateList
 import android.view.View
 import androidx.core.content.ContextCompat
-import com.habitrpg.android.habitica.R
-import com.habitrpg.android.habitica.databinding.RowHubBinding
-import com.habitrpg.wearos.habitica.models.user.MenuItem
+import com.habitrpg.android.emberkeep.R
+import com.habitrpg.android.emberkeep.databinding.RowHubBinding
+import com.habitrpg.wearos.emberkeep.models.user.MenuItem
 
 class HubViewHolder(
     itemView: View,

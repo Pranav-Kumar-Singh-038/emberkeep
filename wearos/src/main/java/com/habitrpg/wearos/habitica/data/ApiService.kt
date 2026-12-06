@@ -1,15 +1,15 @@
-package com.habitrpg.wearos.habitica.data
+package com.habitrpg.wearos.emberkeep.data
 
-import com.habitrpg.common.habitica.models.auth.UserAuth
-import com.habitrpg.common.habitica.models.auth.UserAuthResponse
-import com.habitrpg.common.habitica.models.auth.UserAuthSocial
-import com.habitrpg.shared.habitica.models.responses.TaskDirectionData
-import com.habitrpg.wearos.habitica.models.EmptyResponse
-import com.habitrpg.wearos.habitica.models.WearableHabitResponse
-import com.habitrpg.wearos.habitica.models.tasks.BulkTaskScoringData
-import com.habitrpg.wearos.habitica.models.tasks.Task
-import com.habitrpg.wearos.habitica.models.tasks.TaskList
-import com.habitrpg.wearos.habitica.models.user.User
+import com.habitrpg.common.emberkeep.models.auth.UserAuth
+import com.habitrpg.common.emberkeep.models.auth.UserAuthResponse
+import com.habitrpg.common.emberkeep.models.auth.UserAuthSocial
+import com.habitrpg.shared.emberkeep.models.responses.TaskDirectionData
+import com.habitrpg.wearos.emberkeep.models.EmptyResponse
+import com.habitrpg.wearos.emberkeep.models.WearableHabitResponse
+import com.habitrpg.wearos.emberkeep.models.tasks.BulkTaskScoringData
+import com.habitrpg.wearos.emberkeep.models.tasks.Task
+import com.habitrpg.wearos.emberkeep.models.tasks.TaskList
+import com.habitrpg.wearos.emberkeep.models.user.User
 import retrofit2.Response
 import retrofit2.http.Body
 import retrofit2.http.DELETE

@@ -1,4 +1,4 @@
-package com.habitrpg.shared.habitica.models
+package com.habitrpg.shared.emberkeep.models
 
 interface AvatarFlags {
     var classSelected: Boolean

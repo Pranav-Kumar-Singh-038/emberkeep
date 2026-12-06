@@ -1,0 +1,38 @@
+{
+  "dimension": "buildType",
+  "flavors": [
+    {
+      "name": "dev",
+      "testingLevel": "\"dev\"",
+      "appName": "emberkeep Dev"
+    },
+    {
+      "name": "staff",
+      "testingLevel": "\"staff\"",
+      "appName": "emberkeep Staff",
+      "versionCodeIncrement": 9
+    },
+    {
+      "name": "partners",
+      "testingLevel": "\"partners\"",
+      "appName": "emberkeep",
+      "versionCodeIncrement": 7
+    },
+    {
+      "name": "alpha",
+      "testingLevel": "\"alpha\"",
+      "appName": "emberkeep Alpha",
+      "versionCodeIncrement": 5
+    },
+    {
+      "name": "beta",
+      "testingLevel": "\"beta\"",
+      "versionCodeIncrement": 3
+    },
+    {
+      "name": "prod",
+      "testingLevel": "\"production\"",
+      "versionCodeIncrement": 1
+    }
+  ]
+}

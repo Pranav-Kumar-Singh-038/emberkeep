@@ -1,4 +1,4 @@
-package com.habitrpg.common.habitica.helpers
+package com.habitrpg.common.emberkeep.helpers
 
 import android.content.Context
 import io.kotest.core.spec.style.StringSpec
@@ -14,11 +14,11 @@ class NumberAbbreviatorTest :
         val mockContext = mockk<Context>()
         beforeSpec {
             Locale.setDefault(Locale.US)
-            every { mockContext.getString(com.habitrpg.common.habitica.R.string.thousand_abbrev) } returns "k"
-            every { mockContext.getString(com.habitrpg.common.habitica.R.string.million_abbrev) } returns "m"
-            every { mockContext.getString(com.habitrpg.common.habitica.R.string.billion_abbrev) } returns "b"
-            every { mockContext.getString(com.habitrpg.common.habitica.R.string.trillion_abbrev) } returns "t"
-            every { mockContext.getString(com.habitrpg.common.habitica.R.string.quadrillion_abbrev) } returns "q"
+            every { mockContext.getString(com.habitrpg.common.emberkeep.R.string.thousand_abbrev) } returns "k"
+            every { mockContext.getString(com.habitrpg.common.emberkeep.R.string.million_abbrev) } returns "m"
+            every { mockContext.getString(com.habitrpg.common.emberkeep.R.string.billion_abbrev) } returns "b"
+            every { mockContext.getString(com.habitrpg.common.emberkeep.R.string.trillion_abbrev) } returns "t"
+            every { mockContext.getString(com.habitrpg.common.emberkeep.R.string.quadrillion_abbrev) } returns "q"
         }
 
         withData(

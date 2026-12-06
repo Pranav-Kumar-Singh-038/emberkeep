@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.ui.activities
+package com.habitrpg.wearos.emberkeep.ui.activities
 
 import android.os.Bundle
 import android.view.View.GONE
@@ -6,11 +6,11 @@ import android.view.View.INVISIBLE
 import android.view.View.VISIBLE
 import androidx.activity.viewModels
 import androidx.core.content.ContextCompat
-import com.habitrpg.android.habitica.R
-import com.habitrpg.android.habitica.databinding.ActivityStatsBinding
-import com.habitrpg.wearos.habitica.models.user.Stats
-import com.habitrpg.wearos.habitica.models.user.User
-import com.habitrpg.wearos.habitica.ui.viewmodels.StatsViewModel
+import com.habitrpg.android.emberkeep.R
+import com.habitrpg.android.emberkeep.databinding.ActivityStatsBinding
+import com.habitrpg.wearos.emberkeep.models.user.Stats
+import com.habitrpg.wearos.emberkeep.models.user.User
+import com.habitrpg.wearos.emberkeep.ui.viewmodels.StatsViewModel
 import dagger.hilt.android.AndroidEntryPoint
 
 @AndroidEntryPoint

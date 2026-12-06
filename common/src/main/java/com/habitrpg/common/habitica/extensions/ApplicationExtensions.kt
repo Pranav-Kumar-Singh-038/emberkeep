@@ -1,4 +1,4 @@
-package com.habitrpg.common.habitica.extensions
+package com.habitrpg.common.emberkeep.extensions
 
 import android.app.Application
 import android.os.Build
@@ -9,7 +9,7 @@ import coil3.gif.GifDecoder
 import coil3.request.allowHardware
 import coil3.request.crossfade
 import coil3.util.DebugLogger
-import com.habitrpg.common.habitica.BuildConfig
+import com.habitrpg.common.emberkeep.BuildConfig
 
 fun Application.setupCoil() {
     var builder =

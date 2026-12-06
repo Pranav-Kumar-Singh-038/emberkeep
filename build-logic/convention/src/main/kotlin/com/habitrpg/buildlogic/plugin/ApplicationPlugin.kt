@@ -2,7 +2,7 @@ package com.habitrpg.buildlogic.plugin
 
 import com.android.build.api.dsl.ApplicationExtension
 import com.google.gson.Gson
-import com.habitrpg.buildlogic.model.HabiticaFlavor
+import com.habitrpg.buildlogic.model.emberkeepFlavor
 import org.gradle.api.Plugin
 import org.gradle.api.Project
 import org.gradle.kotlin.dsl.getByType
@@ -23,7 +23,7 @@ class ApplicationPlugin : Plugin<Project> {
                 val versionPropsAvailable = versionProps.containsKey("NAME") && versionProps.containsKey("CODE")
                 val currentVersionCode = versionProps.getProperty("CODE")?.toIntOrNull() ?: 0
 
-                val habiticaFlavor = Gson().fromJson(FileReader(file("habitica-flavor.json")), HabiticaFlavor::class.java)
+                val emberkeepFlavor = Gson().fromJson(FileReader(file("emberkeep-flavor.json")), emberkeepFlavor::class.java)
 
                 extensions.getByType<ApplicationExtension>().apply {
                     defaultConfig {
@@ -32,9 +32,9 @@ class ApplicationPlugin : Plugin<Project> {
                             versionCode = currentVersionCode
                         }
 
-                        val habiticaRes = loadProperties(rootProject.file("habitica.resources"))
-                        habiticaRes.forEach { (key, value) -> resValue("string", key.toString(), "\"${value}\"") }
-                        val hrpgProps = loadProperties(rootProject.file("habitica.properties"))
+                        val emberkeepRes = loadProperties(rootProject.file("emberkeep.resources"))
+                        emberkeepRes.forEach { (key, value) -> resValue("string", key.toString(), "\"${value}\"") }
+                        val hrpgProps = loadProperties(rootProject.file("emberkeep.properties"))
                         hrpgProps.forEach { (key, value) -> buildConfigField("String", key as String, "\"${value}\"") }
                     }
 
@@ -47,14 +47,14 @@ class ApplicationPlugin : Plugin<Project> {
                         }
                     }
 
-                    if (habiticaFlavor.dimension !in flavorDimensions) {
-                        flavorDimensions += habiticaFlavor.dimension
+                    if (emberkeepFlavor.dimension !in flavorDimensions) {
+                        flavorDimensions += emberkeepFlavor.dimension
                     }
 
                     productFlavors {
-                        habiticaFlavor.flavors.forEach { flavor ->
+                        emberkeepFlavor.flavors.forEach { flavor ->
                             register(flavor.name) {
-                                dimension = habiticaFlavor.dimension
+                                dimension = emberkeepFlavor.dimension
                                 versionCode = currentVersionCode + (flavor.versionCodeIncrement ?: 0)
                                 if (flavor.applicationId != null) applicationId = flavor.applicationId
                                 if (flavor.testingLevel != null) buildConfigField("String", "TESTING_LEVEL", flavor.testingLevel)

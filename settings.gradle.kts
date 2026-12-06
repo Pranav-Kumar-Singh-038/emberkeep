@@ -46,5 +46,5 @@ plugins {
     id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
 }
 
-rootProject.name = "emberkeep"
-include(":Habitica", ":wearos", ":common", ":shared")
+rootProject.name = "emberkeep-root"
+include(":emberkeep", ":wearos", ":common", ":shared")

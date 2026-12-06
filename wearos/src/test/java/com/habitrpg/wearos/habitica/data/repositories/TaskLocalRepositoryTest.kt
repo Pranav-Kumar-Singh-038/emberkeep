@@ -1,9 +1,9 @@
-package com.habitrpg.wearos.habitica.data.repositories
+package com.habitrpg.wearos.emberkeep.data.repositories
 
 import app.cash.turbine.test
-import com.habitrpg.shared.habitica.models.tasks.TaskType
-import com.habitrpg.wearos.habitica.models.tasks.Task
-import com.habitrpg.wearos.habitica.models.tasks.TaskList
+import com.habitrpg.shared.emberkeep.models.tasks.TaskType
+import com.habitrpg.wearos.emberkeep.models.tasks.Task
+import com.habitrpg.wearos.emberkeep.models.tasks.TaskList
 import io.kotest.core.spec.style.WordSpec
 import io.kotest.matchers.shouldBe
 

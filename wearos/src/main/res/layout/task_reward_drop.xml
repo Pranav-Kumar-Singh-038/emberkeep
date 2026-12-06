@@ -21,7 +21,7 @@
     <FrameLayout
         android:layout_width="40dp"
         android:layout_height="45dp">
-        <com.habitrpg.common.habitica.views.PixelArtView
+        <com.habitrpg.common.emberkeep.views.PixelArtView
             android:id="@+id/image_view"
             android:layout_width="80dp"
             android:layout_height="80dp"

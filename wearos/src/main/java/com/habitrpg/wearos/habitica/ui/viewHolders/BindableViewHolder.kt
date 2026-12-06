@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.ui.viewHolders
+package com.habitrpg.wearos.emberkeep.ui.viewHolders
 
 import android.view.View
 import androidx.recyclerview.widget.RecyclerView

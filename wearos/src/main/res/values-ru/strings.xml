@@ -15,7 +15,7 @@
     <string name="sync_data">Синхронизировать данные</string>
     <string name="hide_task_rewards">Скрыть награды за задание</string>
     <string name="version_info">Версия %1$s (%2$d)</string>
-    <string name="log_out_of_habitica">Выйти из Emberkeep\?</string>
+    <string name="log_out_of_emberkeep">Выйти из Emberkeep\?</string>
     <string name="no_tasks">Создать %s и добавить в этот список</string>
     <string name="an_egg">яйцо</string>
     <string name="a_potion">эликсир</string>

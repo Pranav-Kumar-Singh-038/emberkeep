@@ -1,13 +1,13 @@
-package com.habitrpg.wearos.habitica.ui.viewmodels
+package com.habitrpg.wearos.emberkeep.ui.viewmodels
 
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.asLiveData
 import androidx.lifecycle.viewModelScope
-import com.habitrpg.wearos.habitica.data.repositories.TaskRepository
-import com.habitrpg.wearos.habitica.data.repositories.UserRepository
-import com.habitrpg.wearos.habitica.managers.AppStateManager
-import com.habitrpg.wearos.habitica.models.user.User
-import com.habitrpg.wearos.habitica.util.ExceptionHandlerBuilder
+import com.habitrpg.wearos.emberkeep.data.repositories.TaskRepository
+import com.habitrpg.wearos.emberkeep.data.repositories.UserRepository
+import com.habitrpg.wearos.emberkeep.managers.AppStateManager
+import com.habitrpg.wearos.emberkeep.models.user.User
+import com.habitrpg.wearos.emberkeep.util.ExceptionHandlerBuilder
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.filterNotNull

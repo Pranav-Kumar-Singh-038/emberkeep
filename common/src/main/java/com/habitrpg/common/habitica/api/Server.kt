@@ -1,4 +1,4 @@
-package com.habitrpg.common.habitica.api
+package com.habitrpg.common.emberkeep.api
 
 class Server {
     private var addr: String

@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.models.tasks
+package com.habitrpg.wearos.emberkeep.models.tasks
 
 import com.squareup.moshi.FromJson
 import com.squareup.moshi.ToJson

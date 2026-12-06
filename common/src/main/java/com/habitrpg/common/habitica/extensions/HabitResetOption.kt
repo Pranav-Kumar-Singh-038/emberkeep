@@ -1,7 +1,7 @@
-package com.habitrpg.common.habitica.extensions
+package com.habitrpg.common.emberkeep.extensions
 
-import com.habitrpg.common.habitica.R
-import com.habitrpg.shared.habitica.models.tasks.HabitResetOption
+import com.habitrpg.common.emberkeep.R
+import com.habitrpg.shared.emberkeep.models.tasks.HabitResetOption
 
 val HabitResetOption.nameRes: Int
     get() =

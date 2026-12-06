@@ -1,4 +1,4 @@
-package com.habitrpg.common.habitica.helpers
+package com.habitrpg.common.emberkeep.helpers
 
 import java.text.NumberFormat
 import java.util.Locale

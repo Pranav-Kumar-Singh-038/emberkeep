@@ -1,7 +1,7 @@
-package com.habitrpg.wearos.habitica.models.tasks
+package com.habitrpg.wearos.emberkeep.models.tasks
 
-import com.habitrpg.shared.habitica.models.responses.TaskDirectionData
-import com.habitrpg.wearos.habitica.models.user.Buffs
+import com.habitrpg.shared.emberkeep.models.responses.TaskDirectionData
+import com.habitrpg.wearos.emberkeep.models.user.Buffs
 import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
 

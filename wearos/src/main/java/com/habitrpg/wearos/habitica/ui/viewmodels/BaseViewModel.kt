@@ -1,14 +1,14 @@
-package com.habitrpg.wearos.habitica.ui.viewmodels
+package com.habitrpg.wearos.emberkeep.ui.viewmodels
 
 import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.habitrpg.wearos.habitica.data.repositories.TaskRepository
-import com.habitrpg.wearos.habitica.data.repositories.UserRepository
-import com.habitrpg.wearos.habitica.managers.AppStateManager
-import com.habitrpg.wearos.habitica.models.DisplayedError
-import com.habitrpg.wearos.habitica.util.ErrorPresenter
-import com.habitrpg.wearos.habitica.util.ExceptionHandlerBuilder
+import com.habitrpg.wearos.emberkeep.data.repositories.TaskRepository
+import com.habitrpg.wearos.emberkeep.data.repositories.UserRepository
+import com.habitrpg.wearos.emberkeep.managers.AppStateManager
+import com.habitrpg.wearos.emberkeep.models.DisplayedError
+import com.habitrpg.wearos.emberkeep.util.ErrorPresenter
+import com.habitrpg.wearos.emberkeep.util.ExceptionHandlerBuilder
 import kotlinx.coroutines.launch
 
 open class BaseViewModel(

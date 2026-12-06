@@ -1,7 +1,7 @@
-package com.habitrpg.common.habitica.helpers
+package com.habitrpg.common.emberkeep.helpers
 
 import android.util.Log
-import com.habitrpg.common.habitica.BuildConfig
+import com.habitrpg.common.emberkeep.BuildConfig
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineExceptionHandler
 import kotlinx.coroutines.CoroutineScope

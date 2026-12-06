@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.habitrpg.wearos.habitica.ui.views
+package com.habitrpg.wearos.emberkeep.ui.views
 
 import android.content.BroadcastReceiver
 import android.content.Context
@@ -32,11 +32,11 @@ import androidx.annotation.VisibleForTesting
 import androidx.core.content.res.use
 import androidx.core.os.ConfigurationCompat
 import androidx.core.view.isGone
-import com.habitrpg.android.habitica.R
-import com.habitrpg.android.habitica.databinding.CurvedTimeTextBinding
-import com.habitrpg.android.habitica.databinding.StraightTimeTextBinding
-import com.habitrpg.wearos.habitica.ui.views.TimeTextViewBinding.TimeTextCurvedViewBinding
-import com.habitrpg.wearos.habitica.ui.views.TimeTextViewBinding.TimeTextStraightViewBinding
+import com.habitrpg.android.emberkeep.R
+import com.habitrpg.android.emberkeep.databinding.CurvedTimeTextBinding
+import com.habitrpg.android.emberkeep.databinding.StraightTimeTextBinding
+import com.habitrpg.wearos.emberkeep.ui.views.TimeTextViewBinding.TimeTextCurvedViewBinding
+import com.habitrpg.wearos.emberkeep.ui.views.TimeTextViewBinding.TimeTextStraightViewBinding
 import java.util.Calendar
 
 /**

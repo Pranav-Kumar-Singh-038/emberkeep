@@ -1,4 +1,4 @@
-package com.habitrpg.common.habitica.theme
+package com.habitrpg.common.emberkeep.theme
 
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
@@ -12,11 +12,11 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.habitrpg.common.habitica.R
-import com.habitrpg.common.habitica.extensions.getThemeColor
+import com.habitrpg.common.emberkeep.R
+import com.habitrpg.common.emberkeep.extensions.getThemeColor
 
 @Composable
-fun HabiticaTheme(content: @Composable () -> Unit) {
+fun emberkeepTheme(content: @Composable () -> Unit) {
     val context = LocalContext.current
     val colors =
         MaterialTheme.colorScheme.copy(
@@ -129,7 +129,7 @@ val Typography.subtitle3
             letterSpacing = 0.15.sp,
         )
 
-object HabiticaTheme {
+object emberkeepTheme {
     val typography: Typography
         @Composable
         get() = MaterialTheme.typography
@@ -139,7 +139,7 @@ object HabiticaTheme {
         get() = MaterialTheme.shapes
 }
 
-class HabiticaColors(
+class emberkeepColors(
     val windowBackground: Color,
     val contentBackground: Color,
     val contentBackgroundOffset: Color,
@@ -159,4 +159,4 @@ class HabiticaColors(
     val successColor: Color,
 )
 
-class HabiticaTypography
+class emberkeepTypography

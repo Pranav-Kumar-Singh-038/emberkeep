@@ -1,4 +1,4 @@
-package com.habitrpg.common.habitica.api
+package com.habitrpg.common.emberkeep.api
 
 data class ServerSettings(
     val baseUrl: String,

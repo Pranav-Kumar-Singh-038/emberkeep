@@ -1,4 +1,4 @@
-package com.habitrpg.common.habitica.helpers
+package com.habitrpg.common.emberkeep.helpers
 
 enum class AppTestingLevel {
     STAFF,

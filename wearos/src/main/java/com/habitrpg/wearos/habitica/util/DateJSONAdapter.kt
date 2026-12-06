@@ -1,8 +1,8 @@
-package com.habitrpg.wearos.habitica.util
+package com.habitrpg.wearos.emberkeep.util
 
-import com.habitrpg.shared.habitica.models.tasks.Attribute
-import com.habitrpg.shared.habitica.models.tasks.Frequency
-import com.habitrpg.shared.habitica.models.tasks.TaskType
+import com.habitrpg.shared.emberkeep.models.tasks.Attribute
+import com.habitrpg.shared.emberkeep.models.tasks.Frequency
+import com.habitrpg.shared.emberkeep.models.tasks.TaskType
 import com.squareup.moshi.FromJson
 import com.squareup.moshi.ToJson
 import java.text.DateFormat

@@ -1,4 +1,4 @@
-package com.habitrpg.common.habitica.models.auth
+package com.habitrpg.common.emberkeep.models.auth
 
 @Suppress("PropertyName")
 class UserAuthSocialTokens {

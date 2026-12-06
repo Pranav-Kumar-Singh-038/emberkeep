@@ -1,4 +1,4 @@
-package com.habitrpg.common.habitica.models
+package com.habitrpg.common.emberkeep.models
 
 class HabitResponse<T> {
     var data: T? = null

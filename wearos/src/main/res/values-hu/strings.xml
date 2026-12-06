@@ -33,7 +33,7 @@
     <string name="sync_data">Adatok szinkronizálása</string>
     <string name="hide_task_rewards">Feladat jutalmak elrejtése</string>
     <string name="version_info">%1$s (%2$d) verzió</string>
-    <string name="log_out_of_habitica">Kijelentkezés a Habiticából\?</string>
+    <string name="log_out_of_emberkeep">Kijelentkezés a Habiticából\?</string>
     <string name="some_food">némi élelem</string>
     <string name="continue_on_your_phone">Folytatás a telefonodon</string>
     <string name="levelup_description">Kitartó munkáddal szintet léptél!</string>

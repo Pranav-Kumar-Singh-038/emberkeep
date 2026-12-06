@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.ui.views
+package com.habitrpg.wearos.emberkeep.ui.views
 
 import android.animation.ValueAnimator
 import android.content.Context
@@ -12,8 +12,8 @@ import android.view.animation.Animation
 import android.view.animation.LinearInterpolator
 import androidx.core.animation.doOnEnd
 import androidx.core.content.ContextCompat
-import com.habitrpg.android.habitica.R
-import com.habitrpg.common.habitica.extensions.dpToPx
+import com.habitrpg.android.emberkeep.R
+import com.habitrpg.common.emberkeep.extensions.dpToPx
 import kotlin.math.min
 
 class IndeterminateProgressView

@@ -1,9 +1,9 @@
-package com.habitrpg.wearos.habitica.data.repositories
+package com.habitrpg.wearos.emberkeep.data.repositories
 
-import com.habitrpg.shared.habitica.models.tasks.TaskType
-import com.habitrpg.shared.habitica.models.tasks.TasksOrder
-import com.habitrpg.wearos.habitica.models.tasks.Task
-import com.habitrpg.wearos.habitica.models.tasks.TaskList
+import com.habitrpg.shared.emberkeep.models.tasks.TaskType
+import com.habitrpg.shared.emberkeep.models.tasks.TasksOrder
+import com.habitrpg.wearos.emberkeep.models.tasks.Task
+import com.habitrpg.wearos.emberkeep.models.tasks.TaskList
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.emptyFlow

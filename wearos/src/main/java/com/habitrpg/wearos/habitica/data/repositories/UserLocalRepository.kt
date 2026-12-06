@@ -1,6 +1,6 @@
-package com.habitrpg.wearos.habitica.data.repositories
+package com.habitrpg.wearos.emberkeep.data.repositories
 
-import com.habitrpg.wearos.habitica.models.user.User
+import com.habitrpg.wearos.emberkeep.models.user.User
 import kotlinx.coroutines.flow.MutableStateFlow
 import javax.inject.Inject
 import javax.inject.Singleton

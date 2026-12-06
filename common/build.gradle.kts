@@ -23,7 +23,7 @@ plugins {
 }
 
 android {
-    namespace = "com.habitrpg.common.habitica"
+    namespace = "com.habitrpg.common.emberkeep"
     compileSdk =
         libs.versions.targetSdk
             .get()
@@ -37,7 +37,7 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         consumerProguardFiles("consumer-rules.pro")
 
-        val hrpgProps = Properties().apply { load(FileInputStream(File(projectDir.absolutePath + "/../habitica.properties"))) }
+        val hrpgProps = Properties().apply { load(FileInputStream(File(projectDir.absolutePath + "/../emberkeep.properties"))) }
         hrpgProps.forEach { key, value -> buildConfigField("String", key as String, "\"${value}\"") }
     }
 

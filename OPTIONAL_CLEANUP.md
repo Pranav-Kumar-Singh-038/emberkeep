@@ -4,11 +4,11 @@ Emberkeep's user-facing experience only exposes **Tasks**, the **Calendar**, **S
 
 This document describes how to remove that dead code if you want a smaller, simpler repository. The cleanup is optional and should be done in small, separately tested steps.
 
-> **Before you start:** make a branch and commit after each step. Run `./gradlew :Habitica:assembleProdDebug` after every removal so Kotlin and resource references are caught immediately.
+> **Before you start:** make a branch and commit after each step. Run `./gradlew :emberkeep:assembleProdDebug` after every removal so Kotlin and resource references are caught immediately.
 
 ## 1. Remove unused navigation destinations
 
-Open `Habitica/res/navigation/navigation.xml` and delete the destinations for the screens that are no longer shown. The groups are:
+Open `emberkeep/res/navigation/navigation.xml` and delete the destinations for the screens that are no longer shown. The groups are:
 
 | Area | Destination ids |
 | --- | --- |
@@ -26,28 +26,28 @@ Some legacy screens still contain code that navigates to other legacy screens (f
 
 Delete the fragments, activities, adapters, view models, views and layouts that only belong to the destinations removed above. Typical locations:
 
-- `Habitica/src/main/java/com/habitrpg/android/habitica/ui/fragments/StatsFragment.kt`
-- `Habitica/src/main/java/com/habitrpg/android/habitica/ui/fragments/AchievementsFragment.kt`
-- `Habitica/src/main/java/com/habitrpg/android/habitica/ui/fragments/inventory/`
-- `Habitica/src/main/java/com/habitrpg/android/habitica/ui/fragments/social/`
-- `Habitica/src/main/java/com/habitrpg/android/habitica/ui/fragments/skills/`
-- `Habitica/src/main/java/com/habitrpg/android/habitica/ui/fragments/support/`
-- `Habitica/src/main/java/com/habitrpg/android/habitica/ui/fragments/purchases/`
-- `Habitica/src/main/java/com/habitrpg/android/habitica/ui/adapter/inventory/`
-- `Habitica/src/main/java/com/habitrpg/android/habitica/ui/adapter/social/`
-- `Habitica/src/main/java/com/habitrpg/android/habitica/ui/viewmodels/inventory/`
-- `Habitica/src/main/java/com/habitrpg/android/habitica/ui/views/equipment/`
-- `Habitica/src/main/java/com/habitrpg/android/habitica/ui/views/shops/`
-- `Habitica/src/main/java/com/habitrpg/android/habitica/ui/views/social/`
-- `Habitica/src/main/java/com/habitrpg/android/habitica/ui/views/stable/`
-- `Habitica/src/main/java/com/habitrpg/android/habitica/ui/views/stats/`
-- The matching `Habitica/res/layout/` files and drawables.
+- `emberkeep/src/main/java/com/habitrpg/android/emberkeep/ui/fragments/StatsFragment.kt`
+- `emberkeep/src/main/java/com/habitrpg/android/emberkeep/ui/fragments/AchievementsFragment.kt`
+- `emberkeep/src/main/java/com/habitrpg/android/emberkeep/ui/fragments/inventory/`
+- `emberkeep/src/main/java/com/habitrpg/android/emberkeep/ui/fragments/social/`
+- `emberkeep/src/main/java/com/habitrpg/android/emberkeep/ui/fragments/skills/`
+- `emberkeep/src/main/java/com/habitrpg/android/emberkeep/ui/fragments/support/`
+- `emberkeep/src/main/java/com/habitrpg/android/emberkeep/ui/fragments/purchases/`
+- `emberkeep/src/main/java/com/habitrpg/android/emberkeep/ui/adapter/inventory/`
+- `emberkeep/src/main/java/com/habitrpg/android/emberkeep/ui/adapter/social/`
+- `emberkeep/src/main/java/com/habitrpg/android/emberkeep/ui/viewmodels/inventory/`
+- `emberkeep/src/main/java/com/habitrpg/android/emberkeep/ui/views/equipment/`
+- `emberkeep/src/main/java/com/habitrpg/android/emberkeep/ui/views/shops/`
+- `emberkeep/src/main/java/com/habitrpg/android/emberkeep/ui/views/social/`
+- `emberkeep/src/main/java/com/habitrpg/android/emberkeep/ui/views/stable/`
+- `emberkeep/src/main/java/com/habitrpg/android/emberkeep/ui/views/stats/`
+- The matching `emberkeep/res/layout/` files and drawables.
 
 The exact set depends on what is still referenced. Use search before deleting:
 
 ```sh
-grep -rn "StatsFragment" Habitica/src/main/java Habitica/res
-grep -rn "avatarOverviewFragment\|itemsFragment\|stableFragment\|partyFragment" Habitica/src/main/java Habitica/res
+grep -rn "StatsFragment" emberkeep/src/main/java emberkeep/res
+grep -rn "avatarOverviewFragment\|itemsFragment\|stableFragment\|partyFragment" emberkeep/src/main/java emberkeep/res
 ```
 
 Remove strings that are no longer used, then run the build to let Android lint/resource shrinking report leftovers.
@@ -67,7 +67,7 @@ Once the screens are gone, the game-specific models and API methods can be remov
 
 ## 4. Remove bundled game content (optional)
 
-`Habitica/src/main/assets/offline/content.json` and `world-state.json` contain the legacy game catalogue. They are only needed while game screens or game API methods remain.
+`emberkeep/src/main/assets/offline/content.json` and `world-state.json` contain the legacy game catalogue. They are only needed while game screens or game API methods remain.
 
 To remove them:
 
@@ -82,12 +82,12 @@ The sanitized `user.json` and `tasks.json` seed files should stay: they provide 
 `tools/import_user_data.py` imports a legacy user-data export into the offline seed assets. It is not used by the app at runtime.
 
 - Delete `tools/` if you no longer need to regenerate the seed.
-- The local `habitica-old/` directory (already ignored by git) contains personal export files. Keep it ignored, or delete it after the seed assets are finalized.
+- The local `emberkeep-old/` directory (already ignored by git) contains personal export files. Keep it ignored, or delete it after the seed assets are finalized.
 
 ## 6. Final check
 
 ```sh
-./gradlew :Habitica:assembleProdDebug
+./gradlew :emberkeep:assembleProdDebug
 ```
 
 Then install over an existing build with `adb install -r` and confirm:

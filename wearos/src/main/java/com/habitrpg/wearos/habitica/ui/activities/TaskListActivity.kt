@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.ui.activities
+package com.habitrpg.wearos.emberkeep.ui.activities
 
 import android.app.Activity
 import android.content.Intent
@@ -9,20 +9,20 @@ import androidx.activity.viewModels
 import androidx.core.view.isVisible
 import androidx.lifecycle.lifecycleScope
 import androidx.wear.widget.WearableLinearLayoutManager
-import com.habitrpg.android.habitica.R
-import com.habitrpg.android.habitica.databinding.ActivityTasklistBinding
-import com.habitrpg.android.habitica.databinding.EmptyTaskListBinding
-import com.habitrpg.shared.habitica.models.responses.TaskDirection
-import com.habitrpg.shared.habitica.models.responses.TaskScoringResult
-import com.habitrpg.shared.habitica.models.tasks.TaskType
-import com.habitrpg.wearos.habitica.models.tasks.Task
-import com.habitrpg.wearos.habitica.ui.adapters.DailyListAdapter
-import com.habitrpg.wearos.habitica.ui.adapters.HabitListAdapter
-import com.habitrpg.wearos.habitica.ui.adapters.RewardListAdapter
-import com.habitrpg.wearos.habitica.ui.adapters.TaskListAdapter
-import com.habitrpg.wearos.habitica.ui.adapters.ToDoListAdapter
-import com.habitrpg.wearos.habitica.ui.viewmodels.TaskListViewModel
-import com.habitrpg.wearos.habitica.util.HabiticaScrollingLayoutCallback
+import com.habitrpg.android.emberkeep.R
+import com.habitrpg.android.emberkeep.databinding.ActivityTasklistBinding
+import com.habitrpg.android.emberkeep.databinding.EmptyTaskListBinding
+import com.habitrpg.shared.emberkeep.models.responses.TaskDirection
+import com.habitrpg.shared.emberkeep.models.responses.TaskScoringResult
+import com.habitrpg.shared.emberkeep.models.tasks.TaskType
+import com.habitrpg.wearos.emberkeep.models.tasks.Task
+import com.habitrpg.wearos.emberkeep.ui.adapters.DailyListAdapter
+import com.habitrpg.wearos.emberkeep.ui.adapters.HabitListAdapter
+import com.habitrpg.wearos.emberkeep.ui.adapters.RewardListAdapter
+import com.habitrpg.wearos.emberkeep.ui.adapters.TaskListAdapter
+import com.habitrpg.wearos.emberkeep.ui.adapters.ToDoListAdapter
+import com.habitrpg.wearos.emberkeep.ui.viewmodels.TaskListViewModel
+import com.habitrpg.wearos.emberkeep.util.emberkeepScrollingLayoutCallback
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
@@ -42,7 +42,7 @@ class TaskListActivity : BaseActivity<ActivityTasklistBinding, TaskListViewModel
             layoutManager =
                 WearableLinearLayoutManager(
                     this@TaskListActivity,
-                    HabiticaScrollingLayoutCallback(),
+                    emberkeepScrollingLayoutCallback(),
                 )
             adapter = this@TaskListActivity.adapter
             emptyViewBuilder = {

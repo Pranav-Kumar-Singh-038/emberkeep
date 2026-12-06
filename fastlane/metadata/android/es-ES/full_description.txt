@@ -25,4 +25,4 @@ Use características del sistema operativo:
   • Realice un seguimiento de sus estadísticas con barras de progreso dinámicas
   • Muestra tu impresionante avatar de píxeles en la esfera del reloj
 
-Si tienes cualquier sugerencia, siéntete libre de hacérnosla llegar a "mobile@habitica.com". Y si te gusta nuestra aplicación, ¡agradeceríamos enormemente que nos dejases tu valoración!
+Si tienes cualquier sugerencia, siéntete libre de hacérnosla llegar a "mobile@emberkeep.com". Y si te gusta nuestra aplicación, ¡agradeceríamos enormemente que nos dejases tu valoración!

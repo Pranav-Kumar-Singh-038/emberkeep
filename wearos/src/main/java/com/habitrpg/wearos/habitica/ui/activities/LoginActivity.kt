@@ -1,12 +1,12 @@
-package com.habitrpg.wearos.habitica.ui.activities
+package com.habitrpg.wearos.emberkeep.ui.activities
 
 import android.content.Intent
 import android.os.Bundle
 import androidx.activity.viewModels
 import androidx.core.view.isVisible
-import com.habitrpg.android.habitica.databinding.ActivityLoginBinding
-import com.habitrpg.common.habitica.helpers.DeviceCommunication
-import com.habitrpg.wearos.habitica.ui.viewmodels.LoginViewModel
+import com.habitrpg.android.emberkeep.databinding.ActivityLoginBinding
+import com.habitrpg.common.emberkeep.helpers.DeviceCommunication
+import com.habitrpg.wearos.emberkeep.ui.viewmodels.LoginViewModel
 import dagger.hilt.android.AndroidEntryPoint
 
 @AndroidEntryPoint

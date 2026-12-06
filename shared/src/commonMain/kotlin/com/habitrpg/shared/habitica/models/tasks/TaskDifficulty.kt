@@ -1,4 +1,4 @@
-package com.habitrpg.shared.habitica.models.tasks
+package com.habitrpg.shared.emberkeep.models.tasks
 
 enum class TaskDifficulty(
     val value: Float,

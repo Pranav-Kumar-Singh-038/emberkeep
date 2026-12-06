@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.util
+package com.habitrpg.wearos.emberkeep.util
 
 import android.view.View
 import androidx.recyclerview.widget.RecyclerView
@@ -7,7 +7,7 @@ import kotlin.math.abs
 
 private const val MAX_ICON_PROGRESS = 0.8f
 
-class HabiticaScrollingLayoutCallback : WearableLinearLayoutManager.LayoutCallback() {
+class emberkeepScrollingLayoutCallback : WearableLinearLayoutManager.LayoutCallback() {
     private var progressToCenter: Float = 0f
 
     override fun onLayoutFinished(

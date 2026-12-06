@@ -1,10 +1,10 @@
-package com.habitrpg.wearos.habitica.ui.viewHolders
+package com.habitrpg.wearos.emberkeep.ui.viewHolders
 
 import android.view.View
 import androidx.core.content.ContextCompat
 import androidx.core.view.isVisible
-import com.habitrpg.android.habitica.R
-import com.habitrpg.android.habitica.databinding.RowHeaderBinding
+import com.habitrpg.android.emberkeep.R
+import com.habitrpg.android.emberkeep.databinding.RowHeaderBinding
 
 class HeaderViewHolder(
     itemView: View,

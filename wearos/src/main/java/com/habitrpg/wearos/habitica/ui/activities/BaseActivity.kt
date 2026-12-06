@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.ui.activities
+package com.habitrpg.wearos.emberkeep.ui.activities
 
 import android.content.Intent
 import android.os.Bundle
@@ -14,11 +14,11 @@ import com.google.android.gms.tasks.Tasks
 import com.google.android.gms.wearable.CapabilityClient
 import com.google.android.gms.wearable.MessageClient
 import com.google.android.gms.wearable.Wearable
-import com.habitrpg.android.habitica.databinding.ActivityWrapperBinding
-import com.habitrpg.common.habitica.helpers.launchCatching
-import com.habitrpg.wearos.habitica.managers.AppStateManager
-import com.habitrpg.wearos.habitica.ui.viewmodels.BaseViewModel
-import com.habitrpg.wearos.habitica.ui.views.IndeterminateProgressView
+import com.habitrpg.android.emberkeep.databinding.ActivityWrapperBinding
+import com.habitrpg.common.emberkeep.helpers.launchCatching
+import com.habitrpg.wearos.emberkeep.managers.AppStateManager
+import com.habitrpg.wearos.emberkeep.ui.viewmodels.BaseViewModel
+import com.habitrpg.wearos.emberkeep.ui.views.IndeterminateProgressView
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import javax.inject.Inject

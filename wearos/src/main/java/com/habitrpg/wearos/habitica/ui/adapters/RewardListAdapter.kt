@@ -1,10 +1,10 @@
-package com.habitrpg.wearos.habitica.ui.adapters
+package com.habitrpg.wearos.emberkeep.ui.adapters
 
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
-import com.habitrpg.android.habitica.databinding.RowRewardBinding
-import com.habitrpg.common.habitica.extensions.layoutInflater
-import com.habitrpg.wearos.habitica.ui.viewHolders.tasks.RewardViewHolder
+import com.habitrpg.android.emberkeep.databinding.RowRewardBinding
+import com.habitrpg.common.emberkeep.extensions.layoutInflater
+import com.habitrpg.wearos.emberkeep.ui.viewHolders.tasks.RewardViewHolder
 
 class RewardListAdapter : TaskListAdapter() {
     override fun onCreateViewHolder(

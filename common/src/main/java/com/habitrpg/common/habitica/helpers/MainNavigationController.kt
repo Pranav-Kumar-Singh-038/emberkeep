@@ -1,4 +1,4 @@
-package com.habitrpg.common.habitica.helpers
+package com.habitrpg.common.emberkeep.helpers
 
 import android.content.ActivityNotFoundException
 import android.content.Intent
@@ -80,7 +80,7 @@ object MainNavigationController : Navigator {
             builder = builder.scheme("https")
         }
         if (uri.host == null) {
-            builder = builder.authority("habitica.com")
+            builder = builder.authority("emberkeep.com")
         }
         navigate(builder.build())
     }

@@ -25,4 +25,4 @@ Hareket halindeyken görevlerinizi yerine getirmek için daha fazla esneklik mi 
   • Dinamik ilerleme çubuklarıyla istatistiklerinizi takip edin
   • Çarpıcı piksel avatarınızı saat kadranında sergileyin
 
-Herhangi bir sorunuz varsa, mobile@habitica.com adresine geri bildirim göndermekten çekinmeyin! Ve uygulamanızdan hoşlanıyorsanız, bize bir inceleme bırakırsanız memnun oluruz.
+Herhangi bir sorunuz varsa, mobile@emberkeep.com adresine geri bildirim göndermekten çekinmeyin! Ve uygulamanızdan hoşlanıyorsanız, bize bir inceleme bırakırsanız memnun oluruz.

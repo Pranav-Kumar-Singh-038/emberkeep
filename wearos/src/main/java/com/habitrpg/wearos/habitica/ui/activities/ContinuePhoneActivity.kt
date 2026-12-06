@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.ui.activities
+package com.habitrpg.wearos.emberkeep.ui.activities
 
 import android.os.Bundle
 import android.view.animation.AlphaAnimation
@@ -7,9 +7,9 @@ import android.view.animation.AnticipateOvershootInterpolator
 import android.view.animation.TranslateAnimation
 import androidx.activity.viewModels
 import androidx.lifecycle.lifecycleScope
-import com.habitrpg.android.habitica.databinding.ActivityContinuePhoneBinding
-import com.habitrpg.common.habitica.extensions.dpToPx
-import com.habitrpg.wearos.habitica.ui.viewmodels.ContinuePhoneViewModel
+import com.habitrpg.android.emberkeep.databinding.ActivityContinuePhoneBinding
+import com.habitrpg.common.emberkeep.extensions.dpToPx
+import com.habitrpg.wearos.emberkeep.ui.viewmodels.ContinuePhoneViewModel
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch

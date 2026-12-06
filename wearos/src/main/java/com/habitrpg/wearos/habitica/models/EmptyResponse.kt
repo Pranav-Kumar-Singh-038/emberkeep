@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.models
+package com.habitrpg.wearos.emberkeep.models
 
 import com.squareup.moshi.JsonClass
 

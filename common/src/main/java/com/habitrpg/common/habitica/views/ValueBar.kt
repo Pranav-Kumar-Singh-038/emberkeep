@@ -1,4 +1,4 @@
-package com.habitrpg.common.habitica.views
+package com.habitrpg.common.emberkeep.views
 
 import android.animation.ValueAnimator
 import android.content.Context
@@ -7,10 +7,10 @@ import android.graphics.drawable.Drawable
 import android.util.AttributeSet
 import android.view.View
 import android.widget.FrameLayout
-import com.habitrpg.common.habitica.R
-import com.habitrpg.common.habitica.databinding.ValueBarBinding
-import com.habitrpg.common.habitica.extensions.dpToPx
-import com.habitrpg.common.habitica.extensions.layoutInflater
+import com.habitrpg.common.emberkeep.R
+import com.habitrpg.common.emberkeep.databinding.ValueBarBinding
+import com.habitrpg.common.emberkeep.extensions.dpToPx
+import com.habitrpg.common.emberkeep.extensions.layoutInflater
 import java.math.RoundingMode
 import java.text.NumberFormat
 
@@ -27,7 +27,7 @@ class ValueBar(
     private var binding: ValueBarBinding = ValueBarBinding.inflate(context.layoutInflater, this, true)
     private val formatter = NumberFormat.getInstance()
 
-    val progressBar: HabiticaProgressBar
+    val progressBar: emberkeepProgressBar
         get() = binding.progressBar
 
     var currentValue: Double

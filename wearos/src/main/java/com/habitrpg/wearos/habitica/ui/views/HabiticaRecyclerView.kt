@@ -1,14 +1,14 @@
-package com.habitrpg.wearos.habitica.ui.views
+package com.habitrpg.wearos.emberkeep.ui.views
 
 import android.content.Context
 import android.util.AttributeSet
 import android.view.View
 import androidx.wear.widget.WearableRecyclerView
-import com.habitrpg.common.habitica.helpers.RecyclerViewState
-import com.habitrpg.common.habitica.helpers.RecyclerViewStateAdapter
-import com.habitrpg.wearos.habitica.ui.adapters.BaseAdapter
+import com.habitrpg.common.emberkeep.helpers.RecyclerViewState
+import com.habitrpg.common.emberkeep.helpers.RecyclerViewStateAdapter
+import com.habitrpg.wearos.emberkeep.ui.adapters.BaseAdapter
 
-class HabiticaRecyclerView
+class emberkeepRecyclerView
     @JvmOverloads
     constructor(
         context: Context,

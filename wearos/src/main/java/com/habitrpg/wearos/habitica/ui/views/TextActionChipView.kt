@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.ui.views
+package com.habitrpg.wearos.emberkeep.ui.views
 
 import android.content.Context
 import android.content.res.ColorStateList
@@ -6,9 +6,9 @@ import android.util.AttributeSet
 import android.view.Gravity
 import android.widget.RelativeLayout
 import androidx.core.view.isVisible
-import com.habitrpg.android.habitica.R
-import com.habitrpg.android.habitica.databinding.TextActionChipBinding
-import com.habitrpg.common.habitica.extensions.layoutInflater
+import com.habitrpg.android.emberkeep.R
+import com.habitrpg.android.emberkeep.databinding.TextActionChipBinding
+import com.habitrpg.common.emberkeep.extensions.layoutInflater
 
 open class TextActionChipView
     @JvmOverloads

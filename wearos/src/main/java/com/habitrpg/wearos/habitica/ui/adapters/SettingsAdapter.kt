@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.ui.adapters
+package com.habitrpg.wearos.emberkeep.ui.adapters
 
 import android.content.res.ColorStateList
 import android.view.View
@@ -6,15 +6,15 @@ import android.view.ViewGroup
 import androidx.appcompat.widget.SwitchCompat
 import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.RecyclerView
-import com.habitrpg.android.habitica.R
-import com.habitrpg.android.habitica.databinding.RowFooterBinding
-import com.habitrpg.android.habitica.databinding.RowSettingsBinding
-import com.habitrpg.android.habitica.databinding.RowSpacerBinding
-import com.habitrpg.common.habitica.extensions.dpToPx
-import com.habitrpg.common.habitica.extensions.layoutInflater
-import com.habitrpg.wearos.habitica.ui.viewHolders.BindableViewHolder
-import com.habitrpg.wearos.habitica.ui.viewHolders.FooterViewHolder
-import com.habitrpg.wearos.habitica.ui.viewHolders.SpacerViewHolder
+import com.habitrpg.android.emberkeep.R
+import com.habitrpg.android.emberkeep.databinding.RowFooterBinding
+import com.habitrpg.android.emberkeep.databinding.RowSettingsBinding
+import com.habitrpg.android.emberkeep.databinding.RowSpacerBinding
+import com.habitrpg.common.emberkeep.extensions.dpToPx
+import com.habitrpg.common.emberkeep.extensions.layoutInflater
+import com.habitrpg.wearos.emberkeep.ui.viewHolders.BindableViewHolder
+import com.habitrpg.wearos.emberkeep.ui.viewHolders.FooterViewHolder
+import com.habitrpg.wearos.emberkeep.ui.viewHolders.SpacerViewHolder
 
 class SettingsAdapter : BaseAdapter<SettingsItem>() {
     override fun onCreateViewHolder(

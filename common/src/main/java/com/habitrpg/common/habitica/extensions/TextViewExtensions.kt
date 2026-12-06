@@ -1,4 +1,4 @@
-package com.habitrpg.common.habitica.extensions
+package com.habitrpg.common.emberkeep.extensions
 
 import android.text.SpannableStringBuilder
 import android.text.Spanned
@@ -9,7 +9,7 @@ import android.text.style.URLSpan
 import android.view.View
 import android.widget.TextView
 
-class HabiticaClickableSpan(
+class emberkeepClickableSpan(
     val onClickAction: () -> Unit,
 ) : ClickableSpan() {
     override fun onClick(widget: View) {
@@ -30,7 +30,7 @@ fun TextView.handleUrlClicks(onClicked: ((String) -> Unit)? = null) {
             getSpans(0, length, URLSpan::class.java).forEach {
                 // add new clickable span at the same position
                 setSpan(
-                    HabiticaClickableSpan {
+                    emberkeepClickableSpan {
                         onClicked?.invoke(it.url)
                     },
                     getSpanStart(it),

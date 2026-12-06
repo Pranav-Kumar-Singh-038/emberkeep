@@ -22,7 +22,7 @@ from pathlib import Path
 from typing import Any
 
 USER_ID = "MOCK"
-DEFAULT_OUTPUT_DIR = Path("Habitica/src/main/assets/offline")
+DEFAULT_OUTPUT_DIR = Path("emberkeep/src/main/assets/offline")
 CATEGORY_ORDER = ("habits", "dailys", "todos", "rewards")
 ONLINE_USER_FIELDS = (
     "apiToken",
@@ -153,7 +153,7 @@ def validate(
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("user_data", type=Path, help="Path to habitica-user-data.json")
+    parser.add_argument("user_data", type=Path, help="Path to emberkeep-user-data.json")
     parser.add_argument(
         "--output-dir",
         type=Path,

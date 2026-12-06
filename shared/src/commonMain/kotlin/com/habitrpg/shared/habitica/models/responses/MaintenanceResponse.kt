@@ -1,4 +1,4 @@
-package com.habitrpg.shared.habitica.models.responses
+package com.habitrpg.shared.emberkeep.models.responses
 
 class MaintenanceResponse {
     var activeMaintenance: Boolean? = null

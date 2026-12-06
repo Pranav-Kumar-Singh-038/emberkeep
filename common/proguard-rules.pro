@@ -19,7 +19,7 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
--keep class com.habitrpg.common.habitica.** { *; }
+-keep class com.habitrpg.common.emberkeep.** { *; }
 
 -keep class com.caverock.androidsvg.** { *; }
 -keep class pl.droidsonroids.gif.** { *; }
@@ -27,5 +27,5 @@
 -dontwarn com.caverock.androidsvg.SVGParseException
 -dontwarn pl.droidsonroids.gif.GifDrawable
 -dontwarn java.lang.invoke.StringConcatFactory
--keep class com.habitrpg.common.habitica.** { *; }
--keep class com.habitrpg.shared.habitica.** { *; }
+-keep class com.habitrpg.common.emberkeep.** { *; }
+-keep class com.habitrpg.shared.emberkeep.** { *; }

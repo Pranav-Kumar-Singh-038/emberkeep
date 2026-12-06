@@ -28,7 +28,7 @@
     <string name="task_title_hint">Назва завдання</string>
     <string name="sync_data">Синхронізація даних</string>
     <string name="version_info">Версія %1$s (%2$d)</string>
-    <string name="log_out_of_habitica">Вийти з Emberkeep\?</string>
+    <string name="log_out_of_emberkeep">Вийти з Emberkeep\?</string>
     <string name="no_tasks">Створи %s щоб додати до цього списку</string>
     <string name="an_egg">яйце</string>
     <string name="a_potion">еліксир</string>

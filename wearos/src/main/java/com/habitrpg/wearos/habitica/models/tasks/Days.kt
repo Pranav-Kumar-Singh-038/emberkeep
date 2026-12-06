@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.models.tasks
+package com.habitrpg.wearos.emberkeep.models.tasks
 
 import android.os.Parcel
 import android.os.Parcelable

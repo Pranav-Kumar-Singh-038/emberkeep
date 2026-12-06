@@ -2,11 +2,11 @@
 <androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
         xmlns:app="http://schemas.android.com/apk/res-auto"
         xmlns:tools="http://schemas.android.com/tools"
-        tools:context="com.habitrpg.wearos.habitica.ui.activities.LoginActivity"
+        tools:context="com.habitrpg.wearos.emberkeep.ui.activities.LoginActivity"
         android:layout_width="match_parent"
         android:layout_height="match_parent">
 
-    <com.habitrpg.wearos.habitica.ui.views.HabiticaScrollView
+    <com.habitrpg.wearos.emberkeep.ui.views.emberkeepScrollView
             android:id="@+id/scroll_view"
             android:orientation="vertical"
             android:layout_width="match_parent"
@@ -48,7 +48,7 @@
                     android:textColor="@color/watch_white"
                     android:layout_marginBottom="18dp" />
 
-            <com.habitrpg.wearos.habitica.ui.views.ConnectedActionChipView
+            <com.habitrpg.wearos.emberkeep.ui.views.ConnectedActionChipView
                     android:id="@+id/sign_in_on_phone_button"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
@@ -56,7 +56,7 @@
                     app:chipImage="@drawable/handoff"
                     app:chipText="@string/sign_in_on_phone" />
 
-            <com.habitrpg.wearos.habitica.ui.views.TextActionChipView
+            <com.habitrpg.wearos.emberkeep.ui.views.TextActionChipView
                     android:id="@+id/other_button"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
@@ -64,7 +64,7 @@
                     app:chipImage="@drawable/ic_keyboard"
                     app:chipText="@string/other_options" />
 
-            <com.habitrpg.wearos.habitica.ui.views.TextActionChipView
+            <com.habitrpg.wearos.emberkeep.ui.views.TextActionChipView
                     android:id="@+id/google_login_button"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
@@ -72,7 +72,7 @@
                     app:chipImage="@drawable/google_icon"
                     app:chipText="@string/login_btn_google" />
 
-            <com.habitrpg.wearos.habitica.ui.views.ConnectedActionChipView
+            <com.habitrpg.wearos.emberkeep.ui.views.ConnectedActionChipView
                     android:id="@+id/register_button"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
@@ -80,12 +80,12 @@
                     app:chipImage="@drawable/handoff"
                     app:chipText="@string/create_account" />
         </LinearLayout>
-    </com.habitrpg.wearos.habitica.ui.views.HabiticaScrollView>
+    </com.habitrpg.wearos.emberkeep.ui.views.emberkeepScrollView>
 
-    <com.habitrpg.wearos.habitica.ui.views.TimeText
+    <com.habitrpg.wearos.emberkeep.ui.views.TimeText
             android:id="@+id/timeText"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:titleTextColor="@color/text_primary"
-            app:layout_behavior="com.habitrpg.wearos.habitica.util.TopScrollAwayBehavior" />
+            app:layout_behavior="com.habitrpg.wearos.emberkeep.util.TopScrollAwayBehavior" />
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

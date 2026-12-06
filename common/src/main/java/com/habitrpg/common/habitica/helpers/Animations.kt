@@ -1,4 +1,4 @@
-package com.habitrpg.common.habitica.helpers
+package com.habitrpg.common.emberkeep.helpers
 
 import android.view.View
 import android.view.ViewAnimationUtils
@@ -14,7 +14,7 @@ import android.view.animation.LinearInterpolator
 import android.view.animation.RotateAnimation
 import android.view.animation.TranslateAnimation
 import androidx.core.animation.doOnEnd
-import com.habitrpg.common.habitica.extensions.DataBindingUtils
+import com.habitrpg.common.emberkeep.extensions.DataBindingUtils
 import kotlin.math.hypot
 import kotlin.random.Random
 

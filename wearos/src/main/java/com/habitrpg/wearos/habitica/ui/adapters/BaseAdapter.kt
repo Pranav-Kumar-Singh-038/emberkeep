@@ -1,12 +1,12 @@
-package com.habitrpg.wearos.habitica.ui.adapters
+package com.habitrpg.wearos.emberkeep.ui.adapters
 
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
-import com.habitrpg.android.habitica.databinding.RowHeaderBinding
-import com.habitrpg.android.habitica.databinding.RowSpacerBinding
-import com.habitrpg.common.habitica.extensions.layoutInflater
-import com.habitrpg.wearos.habitica.ui.viewHolders.HeaderViewHolder
-import com.habitrpg.wearos.habitica.ui.viewHolders.SpacerViewHolder
+import com.habitrpg.android.emberkeep.databinding.RowHeaderBinding
+import com.habitrpg.android.emberkeep.databinding.RowSpacerBinding
+import com.habitrpg.common.emberkeep.extensions.layoutInflater
+import com.habitrpg.wearos.emberkeep.ui.viewHolders.HeaderViewHolder
+import com.habitrpg.wearos.emberkeep.ui.viewHolders.SpacerViewHolder
 
 abstract class BaseAdapter<D : Any> : RecyclerView.Adapter<RecyclerView.ViewHolder>() {
     var title: String = ""

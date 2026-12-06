@@ -1,8 +1,8 @@
-package com.habitrpg.wearos.habitica.helpers
+package com.habitrpg.wearos.emberkeep.helpers
 
 import com.google.firebase.Firebase
 import com.google.firebase.crashlytics.crashlytics
-import com.habitrpg.android.habitica.BuildConfig
+import com.habitrpg.android.emberkeep.BuildConfig
 
 object Analytics {
     private var hasConsent: Boolean = false

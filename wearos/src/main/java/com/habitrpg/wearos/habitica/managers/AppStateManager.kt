@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.managers
+package com.habitrpg.wearos.emberkeep.managers
 
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.ui.activities
+package com.habitrpg.wearos.emberkeep.ui.activities
 
 import android.os.Build
 import android.os.Bundle
@@ -7,9 +7,9 @@ import android.view.ViewOutlineProvider
 import android.widget.FrameLayout
 import androidx.activity.viewModels
 import androidx.lifecycle.lifecycleScope
-import com.habitrpg.android.habitica.databinding.ActivityAvatarBinding
-import com.habitrpg.common.habitica.extensions.dpToPx
-import com.habitrpg.wearos.habitica.ui.viewmodels.AvatarViewModel
+import com.habitrpg.android.emberkeep.databinding.ActivityAvatarBinding
+import com.habitrpg.common.emberkeep.extensions.dpToPx
+import com.habitrpg.wearos.emberkeep.ui.viewmodels.AvatarViewModel
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.flow.filterNotNull
 import kotlinx.coroutines.launch

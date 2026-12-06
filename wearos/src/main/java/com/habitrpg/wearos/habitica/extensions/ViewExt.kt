@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.extensions
+package com.habitrpg.wearos.emberkeep.extensions
 
 import android.view.View
 import android.view.ViewTreeObserver

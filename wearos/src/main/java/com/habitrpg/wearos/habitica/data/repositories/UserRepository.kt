@@ -1,8 +1,8 @@
-package com.habitrpg.wearos.habitica.data.repositories
+package com.habitrpg.wearos.emberkeep.data.repositories
 
-import com.habitrpg.wearos.habitica.data.ApiClient
-import com.habitrpg.wearos.habitica.models.NetworkResult
-import com.habitrpg.wearos.habitica.models.user.User
+import com.habitrpg.wearos.emberkeep.data.ApiClient
+import com.habitrpg.wearos.emberkeep.models.NetworkResult
+import com.habitrpg.wearos.emberkeep.models.user.User
 import javax.inject.Inject
 
 class UserRepository

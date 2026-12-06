@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.ui.views
+package com.habitrpg.wearos.emberkeep.ui.views
 
 import android.content.Context
 import android.graphics.Canvas
@@ -9,8 +9,8 @@ import android.graphics.drawable.BitmapDrawable
 import android.util.AttributeSet
 import android.widget.FrameLayout
 import androidx.core.content.ContextCompat
-import com.habitrpg.android.habitica.R
-import com.habitrpg.common.habitica.extensions.dpToPx
+import com.habitrpg.android.emberkeep.R
+import com.habitrpg.common.emberkeep.extensions.dpToPx
 
 class HabitDirectionPickerButton
     @JvmOverloads

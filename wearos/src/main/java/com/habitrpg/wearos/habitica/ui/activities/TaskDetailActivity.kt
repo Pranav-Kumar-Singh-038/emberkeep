@@ -1,15 +1,15 @@
-package com.habitrpg.wearos.habitica.ui.activities
+package com.habitrpg.wearos.emberkeep.ui.activities
 
 import android.content.Intent
 import android.os.Bundle
 import androidx.activity.viewModels
 import androidx.core.content.ContextCompat
 import androidx.core.view.isVisible
-import com.habitrpg.android.habitica.R
-import com.habitrpg.android.habitica.databinding.ActivityTaskDetailBinding
-import com.habitrpg.shared.habitica.models.tasks.TaskType
-import com.habitrpg.shared.habitica.models.tasks.streakString
-import com.habitrpg.wearos.habitica.ui.viewmodels.TaskDetailViewModel
+import com.habitrpg.android.emberkeep.R
+import com.habitrpg.android.emberkeep.databinding.ActivityTaskDetailBinding
+import com.habitrpg.shared.emberkeep.models.tasks.TaskType
+import com.habitrpg.shared.emberkeep.models.tasks.streakString
+import com.habitrpg.wearos.emberkeep.ui.viewmodels.TaskDetailViewModel
 import dagger.hilt.android.AndroidEntryPoint
 import java.text.DateFormat
 

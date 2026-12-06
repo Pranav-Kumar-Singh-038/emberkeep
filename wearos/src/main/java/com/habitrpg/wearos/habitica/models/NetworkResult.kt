@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.models
+package com.habitrpg.wearos.emberkeep.models
 
 sealed class NetworkResult<out T : Any> {
     val isResponseFresh: Boolean

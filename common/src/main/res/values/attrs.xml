@@ -12,7 +12,7 @@
         <attr name="showPet" format="boolean" />
         <attr name="showSleeping" format="boolean" />
     </declare-styleable>
-    <declare-styleable name="HabiticaProgressBar">
+    <declare-styleable name="emberkeepProgressBar">
         <attr name="barForegroundColor" />
         <attr name="barPendingColor" />
         <attr name="barBackgroundColor" />

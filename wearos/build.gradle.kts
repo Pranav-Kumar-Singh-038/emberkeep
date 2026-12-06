@@ -42,14 +42,14 @@ plugins {
 }
 
 extensions.configure<ApplicationExtension> {
-    namespace = "com.habitrpg.android.habitica"
+    namespace = "com.habitrpg.android.emberkeep"
     compileSdk =
         libs.versions.targetSdk
             .get()
             .toInt()
 
     defaultConfig {
-        applicationId = "com.habitrpg.android.habitica"
+        applicationId = "com.habitrpg.android.emberkeep"
         minSdk =
             libs.versions.minSdk
                 .get()
@@ -74,13 +74,13 @@ extensions.configure<ApplicationExtension> {
             ext["enableCrashlytics"] = false
             ext["alwaysUpdateBuildId"] = false
             enableUnitTestCoverage = true
-            resValue("string", "app_name", "Habitica Debug")
+            resValue("string", "app_name", "emberkeep Debug")
         }
         release {
             signingConfigs.asMap["release"]?.let { releaseSigning -> signingConfig = releaseSigning }
             isMinifyEnabled = false
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-            resValue("string", "app_name", "Habitica")
+            resValue("string", "app_name", "emberkeep")
         }
     }
 

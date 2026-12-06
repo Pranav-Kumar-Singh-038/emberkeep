@@ -1,7 +1,7 @@
-package com.habitrpg.shared.habitica.models.responses
+package com.habitrpg.shared.emberkeep.models.responses
 
-import com.habitrpg.shared.habitica.HParcel
-import com.habitrpg.shared.habitica.HParcelable
+import com.habitrpg.shared.emberkeep.HParcel
+import com.habitrpg.shared.emberkeep.HParcelable
 
 class TaskDirectionDataTemp {
     var drop: TaskDirectionDataDrop? = null

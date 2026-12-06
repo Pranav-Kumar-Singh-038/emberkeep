@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.ui.viewmodels
+package com.habitrpg.wearos.emberkeep.ui.viewmodels
 
 import android.content.Context
 import android.content.SharedPreferences
@@ -19,16 +19,16 @@ import com.google.android.gms.common.api.Scope
 import com.google.android.libraries.identity.googleid.GetSignInWithGoogleOption
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential
 import com.google.android.libraries.identity.googleid.GoogleIdTokenParsingException
-import com.habitrpg.android.habitica.BuildConfig
-import com.habitrpg.common.habitica.helpers.KeyHelper
-import com.habitrpg.common.habitica.models.auth.UserAuthResponse
-import com.habitrpg.common.habitica.models.auth.UserAuthSocial
-import com.habitrpg.common.habitica.models.auth.UserAuthSocialTokens
-import com.habitrpg.wearos.habitica.data.ApiClient
-import com.habitrpg.wearos.habitica.data.repositories.TaskRepository
-import com.habitrpg.wearos.habitica.data.repositories.UserRepository
-import com.habitrpg.wearos.habitica.managers.AppStateManager
-import com.habitrpg.wearos.habitica.util.ExceptionHandlerBuilder
+import com.habitrpg.android.emberkeep.BuildConfig
+import com.habitrpg.common.emberkeep.helpers.KeyHelper
+import com.habitrpg.common.emberkeep.models.auth.UserAuthResponse
+import com.habitrpg.common.emberkeep.models.auth.UserAuthSocial
+import com.habitrpg.common.emberkeep.models.auth.UserAuthSocialTokens
+import com.habitrpg.wearos.emberkeep.data.ApiClient
+import com.habitrpg.wearos.emberkeep.data.repositories.TaskRepository
+import com.habitrpg.wearos.emberkeep.data.repositories.UserRepository
+import com.habitrpg.wearos.emberkeep.managers.AppStateManager
+import com.habitrpg.wearos.emberkeep.util.ExceptionHandlerBuilder
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.tasks.await

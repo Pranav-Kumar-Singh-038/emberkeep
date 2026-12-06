@@ -29,7 +29,7 @@
             android:layout_height="wrap_content"
             android:orientation="vertical">
 
-        <com.habitrpg.wearos.habitica.ui.views.TaskTextView
+        <com.habitrpg.wearos.emberkeep.ui.views.TaskTextView
                 android:id="@+id/title"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"

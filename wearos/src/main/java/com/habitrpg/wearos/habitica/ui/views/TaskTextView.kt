@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.ui.views
+package com.habitrpg.wearos.emberkeep.ui.views
 
 import android.content.Context
 import android.text.Spannable
@@ -8,7 +8,7 @@ import android.text.TextUtils
 import android.text.style.ForegroundColorSpan
 import android.util.AttributeSet
 import androidx.appcompat.widget.AppCompatTextView
-import com.habitrpg.android.habitica.R
+import com.habitrpg.android.emberkeep.R
 
 /**
  * A custom [AppCompatTextView] that allows custom ellipsis and ellipsisColor.

@@ -1,4 +1,4 @@
-package com.habitrpg.common.habitica.models.notifications
+package com.habitrpg.common.emberkeep.models.notifications
 
 open class GroupTaskApprovedData : NotificationData {
     var groupId: String = ""

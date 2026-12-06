@@ -1,17 +1,17 @@
-package com.habitrpg.common.habitica.views
+package com.habitrpg.common.emberkeep.views
 
 import android.content.Context
 import android.util.AttributeSet
 import android.view.View
 import android.widget.FrameLayout
 import android.widget.LinearLayout
-import com.habitrpg.common.habitica.R
-import com.habitrpg.common.habitica.databinding.ProgressBarBinding
-import com.habitrpg.common.habitica.extensions.DataBindingUtils
-import com.habitrpg.common.habitica.extensions.layoutInflater
+import com.habitrpg.common.emberkeep.R
+import com.habitrpg.common.emberkeep.databinding.ProgressBarBinding
+import com.habitrpg.common.emberkeep.extensions.DataBindingUtils
+import com.habitrpg.common.emberkeep.extensions.layoutInflater
 import kotlin.math.min
 
-class HabiticaProgressBar
+class emberkeepProgressBar
     @JvmOverloads
     constructor(
         context: Context,
@@ -81,14 +81,14 @@ class HabiticaProgressBar
             val attributes =
                 context.theme?.obtainStyledAttributes(
                     attrs,
-                    R.styleable.HabiticaProgressBar,
+                    R.styleable.emberkeepProgressBar,
                     0,
                     0,
                 )
 
-            barForegroundColor = attributes?.getColor(R.styleable.HabiticaProgressBar_barForegroundColor, 0) ?: 0
-            barPendingColor = attributes?.getColor(R.styleable.HabiticaProgressBar_barPendingColor, 0) ?: 0
-            barBackgroundColor = attributes?.getColor(R.styleable.HabiticaProgressBar_barBackgroundColor, 0) ?: 0
+            barForegroundColor = attributes?.getColor(R.styleable.emberkeepProgressBar_barForegroundColor, 0) ?: 0
+            barPendingColor = attributes?.getColor(R.styleable.emberkeepProgressBar_barPendingColor, 0) ?: 0
+            barBackgroundColor = attributes?.getColor(R.styleable.emberkeepProgressBar_barBackgroundColor, 0) ?: 0
         }
 
         private fun setBarWeight(percent: Double) {

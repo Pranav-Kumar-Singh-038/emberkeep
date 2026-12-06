@@ -1,8 +1,8 @@
-package com.habitrpg.common.habitica.models
+package com.habitrpg.common.emberkeep.models
 
 import android.content.Context
 import androidx.core.content.ContextCompat
-import com.habitrpg.common.habitica.R
+import com.habitrpg.common.emberkeep.R
 
 class PlayerTier(
     val title: String,

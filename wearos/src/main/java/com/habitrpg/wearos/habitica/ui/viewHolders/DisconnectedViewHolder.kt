@@ -1,7 +1,7 @@
-package com.habitrpg.wearos.habitica.ui.viewHolders
+package com.habitrpg.wearos.emberkeep.ui.viewHolders
 
 import androidx.recyclerview.widget.RecyclerView
-import com.habitrpg.android.habitica.databinding.RowDisconnectedBinding
+import com.habitrpg.android.emberkeep.databinding.RowDisconnectedBinding
 
 class DisconnectedViewHolder(
     binding: RowDisconnectedBinding,

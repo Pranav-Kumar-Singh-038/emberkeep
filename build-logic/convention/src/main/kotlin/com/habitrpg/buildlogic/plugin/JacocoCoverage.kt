@@ -40,7 +40,7 @@ private val COVERAGE_GENERATED_CODE_EXCLUDES =
         "**/*Args\$*.class",
     )
 
-abstract class HabiticaJacocoReport : JacocoReport() {
+abstract class emberkeepJacocoReport : JacocoReport() {
     @get:InputFiles
     @get:PathSensitive(PathSensitivity.RELATIVE)
     abstract val classesJars: ListProperty<RegularFile>
@@ -72,7 +72,7 @@ internal fun Project.registerJacocoUnitTestCoverageReports() {
         val capitalizedVariantName = variantName.replaceFirstChar { it.uppercase() }
 
         val reportTask =
-            tasks.register("jacoco${capitalizedVariantName}UnitTestReport", HabiticaJacocoReport::class.java) {
+            tasks.register("jacoco${capitalizedVariantName}UnitTestReport", emberkeepJacocoReport::class.java) {
                 group = "Reporting"
                 description = "Generates a JaCoCo unit test coverage report for the $variantName variant, scoped to com.habitrpg code."
                 dependsOn("test${capitalizedVariantName}UnitTest")
@@ -115,6 +115,6 @@ internal fun Project.registerJacocoUnitTestCoverageReports() {
         variant.artifacts
             .forScope(ScopedArtifacts.Scope.PROJECT)
             .use(reportTask)
-            .toGet(ScopedArtifact.CLASSES, HabiticaJacocoReport::classesJars, HabiticaJacocoReport::classesDirectories)
+            .toGet(ScopedArtifact.CLASSES, emberkeepJacocoReport::classesJars, emberkeepJacocoReport::classesDirectories)
     }
 }

@@ -1,10 +1,10 @@
-package com.habitrpg.wearos.habitica.ui.viewHolders.tasks
+package com.habitrpg.wearos.emberkeep.ui.viewHolders.tasks
 
 import android.view.View
 import android.view.ViewGroup
 import android.widget.ImageView
-import com.habitrpg.android.habitica.databinding.RowDailyBinding
-import com.habitrpg.wearos.habitica.ui.views.TaskTextView
+import com.habitrpg.android.emberkeep.databinding.RowDailyBinding
+import com.habitrpg.wearos.emberkeep.ui.views.TaskTextView
 
 class DailyViewHolder(
     itemView: View,

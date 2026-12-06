@@ -22,7 +22,7 @@ plugins {
 
 tasks.register("allUnitTests", DefaultTask::class) {
     dependsOn(
-        ":Habitica:testProdDebugUnitTest",
+        ":emberkeep:testProdDebugUnitTest",
         ":wearos:testProdDebugUnitTest",
         ":common:testProdDebugUnitTest",
         ":shared:testAndroidHostTest",

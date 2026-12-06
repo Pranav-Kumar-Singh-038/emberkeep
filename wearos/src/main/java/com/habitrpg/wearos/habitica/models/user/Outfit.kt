@@ -1,6 +1,6 @@
-package com.habitrpg.wearos.habitica.models.user
+package com.habitrpg.wearos.emberkeep.models.user
 
-import com.habitrpg.shared.habitica.models.AvatarOutfit
+import com.habitrpg.shared.emberkeep.models.AvatarOutfit
 import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
 

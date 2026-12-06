@@ -1,6 +1,6 @@
-package com.habitrpg.shared.habitica
+package com.habitrpg.shared.emberkeep
 
-import com.habitrpg.shared.habitica.models.responses.TaskScoringResult
+import com.habitrpg.shared.emberkeep.models.responses.TaskScoringResult
 import kotlin.reflect.KClass
 
 actual class Platform actual constructor() {

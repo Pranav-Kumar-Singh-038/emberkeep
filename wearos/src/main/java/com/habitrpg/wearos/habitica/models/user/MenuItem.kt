@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.models.user
+package com.habitrpg.wearos.emberkeep.models.user
 
 import android.graphics.drawable.Drawable
 

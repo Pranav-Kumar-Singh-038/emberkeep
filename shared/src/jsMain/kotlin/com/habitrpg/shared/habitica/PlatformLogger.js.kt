@@ -1,6 +1,6 @@
 @file:OptIn(ExperimentalJsExport::class)
 
-package com.habitrpg.shared.habitica
+package com.habitrpg.shared.emberkeep
 
 @JsExport
 actual class PlatformLogger actual constructor() {

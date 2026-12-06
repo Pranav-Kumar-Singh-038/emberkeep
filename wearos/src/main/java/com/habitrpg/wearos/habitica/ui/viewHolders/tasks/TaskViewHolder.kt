@@ -1,9 +1,9 @@
-package com.habitrpg.wearos.habitica.ui.viewHolders.tasks
+package com.habitrpg.wearos.emberkeep.ui.viewHolders.tasks
 
 import android.view.View
-import com.habitrpg.wearos.habitica.models.tasks.Task
-import com.habitrpg.wearos.habitica.ui.viewHolders.BindableViewHolder
-import com.habitrpg.wearos.habitica.ui.views.TaskTextView
+import com.habitrpg.wearos.emberkeep.models.tasks.Task
+import com.habitrpg.wearos.emberkeep.ui.viewHolders.BindableViewHolder
+import com.habitrpg.wearos.emberkeep.ui.views.TaskTextView
 
 abstract class TaskViewHolder(
     itemView: View,

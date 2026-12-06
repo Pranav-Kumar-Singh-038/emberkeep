@@ -1,10 +1,10 @@
-package com.habitrpg.common.habitica.views
+package com.habitrpg.common.emberkeep.views
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.viewinterop.AndroidView
-import com.habitrpg.common.habitica.helpers.AppConfigManager
-import com.habitrpg.shared.habitica.models.Avatar
+import com.habitrpg.common.emberkeep.helpers.AppConfigManager
+import com.habitrpg.shared.emberkeep.models.Avatar
 
 @Composable
 fun ComposableAvatarView(

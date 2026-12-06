@@ -1,7 +1,7 @@
-package com.habitrpg.wearos.habitica.util
+package com.habitrpg.wearos.emberkeep.util
 
 import androidx.lifecycle.MutableLiveData
-import com.habitrpg.wearos.habitica.models.DisplayedError
+import com.habitrpg.wearos.emberkeep.models.DisplayedError
 
 interface ErrorPresenter {
     val errorValues: MutableLiveData<DisplayedError>

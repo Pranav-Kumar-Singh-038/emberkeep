@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.ui.activities
+package com.habitrpg.wearos.emberkeep.ui.activities
 
 import android.app.Activity
 import android.content.Intent
@@ -9,13 +9,13 @@ import androidx.appcompat.content.res.AppCompatResources
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.lifecycleScope
 import androidx.wear.widget.WearableLinearLayoutManager
-import com.habitrpg.android.habitica.R
-import com.habitrpg.android.habitica.databinding.ActivityMainBinding
-import com.habitrpg.shared.habitica.models.tasks.TaskType
-import com.habitrpg.wearos.habitica.models.user.MenuItem
-import com.habitrpg.wearos.habitica.ui.adapters.HubAdapter
-import com.habitrpg.wearos.habitica.ui.viewmodels.MainViewModel
-import com.habitrpg.wearos.habitica.util.HabiticaScrollingLayoutCallback
+import com.habitrpg.android.emberkeep.R
+import com.habitrpg.android.emberkeep.databinding.ActivityMainBinding
+import com.habitrpg.shared.emberkeep.models.tasks.TaskType
+import com.habitrpg.wearos.emberkeep.models.user.MenuItem
+import com.habitrpg.wearos.emberkeep.ui.adapters.HubAdapter
+import com.habitrpg.wearos.emberkeep.ui.viewmodels.MainViewModel
+import com.habitrpg.wearos.emberkeep.util.emberkeepScrollingLayoutCallback
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.flow.filterNotNull
 import kotlinx.coroutines.launch
@@ -35,7 +35,7 @@ class MainActivity : BaseActivity<ActivityMainBinding, MainViewModel>() {
         super.onCreate(savedInstanceState)
         binding.recyclerView.apply {
             layoutManager =
-                WearableLinearLayoutManager(this@MainActivity, HabiticaScrollingLayoutCallback())
+                WearableLinearLayoutManager(this@MainActivity, emberkeepScrollingLayoutCallback())
             adapter = this@MainActivity.adapter
         }
         lifecycleScope.launch {

@@ -1,4 +1,4 @@
-package com.habitrpg.shared.habitica
+package com.habitrpg.shared.emberkeep
 
 expect class PlatformLogger() {
     val enabled: Boolean

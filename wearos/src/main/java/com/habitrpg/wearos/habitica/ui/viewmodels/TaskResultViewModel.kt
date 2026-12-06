@@ -1,12 +1,12 @@
-package com.habitrpg.wearos.habitica.ui.viewmodels
+package com.habitrpg.wearos.emberkeep.ui.viewmodels
 
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.asLiveData
-import com.habitrpg.shared.habitica.models.responses.TaskScoringResult
-import com.habitrpg.wearos.habitica.data.repositories.TaskRepository
-import com.habitrpg.wearos.habitica.data.repositories.UserRepository
-import com.habitrpg.wearos.habitica.managers.AppStateManager
-import com.habitrpg.wearos.habitica.util.ExceptionHandlerBuilder
+import com.habitrpg.shared.emberkeep.models.responses.TaskScoringResult
+import com.habitrpg.wearos.emberkeep.data.repositories.TaskRepository
+import com.habitrpg.wearos.emberkeep.data.repositories.UserRepository
+import com.habitrpg.wearos.emberkeep.managers.AppStateManager
+import com.habitrpg.wearos.emberkeep.util.ExceptionHandlerBuilder
 import dagger.hilt.android.lifecycle.HiltViewModel
 import javax.inject.Inject
 

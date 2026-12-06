@@ -37,7 +37,7 @@
     <string name="some_food">etwas zu essen</string>
     <string name="all_done_today">Alles erledigt für heute!</string>
     <string name="disconnected">Verbindung getrennt</string>
-    <string name="log_out_of_habitica">Aus Emberkeep ausloggen\?</string>
+    <string name="log_out_of_emberkeep">Aus Emberkeep ausloggen\?</string>
     <string name="levelup_description">Du bist durch all deine harte Arbeit aufgestiegen!</string>
     <string name="no_tasks">Erstelle eine %s um sie der Liste hinzuzufügen</string>
 </resources>

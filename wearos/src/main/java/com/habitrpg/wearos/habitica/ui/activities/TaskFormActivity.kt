@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.ui.activities
+package com.habitrpg.wearos.emberkeep.ui.activities
 
 import android.app.Activity
 import android.content.Intent
@@ -10,10 +10,10 @@ import androidx.activity.viewModels
 import androidx.core.content.ContextCompat
 import androidx.core.view.isVisible
 import androidx.lifecycle.lifecycleScope
-import com.habitrpg.android.habitica.R
-import com.habitrpg.android.habitica.databinding.ActivityTaskFormBinding
-import com.habitrpg.shared.habitica.models.tasks.TaskType
-import com.habitrpg.wearos.habitica.ui.viewmodels.TaskFormViewModel
+import com.habitrpg.android.emberkeep.R
+import com.habitrpg.android.emberkeep.databinding.ActivityTaskFormBinding
+import com.habitrpg.shared.emberkeep.models.tasks.TaskType
+import com.habitrpg.wearos.emberkeep.ui.viewmodels.TaskFormViewModel
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.CoroutineExceptionHandler
 import kotlinx.coroutines.launch

@@ -1,6 +1,6 @@
 @file:Suppress("EXPECT_ACTUAL_CLASSIFIERS_ARE_IN_BETA_WARNING")
 
-package com.habitrpg.shared.habitica
+package com.habitrpg.shared.emberkeep
 
 import android.os.Parcelable
 import kotlinx.parcelize.Parcelize

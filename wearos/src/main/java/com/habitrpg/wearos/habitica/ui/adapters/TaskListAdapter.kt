@@ -1,12 +1,12 @@
-package com.habitrpg.wearos.habitica.ui.adapters
+package com.habitrpg.wearos.emberkeep.ui.adapters
 
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
-import com.habitrpg.android.habitica.databinding.RowTaskHeaderBinding
-import com.habitrpg.common.habitica.extensions.layoutInflater
-import com.habitrpg.wearos.habitica.models.tasks.Task
-import com.habitrpg.wearos.habitica.ui.viewHolders.HeaderTaskViewHolder
-import com.habitrpg.wearos.habitica.ui.viewHolders.tasks.TaskViewHolder
+import com.habitrpg.android.emberkeep.databinding.RowTaskHeaderBinding
+import com.habitrpg.common.emberkeep.extensions.layoutInflater
+import com.habitrpg.wearos.emberkeep.models.tasks.Task
+import com.habitrpg.wearos.emberkeep.ui.viewHolders.HeaderTaskViewHolder
+import com.habitrpg.wearos.emberkeep.ui.viewHolders.tasks.TaskViewHolder
 
 open class TaskListAdapter : BaseAdapter<Any>() {
     var onTaskScore: ((Task) -> Unit)? = null

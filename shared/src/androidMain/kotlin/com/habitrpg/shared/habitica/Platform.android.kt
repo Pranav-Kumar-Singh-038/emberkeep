@@ -1,4 +1,4 @@
-package com.habitrpg.shared.habitica
+package com.habitrpg.shared.emberkeep
 
 import android.os.Parcel
 import kotlin.reflect.KClass

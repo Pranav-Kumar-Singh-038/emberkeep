@@ -32,7 +32,7 @@ plugins {
 
 kotlin {
     android {
-        namespace = "com.habitrpg.shared.habitica"
+        namespace = "com.habitrpg.shared.emberkeep"
         compileSdk =
             libs.versions.targetSdk
                 .get()

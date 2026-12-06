@@ -37,7 +37,7 @@
     <string name="an_egg">een Ei</string>
     <string name="a_potion">een Toverdrank</string>
     <string name="some_food">Wat Voedsel</string>
-    <string name="log_out_of_habitica">Uitloggen bij Emberkeep\?</string>
+    <string name="log_out_of_emberkeep">Uitloggen bij Emberkeep\?</string>
     <string name="continue_on_your_phone">Ga verder op je telefoon</string>
     <string name="disconnected">Verbinding verbroken</string>
 </resources>

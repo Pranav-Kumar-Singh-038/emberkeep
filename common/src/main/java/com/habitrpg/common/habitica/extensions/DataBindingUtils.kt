@@ -1,4 +1,4 @@
-package com.habitrpg.common.habitica.extensions
+package com.habitrpg.common.emberkeep.extensions
 
 import android.content.Context
 import android.graphics.PorterDuff
@@ -13,9 +13,9 @@ import androidx.core.graphics.drawable.toBitmap
 import coil3.SingletonImageLoader
 import coil3.asDrawable
 import coil3.request.ImageRequest
-import com.habitrpg.common.habitica.R
-import com.habitrpg.common.habitica.helpers.SpriteSubstitutionManager
-import com.habitrpg.common.habitica.views.PixelArtView
+import com.habitrpg.common.emberkeep.R
+import com.habitrpg.common.emberkeep.helpers.SpriteSubstitutionManager
+import com.habitrpg.common.emberkeep.views.PixelArtView
 
 fun PixelArtView.loadImage(
     imageName: String?,
@@ -156,7 +156,7 @@ object DataBindingUtils {
         override fun willChangeBounds(): Boolean = true
     }
 
-    const val BASE_IMAGE_URL = "https://habitica-assets.s3.amazonaws.com/mobileApp/images/"
+    const val BASE_IMAGE_URL = "https://emberkeep-assets.s3.amazonaws.com/mobileApp/images/"
     private val FILEFORMAT_MAP: Map<String, String>
     private val FILENAME_MAP: Map<String, String>
 

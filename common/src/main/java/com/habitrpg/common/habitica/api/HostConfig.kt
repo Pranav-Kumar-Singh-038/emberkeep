@@ -1,11 +1,11 @@
-package com.habitrpg.common.habitica.api
+package com.habitrpg.common.emberkeep.api
 
 import android.content.Context
 import android.content.SharedPreferences
 import androidx.core.content.edit
-import com.habitrpg.common.habitica.BuildConfig
-import com.habitrpg.common.habitica.helpers.ExceptionHandler
-import com.habitrpg.common.habitica.helpers.KeyHelper
+import com.habitrpg.common.emberkeep.BuildConfig
+import com.habitrpg.common.emberkeep.helpers.ExceptionHandler
+import com.habitrpg.common.emberkeep.helpers.KeyHelper
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -54,10 +54,10 @@ class HostConfig {
             if (addressValid) {
                 this.address = address
             } else {
-                this.address = context.getString(com.habitrpg.common.habitica.R.string.base_url)
+                this.address = context.getString(com.habitrpg.common.emberkeep.R.string.base_url)
             }
         }
-        this.userID = sharedPreferences.getString(context.getString(com.habitrpg.common.habitica.R.string.SP_userID), null) ?: ""
+        this.userID = sharedPreferences.getString(context.getString(com.habitrpg.common.emberkeep.R.string.SP_userID), null) ?: ""
         scope.launch {
             try {
                 apiKey = loadAPIKey(sharedPreferences, keyHelper)

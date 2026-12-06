@@ -1,7 +1,7 @@
-package com.habitrpg.wearos.habitica.data.repositories
+package com.habitrpg.wearos.emberkeep.data.repositories
 
 import app.cash.turbine.test
-import com.habitrpg.wearos.habitica.models.user.User
+import com.habitrpg.wearos.emberkeep.models.user.User
 import io.kotest.core.spec.style.WordSpec
 import io.kotest.matchers.shouldBe
 

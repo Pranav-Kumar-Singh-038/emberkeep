@@ -1,4 +1,4 @@
-package com.habitrpg.common.habitica.helpers
+package com.habitrpg.common.emberkeep.helpers
 
 import androidx.compose.foundation.clickable
 import androidx.compose.runtime.Composable

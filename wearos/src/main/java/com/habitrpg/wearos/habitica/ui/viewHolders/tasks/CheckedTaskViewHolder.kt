@@ -1,12 +1,12 @@
-package com.habitrpg.wearos.habitica.ui.viewHolders.tasks
+package com.habitrpg.wearos.emberkeep.ui.viewHolders.tasks
 
 import android.content.res.ColorStateList
 import android.view.View
 import android.view.ViewGroup
 import android.widget.ImageView
 import androidx.core.content.ContextCompat
-import com.habitrpg.android.habitica.R
-import com.habitrpg.wearos.habitica.models.tasks.Task
+import com.habitrpg.android.emberkeep.R
+import com.habitrpg.wearos.emberkeep.models.tasks.Task
 
 abstract class CheckedTaskViewHolder(
     itemView: View,

@@ -30,7 +30,7 @@
     <string name="task_title_hint">Masukkan Judul Tugas</string>
     <string name="sync_data">Sinkronkan Data</string>
     <string name="hide_task_rewards">Sembunyikan hadiah dari tugas</string>
-    <string name="log_out_of_habitica">Keluar dari Emberkeep\?</string>
+    <string name="log_out_of_emberkeep">Keluar dari Emberkeep\?</string>
     <string name="no_tasks">Buat %s untuk ditambahkan ke daftar ini</string>
     <string name="an_egg">sebutir Telur</string>
     <string name="a_potion">sebuah Ramuan</string>

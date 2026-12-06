@@ -1,20 +1,20 @@
-package com.habitrpg.common.habitica.models
+package com.habitrpg.common.emberkeep.models
 
-import com.habitrpg.common.habitica.models.notifications.AchievementData
-import com.habitrpg.common.habitica.models.notifications.ChallengeWonData
-import com.habitrpg.common.habitica.models.notifications.FirstDropData
-import com.habitrpg.common.habitica.models.notifications.GroupTaskApprovedData
-import com.habitrpg.common.habitica.models.notifications.GroupTaskNeedsWorkData
-import com.habitrpg.common.habitica.models.notifications.GroupTaskRequiresApprovalData
-import com.habitrpg.common.habitica.models.notifications.GuildInvitationData
-import com.habitrpg.common.habitica.models.notifications.ItemReceivedData
-import com.habitrpg.common.habitica.models.notifications.LoginIncentiveData
-import com.habitrpg.common.habitica.models.notifications.NewChatMessageData
-import com.habitrpg.common.habitica.models.notifications.NewStuffData
-import com.habitrpg.common.habitica.models.notifications.NotificationData
-import com.habitrpg.common.habitica.models.notifications.PartyInvitationData
-import com.habitrpg.common.habitica.models.notifications.QuestInvitationData
-import com.habitrpg.common.habitica.models.notifications.UnallocatedPointsData
+import com.habitrpg.common.emberkeep.models.notifications.AchievementData
+import com.habitrpg.common.emberkeep.models.notifications.ChallengeWonData
+import com.habitrpg.common.emberkeep.models.notifications.FirstDropData
+import com.habitrpg.common.emberkeep.models.notifications.GroupTaskApprovedData
+import com.habitrpg.common.emberkeep.models.notifications.GroupTaskNeedsWorkData
+import com.habitrpg.common.emberkeep.models.notifications.GroupTaskRequiresApprovalData
+import com.habitrpg.common.emberkeep.models.notifications.GuildInvitationData
+import com.habitrpg.common.emberkeep.models.notifications.ItemReceivedData
+import com.habitrpg.common.emberkeep.models.notifications.LoginIncentiveData
+import com.habitrpg.common.emberkeep.models.notifications.NewChatMessageData
+import com.habitrpg.common.emberkeep.models.notifications.NewStuffData
+import com.habitrpg.common.emberkeep.models.notifications.NotificationData
+import com.habitrpg.common.emberkeep.models.notifications.PartyInvitationData
+import com.habitrpg.common.emberkeep.models.notifications.QuestInvitationData
+import com.habitrpg.common.emberkeep.models.notifications.UnallocatedPointsData
 
 class Notification {
     enum class Type(

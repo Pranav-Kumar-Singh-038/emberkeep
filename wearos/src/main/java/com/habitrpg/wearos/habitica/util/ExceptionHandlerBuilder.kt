@@ -1,9 +1,9 @@
-package com.habitrpg.wearos.habitica.util
+package com.habitrpg.wearos.emberkeep.util
 
 import android.util.Log
-import com.habitrpg.android.habitica.R
-import com.habitrpg.wearos.habitica.managers.AppStateManager
-import com.habitrpg.wearos.habitica.models.DisplayedError
+import com.habitrpg.android.emberkeep.R
+import com.habitrpg.wearos.emberkeep.managers.AppStateManager
+import com.habitrpg.wearos.emberkeep.models.DisplayedError
 import dagger.hilt.android.scopes.ViewModelScoped
 import kotlinx.coroutines.CoroutineExceptionHandler
 import java.io.IOException

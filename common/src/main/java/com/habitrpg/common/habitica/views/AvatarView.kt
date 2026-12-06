@@ -1,4 +1,4 @@
-package com.habitrpg.common.habitica.views
+package com.habitrpg.common.emberkeep.views
 
 import android.content.Context
 import android.graphics.Bitmap
@@ -23,13 +23,13 @@ import coil3.dispose
 import coil3.load
 import coil3.request.allowHardware
 import coil3.target.Target
-import com.habitrpg.common.habitica.BuildConfig
-import com.habitrpg.common.habitica.R
-import com.habitrpg.common.habitica.extensions.DataBindingUtils
-import com.habitrpg.common.habitica.extensions.dpToPx
-import com.habitrpg.common.habitica.helpers.AppConfigManager
-import com.habitrpg.common.habitica.helpers.SpriteSubstitutionManager
-import com.habitrpg.shared.habitica.models.Avatar
+import com.habitrpg.common.emberkeep.BuildConfig
+import com.habitrpg.common.emberkeep.R
+import com.habitrpg.common.emberkeep.extensions.DataBindingUtils
+import com.habitrpg.common.emberkeep.extensions.dpToPx
+import com.habitrpg.common.emberkeep.helpers.AppConfigManager
+import com.habitrpg.common.emberkeep.helpers.SpriteSubstitutionManager
+import com.habitrpg.shared.emberkeep.models.Avatar
 import java.util.EnumMap
 import java.util.concurrent.atomic.AtomicInteger
 

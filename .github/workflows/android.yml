@@ -29,7 +29,7 @@ jobs:
       matrix:
         module:
           - "common"
-          - "Habitica"
+          - "emberkeep"
           - "wearos"
     steps:
     - uses: actions/checkout@v7

@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.models
+package com.habitrpg.wearos.emberkeep.models
 
 class WearableHabitResponse<T> {
     var data: T? = null

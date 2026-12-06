@@ -1,4 +1,4 @@
-package com.habitrpg.shared.habitica.extensions
+package com.habitrpg.shared.emberkeep.extensions
 
 import kotlin.math.pow
 import kotlin.math.roundToInt

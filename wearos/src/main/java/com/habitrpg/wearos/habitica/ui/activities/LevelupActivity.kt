@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.ui.activities
+package com.habitrpg.wearos.emberkeep.ui.activities
 
 import android.os.Bundle
 import android.view.Gravity
@@ -7,10 +7,10 @@ import android.widget.FrameLayout
 import androidx.activity.viewModels
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.lifecycleScope
-import com.habitrpg.android.habitica.R
-import com.habitrpg.android.habitica.databinding.ActivityLevelupBinding
-import com.habitrpg.common.habitica.helpers.Animations
-import com.habitrpg.wearos.habitica.ui.viewmodels.LevelupViewModel
+import com.habitrpg.android.emberkeep.R
+import com.habitrpg.android.emberkeep.databinding.ActivityLevelupBinding
+import com.habitrpg.common.emberkeep.helpers.Animations
+import com.habitrpg.wearos.emberkeep.ui.viewmodels.LevelupViewModel
 import com.plattysoft.leonids.ParticleSystem
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.CoroutineExceptionHandler

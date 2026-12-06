@@ -12,7 +12,7 @@
     <string name="task_title_hint">Unesi Ime Zadatka</string>
     <string name="sync_data">Sinkroniziraj Podatke</string>
     <string name="hide_task_rewards">Sakrij nagrade zadataka</string>
-    <string name="log_out_of_habitica">Odjavi se iz Habitice\?</string>
+    <string name="log_out_of_emberkeep">Odjavi se iz Habitice\?</string>
     <string name="continue_on_your_phone">Nastavi na telefonu</string>
     <string name="all_done_today">Sve gotovo za danas!</string>
     <string name="starting_your_day">Početak vašeg dana...</string>

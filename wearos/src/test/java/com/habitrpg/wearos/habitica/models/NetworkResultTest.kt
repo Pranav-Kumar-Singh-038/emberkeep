@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.models
+package com.habitrpg.wearos.emberkeep.models
 
 import io.kotest.core.spec.style.WordSpec
 import io.kotest.matchers.shouldBe

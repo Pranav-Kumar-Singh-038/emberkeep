@@ -19,13 +19,13 @@ Emberkeep is a simple, private task and habit tracker for Android. Create habits
    ```
 2. Copy the example config files:
    ```sh
-   cp habitica.properties.example habitica.properties
-   cp habitica.resources.example habitica.resources
+   cp emberkeep.properties.example emberkeep.properties
+   cp emberkeep.resources.example emberkeep.resources
    ```
-3. Open the project in Android Studio, let Gradle sync, then run the `app` configuration.
+3. Open the project in Android Studio, let Gradle sync, then run the `emberkeep` configuration.
    To build from the command line:
    ```sh
-   ./gradlew :Habitica:assembleProdDebug
+   ./gradlew :emberkeep:assembleProdDebug
    ```
 
 The app is fully offline and does not require a server account.

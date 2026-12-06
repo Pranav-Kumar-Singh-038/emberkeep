@@ -1,13 +1,13 @@
-package com.habitrpg.wearos.habitica.ui.views
+package com.habitrpg.wearos.emberkeep.ui.views
 
 import android.animation.ValueAnimator
 import android.content.Context
 import android.graphics.Color
 import android.util.AttributeSet
 import androidx.constraintlayout.widget.ConstraintLayout
-import com.habitrpg.android.habitica.databinding.StatValueLayoutBinding
-import com.habitrpg.common.habitica.extensions.layoutInflater
-import com.habitrpg.common.habitica.helpers.NumberAbbreviator
+import com.habitrpg.android.emberkeep.databinding.StatValueLayoutBinding
+import com.habitrpg.common.emberkeep.extensions.layoutInflater
+import com.habitrpg.common.emberkeep.helpers.NumberAbbreviator
 
 class StatValueView
     @JvmOverloads

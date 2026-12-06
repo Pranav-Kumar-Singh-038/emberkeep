@@ -1,13 +1,13 @@
-package com.habitrpg.wearos.habitica.ui.views
+package com.habitrpg.wearos.emberkeep.ui.views
 
 import android.content.Context
 import android.content.res.Resources
 import android.util.AttributeSet
 import androidx.core.view.children
 import androidx.core.widget.NestedScrollView
-import com.habitrpg.common.habitica.extensions.dpToPx
+import com.habitrpg.common.emberkeep.extensions.dpToPx
 
-class HabiticaScrollView
+class emberkeepScrollView
     @JvmOverloads
     constructor(
         context: Context,

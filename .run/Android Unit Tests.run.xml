@@ -10,7 +10,7 @@
       </option>
       <option name="taskNames">
         <list>
-          <option value="Habitica:testProdDebugUnitTest" />
+          <option value="emberkeep:testProdDebugUnitTest" />
         </list>
       </option>
       <option name="vmOptions" />

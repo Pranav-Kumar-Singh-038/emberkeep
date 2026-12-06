@@ -1,0 +1,128 @@
+package com.habitrpg.android.emberkeep.ui.activities
+
+import android.annotation.SuppressLint
+import android.graphics.Typeface
+import android.os.Bundle
+import android.view.View
+import androidx.lifecycle.lifecycleScope
+import androidx.navigation.navArgs
+import com.google.android.material.bottomsheet.BottomSheetBehavior
+import com.habitrpg.android.emberkeep.R
+import com.habitrpg.android.emberkeep.data.SocialRepository
+import com.habitrpg.android.emberkeep.databinding.ActivityReportMessageBinding
+import com.habitrpg.android.emberkeep.ui.helpers.dismissKeyboard
+import com.habitrpg.common.emberkeep.helpers.ExceptionHandler
+import com.habitrpg.common.emberkeep.helpers.setMarkdown
+import dagger.hilt.android.AndroidEntryPoint
+import kotlinx.coroutines.launch
+import javax.inject.Inject
+
+@AndroidEntryPoint
+class ReportMessageActivity : BaseActivity() {
+    private lateinit var binding: ActivityReportMessageBinding
+
+    @Inject
+    lateinit var socialRepository: SocialRepository
+
+    private var raisedElevation = 0f
+
+    private var messageID: String? = null
+    private var groupID: String? = null
+    private var isReporting: Boolean = false
+
+    override fun getLayoutResId(): Int = R.layout.activity_report_message
+
+    override fun getContentView(layoutResId: Int?): View {
+        binding = ActivityReportMessageBinding.inflate(layoutInflater)
+        return binding.root
+    }
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setSupportActionBar(binding.toolbar)
+        supportActionBar?.title = ""
+        raisedElevation = binding.appbar.elevation
+        setStatusBarDim(true)
+
+        binding.bottomSheet.setOnTouchListener { _, _ -> true }
+        binding.touchOutside.setOnClickListener { finish() }
+        binding.reportExplanationTextview.setMarkdown(getString(R.string.report_explanation))
+
+        BottomSheetBehavior
+            .from<View>(binding.bottomSheet)
+            .addBottomSheetCallback(
+                object : BottomSheetBehavior.BottomSheetCallback() {
+                    @SuppressLint("SwitchIntDef")
+                    override fun onStateChanged(
+                        bottomSheet: View,
+                        newState: Int,
+                    ) {
+                        when (newState) {
+                            BottomSheetBehavior.STATE_HIDDEN -> finish()
+                            BottomSheetBehavior.STATE_EXPANDED -> setStatusBarDim(false)
+                            else -> setStatusBarDim(true)
+                        }
+                    }
+
+                    override fun onSlide(
+                        bottomSheet: View,
+                        slideOffset: Float,
+                    ) {
+                        // no op
+                    }
+                },
+            )
+
+        val args = navArgs<ReportMessageActivityArgs>().value
+        messageID = args.messageID
+        groupID = args.groupID
+        binding.titleTextView.text = getString(R.string.report_message_title, args.profileName)
+        binding.messageTextView.text = args.text
+
+        binding.reportButton.setOnClickListener { reportMessage() }
+        binding.closeButton.setOnClickListener { finish() }
+    }
+
+    override fun onBackPressed() {
+        super.onBackPressed()
+        finish()
+    }
+
+    private fun reportMessage() {
+        if (isReporting) {
+            return
+        }
+        isReporting = true
+        messageID?.let {
+            lifecycleScope.launch(
+                ExceptionHandler.coroutine {
+                    isReporting = false
+                },
+            ) {
+                socialRepository.flagMessage(
+                    messageID ?: "",
+                    binding.additionalInfoEdittext.text.toString(),
+                    groupID,
+                )
+                finish()
+            }
+        }
+    }
+
+    private fun setStatusBarDim(dim: Boolean) {
+        if (dim) {
+            binding.appbar.elevation = 0f
+            binding.closeButton.visibility = View.GONE
+            binding.toolbarTitle.setTypeface(null, Typeface.BOLD)
+        } else {
+            binding.appbar.elevation = 8f
+            binding.closeButton.visibility = View.VISIBLE
+            binding.toolbarTitle.setTypeface(null, Typeface.NORMAL)
+        }
+    }
+
+    override fun finish() {
+        dismissKeyboard()
+        super.finish()
+    }
+}

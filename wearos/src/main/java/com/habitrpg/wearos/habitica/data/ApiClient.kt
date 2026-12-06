@@ -1,17 +1,17 @@
-package com.habitrpg.wearos.habitica.data
+package com.habitrpg.wearos.emberkeep.data
 
 import android.content.Context
 import android.net.ConnectivityManager
 import android.net.NetworkCapabilities
-import com.habitrpg.common.habitica.BuildConfig
-import com.habitrpg.common.habitica.api.HostConfig
-import com.habitrpg.common.habitica.api.Server
-import com.habitrpg.common.habitica.models.auth.UserAuthSocial
-import com.habitrpg.shared.habitica.models.responses.ErrorResponse
-import com.habitrpg.wearos.habitica.managers.AppStateManager
-import com.habitrpg.wearos.habitica.models.NetworkResult
-import com.habitrpg.wearos.habitica.models.WearableHabitResponse
-import com.habitrpg.wearos.habitica.models.tasks.Task
+import com.habitrpg.common.emberkeep.BuildConfig
+import com.habitrpg.common.emberkeep.api.HostConfig
+import com.habitrpg.common.emberkeep.api.Server
+import com.habitrpg.common.emberkeep.models.auth.UserAuthSocial
+import com.habitrpg.shared.emberkeep.models.responses.ErrorResponse
+import com.habitrpg.wearos.emberkeep.managers.AppStateManager
+import com.habitrpg.wearos.emberkeep.models.NetworkResult
+import com.habitrpg.wearos.emberkeep.models.WearableHabitResponse
+import com.habitrpg.wearos.emberkeep.models.tasks.Task
 import com.squareup.moshi.JsonAdapter
 import com.squareup.moshi.Moshi
 import com.squareup.moshi.kotlin.reflect.KotlinJsonAdapterFactory
@@ -151,7 +151,7 @@ class ApiClient
                         }
                         builder =
                             builder
-                                .header("x-client", "habitica-android")
+                                .header("x-client", "emberkeep-android")
                                 .header("x-user-timezoneOffset", timezoneOffset.toString())
                         if (userAgent != null) {
                             builder = builder.header("user-agent", userAgent)

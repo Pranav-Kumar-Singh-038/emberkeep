@@ -30,7 +30,7 @@
     <string name="sync_data">Verileri Eşle</string>
     <string name="hide_task_rewards">Görev ödüllerini gizle</string>
     <string name="version_info">Sürüm %1$s (%2$d)</string>
-    <string name="log_out_of_habitica">Emberkeep oturumunu kapatıyor musun\?</string>
+    <string name="log_out_of_emberkeep">Emberkeep oturumunu kapatıyor musun\?</string>
     <string name="no_tasks">Bu listeye ekli bir %s oluştur</string>
     <string name="an_egg">bir Yumurta</string>
     <string name="a_potion">bir İksir</string>

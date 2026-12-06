@@ -1,4 +1,4 @@
-package com.habitrpg.shared.habitica
+package com.habitrpg.shared.emberkeep
 
 actual class PlatformLogger {
     actual val enabled: Boolean

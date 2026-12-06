@@ -1,4 +1,4 @@
-package com.habitrpg.common.habitica.helpers
+package com.habitrpg.common.emberkeep.helpers
 
 import android.annotation.SuppressLint
 import androidx.core.os.LocaleListCompat

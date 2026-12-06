@@ -1,4 +1,4 @@
-package com.habitrpg.common.habitica.helpers
+package com.habitrpg.common.emberkeep.helpers
 
 import android.view.View
 import android.view.ViewGroup
@@ -9,12 +9,12 @@ import androidx.compose.ui.platform.ComposeView
 import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.RecyclerView
-import com.habitrpg.common.habitica.R
-import com.habitrpg.common.habitica.databinding.EmptyItemBinding
-import com.habitrpg.common.habitica.databinding.FailedItemBinding
-import com.habitrpg.common.habitica.extensions.inflate
-import com.habitrpg.common.habitica.theme.HabiticaTheme
-import com.habitrpg.common.habitica.views.HabiticaCircularProgressView
+import com.habitrpg.common.emberkeep.R
+import com.habitrpg.common.emberkeep.databinding.EmptyItemBinding
+import com.habitrpg.common.emberkeep.databinding.FailedItemBinding
+import com.habitrpg.common.emberkeep.extensions.inflate
+import com.habitrpg.common.emberkeep.theme.emberkeepTheme
+import com.habitrpg.common.emberkeep.views.emberkeepCircularProgressView
 
 data class EmptyItem(
     var title: String,
@@ -104,8 +104,8 @@ class RecyclerViewStateAdapter(
                 animation1.fillAfter = true
                 view.findViewById<ComposeView>(R.id.compose_view).startAnimation(animation1)
                 view.findViewById<ComposeView>(R.id.compose_view).setContent {
-                    HabiticaTheme {
-                        HabiticaCircularProgressView(Modifier.size(60.dp))
+                    emberkeepTheme {
+                        emberkeepCircularProgressView(Modifier.size(60.dp))
                     }
                 }
                 object : RecyclerView.ViewHolder(view) {}

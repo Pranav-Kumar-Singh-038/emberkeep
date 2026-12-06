@@ -1,4 +1,4 @@
-package com.habitrpg.wearos.habitica.util
+package com.habitrpg.wearos.emberkeep.util
 
 import android.content.Context
 import android.util.AttributeSet

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="HabiticaAppTheme" parent="Theme.AppCompat">
+    <style name="emberkeepAppTheme" parent="Theme.AppCompat">
         <item name="android:windowBackground">@color/watch_black</item>
         <item name="background">@color/watch_black</item>
         <item name="fontFamily">sans-serif</item>
@@ -13,7 +13,7 @@
              drawable. -->
         <item name="windowSplashScreenAnimatedIcon">@drawable/splash_screen</item>
         <!-- Set the theme of the Activity that follows your splash screen. -->
-        <item name="postSplashScreenTheme">@style/HabiticaAppTheme</item>
+        <item name="postSplashScreenTheme">@style/emberkeepAppTheme</item>
     </style>
 
     <style name="Chip">

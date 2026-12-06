@@ -1,13 +1,13 @@
-package com.habitrpg.wearos.habitica.data.repositories
+package com.habitrpg.wearos.emberkeep.data.repositories
 
-import com.habitrpg.shared.habitica.models.responses.TaskDirection
-import com.habitrpg.shared.habitica.models.responses.TaskScoringResult
-import com.habitrpg.shared.habitica.models.tasks.TaskType
-import com.habitrpg.shared.habitica.models.tasks.TasksOrder
-import com.habitrpg.wearos.habitica.data.ApiClient
-import com.habitrpg.wearos.habitica.models.tasks.Task
-import com.habitrpg.wearos.habitica.models.tasks.TaskList
-import com.habitrpg.wearos.habitica.models.user.User
+import com.habitrpg.shared.emberkeep.models.responses.TaskDirection
+import com.habitrpg.shared.emberkeep.models.responses.TaskScoringResult
+import com.habitrpg.shared.emberkeep.models.tasks.TaskType
+import com.habitrpg.shared.emberkeep.models.tasks.TasksOrder
+import com.habitrpg.wearos.emberkeep.data.ApiClient
+import com.habitrpg.wearos.emberkeep.models.tasks.Task
+import com.habitrpg.wearos.emberkeep.models.tasks.TaskList
+import com.habitrpg.wearos.emberkeep.models.user.User
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.emptyFlow
 import javax.inject.Inject

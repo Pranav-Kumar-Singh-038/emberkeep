@@ -1,4 +1,4 @@
-package com.habitrpg.common.habitica.helpers
+package com.habitrpg.common.emberkeep.helpers
 
 object EmojiMap {
     val emojiMap: MutableMap<Int, String> = HashMap()
