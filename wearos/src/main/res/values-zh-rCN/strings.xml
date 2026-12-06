@@ -16,7 +16,7 @@
     <string name="task_title_hint">输入任务标题</string>
     <string name="save">保存</string>
     <string name="hide_task_rewards">隐藏任务奖励</string>
-    <string name="log_out_of_habitica">登出Habitica？</string>
+    <string name="log_out_of_habitica">登出Emberkeep？</string>
     <string name="no_tasks">创建一个 %s 添加到此列表</string>
     <string name="an_egg">一枚蛋</string>
     <string name="some_food">一些食物</string>

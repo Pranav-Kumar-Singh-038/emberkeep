@@ -11,7 +11,7 @@
     <string name="SP_APIToken_title">API Token</string>
     <string name="SP_APIToken_summary">Din API Token</string>
     <string name="Language_title">Språk</string>
-    <string name="Language_summary">Ändra Habiticas språk</string>
+    <string name="Language_summary">Ändra Emberkeeps språk</string>
     <string name="PS_contact_title">Kontakta mig</string>
     <string name="pref_account_header">Konto</string>
     <string name="pref_first_day_of_the_week_title">Veckans första dag</string>
@@ -210,13 +210,13 @@
     <string name="invite_existing_users">Bjud in existerande spelare</string>
     <string name="send">Skicka</string>
     <string name="invite">Hitta medlemmar</string>
-    <string name="invite_email_description">Om en vän går med i Habitica via din e-postadress kommer de automatiskt att bjudas in till ditt sällskap!</string>
+    <string name="invite_email_description">Om en vän går med i Emberkeep via din e-postadress kommer de automatiskt att bjudas in till ditt sällskap!</string>
     <string name="add_invites">Lägg till inbjudningar</string>
     <string name="email">Mail</string>
     <string name="share_using">Dela användning</string>
-    <string name="share_levelup">Jag kom till level %d i #Habitica genom att förbättra mina vanor i verkliga livet!</string>
-    <string name="share_hatched">Jag kläckte just ett %1$s %2$s husdjur i #Habitica genom att slutföra mina uppgifter!</string>
-    <string name="share_raised">Jag fick just ett %1$s riddjur i #Habitica genom att slutföra mina uppgifter!</string>
+    <string name="share_levelup">Jag kom till level %d i #Emberkeep genom att förbättra mina vanor i verkliga livet!</string>
+    <string name="share_hatched">Jag kläckte just ett %1$s %2$s husdjur i #Emberkeep genom att slutföra mina uppgifter!</string>
+    <string name="share_raised">Jag fick just ett %1$s riddjur i #Emberkeep genom att slutföra mina uppgifter!</string>
     <string name="open_in_store">Öppna Play Store</string>
     <string name="change_class_confirmation">Vill du byta din klass för 3 juveler\?</string>
     <string name="change_class_equipment_warning">Det här kommer att ge tillbaka dina egenskapspoäng, ändra vilken utrustning som är upplåst i butiker och ändra dina tillgängliga Färdigheter.</string>
@@ -226,7 +226,7 @@
     <string name="seasonalShop">Säsongsaffären</string>
     <string name="empty_inbox">Du har inga meddelanden. Du kan skicka ett nytt meddelande till en spelare från deras allmäna chatt-meddelanden!</string>
     <string name="party_invite">Lås upp genom att bjuda in vänner</string>
-    <string name="login_incentive">Lås upp genom att logga in på Habitica regelbundet</string>
+    <string name="login_incentive">Lås upp genom att logga in på Emberkeep regelbundet</string>
     <string name="create_account">Lås upp genom att skapa ett konto</string>
     <string name="successful_purchase">Köpt %1$s</string>
     <string name="chat_message_copied">Meddelandet kopierades till anslagstavlan</string>
@@ -237,25 +237,25 @@
     <string name="choose_recipient_title">Välj mottagare</string>
     <string name="action_continue">Fortsätt</string>
     <string name="invited_to_party">Du har bjudits in till ett sällskap!</string>
-    <string name="stats_widget_label">Habitica statisktik</string>
+    <string name="stats_widget_label">Emberkeep statisktik</string>
     <string name="add_task">Lägg till uppgift</string>
     <string name="add_habit">Lägg till vana</string>
     <string name="add_daily">Lägg till daglig utmaning</string>
     <string name="add_todo">Lägg till Att Göra</string>
     <string name="add_reward">Lägg till belöning</string>
     <string name="all_dailies_completed">Du slutförde alla dina dagliga utmaningar. Bra jobbat!</string>
-    <string name="widget_habit_button">Habitica gör vana</string>
-    <string name="widget_dailies">Habitica daglig utmaning</string>
-    <string name="widget_todo_list">Habitica Att Göra-lista</string>
+    <string name="widget_habit_button">Emberkeep gör vana</string>
+    <string name="widget_dailies">Emberkeep daglig utmaning</string>
+    <string name="widget_todo_list">Emberkeep Att Göra-lista</string>
     <string name="google_services_missing">Google play services kunde inte hittas.</string>
-    <string name="support_habitica">Stöd Habitica</string>
+    <string name="support_habitica">Stöd Emberkeep</string>
     <string name="skill_transformation_use">Använd</string>
     <string name="hatching_market_info">Får du inte rätt fynd? Kolla in Marknaden!</string>
     <string name="feeding_market_info">Behöver du annan mat? Köp mer från marknaden!</string>
     <string name="open_market">Öppen Marknad</string>
-    <string name="cds_description">Dina Dagliga Utmaningar kommer att återställas första gången du använder Habitica efter %1$s. Se till att du har gjort klart dina Dagliga Utmaningar innan dess!</string>
+    <string name="cds_description">Dina Dagliga Utmaningar kommer att återställas första gången du använder Emberkeep efter %1$s. Se till att du har gjort klart dina Dagliga Utmaningar innan dess!</string>
     <string name="AudioTheme_title">Ljudtema</string>
-    <string name="AudioTheme_summary">Ändra Habitica\'s Ljudtema</string>
+    <string name="AudioTheme_summary">Ändra Emberkeep\'s Ljudtema</string>
     <!--Login Incentives-->
     <string name="see_you_tomorrow">Ses imorgon!</string>
     <string name="belongs_to_challenge">Tillhör utmaningen</string>
@@ -270,7 +270,7 @@
     <string name="subscription">Prenumeration</string>
     <string name="active">Aktiv</string>
     <string name="cancel_subscription">Avbryt prenumeration</string>
-    <string name="visit_habitica_website">Besök Habiticas hemsida</string>
+    <string name="visit_habitica_website">Besök Emberkeeps hemsida</string>
     <string name="current_bonuses">Aktuella bonusar</string>
     <string name="months_subscribed">Prenumererade månader</string>
     <string name="current_hourclasses">Nuvarande Mystiska timglas</string>
@@ -293,7 +293,7 @@
     <string name="not_part_of_a_challenge">Du är inte med i några utmaningar!</string>
     <string name="inbox">Meddelanden</string>
     <string name="special">Speciell</string>
-    <string name="gem_for_gold_description">För att du prenumererar på Habitica så kan du köpa ett antal Juveler varje månad för Guld.</string>
+    <string name="gem_for_gold_description">För att du prenumererar på Emberkeep så kan du köpa ett antal Juveler varje månad för Guld.</string>
     <string name="gem_shop">Juvel</string>
     <string name="mystery_item">Mysteriskt Objekt</string>
     <string name="myster_item_notes">Varje månad får prenumeranter ett mysteriskt objekt. Den är oftast utgiven ungefär en vecka innan slutet av månaden.</string>
@@ -337,8 +337,8 @@
     <string name="maintenance">Underhåll</string>
     <string name="reload_content">Ladda om innehåll</string>
     <string name="repeat_summary">Repeterar %1$s varje %2$s %3$s %4$s</string>
-    <string name="no_billing_gems">Din enhet har inte någon av de betalningsmetoder som stödjs. Var vänlig använda Habiticas webbsida om du vill köpa juveler.</string>
-    <string name="no_billing_subscriptions">Din enhet har inte någon av de betalningsmetoder som stödjs. Var vänlig använda Habiticas webbsida om du vill köpa ett abonnemang.</string>
+    <string name="no_billing_gems">Din enhet har inte någon av de betalningsmetoder som stödjs. Var vänlig använda Emberkeeps webbsida om du vill köpa juveler.</string>
+    <string name="no_billing_subscriptions">Din enhet har inte någon av de betalningsmetoder som stödjs. Var vänlig använda Emberkeeps webbsida om du vill köpa ett abonnemang.</string>
     <string name="save">Spara</string>
     <string name="location">Plats</string>
     <string name="tasks">Uppgifter</string>
@@ -405,7 +405,7 @@
     <string name="fix_character_values">Fixa Karaktärvärden</string>
     <string name="saving">Sparar</string>
     <string name="forgot_password_title">Maila en Lösenordsåterställnings-länk</string>
-    <string name="forgot_password_description">Skriv in ditt användarnamn eller den e-postadress du använde för att registrera ditt Habitica konto.</string>
+    <string name="forgot_password_description">Skriv in ditt användarnamn eller den e-postadress du använde för att registrera ditt Emberkeep konto.</string>
     <string name="ok">OK</string>
     <string name="profile">Profil</string>
     <string name="profile_summary">Redigera din offentliga profil.</string>
@@ -461,7 +461,7 @@
     <string name="about_give_us_feedback">Ge oss feedback!</string>
     <string name="about_rate_our_app">Betygsätt vår app</string>
     <string name="empty_title_habits_filtered">Inga Vanor</string>
-    <string name="welcome_text">Åh, du måste vara ny här. Jag är Justin, jag kommer vara din guide i Habitica.
+    <string name="welcome_text">Åh, du måste vara ny här. Jag är Justin, jag kommer vara din guide i Emberkeep.
 \n
 \nFör det första, vad borde vi kalla dig\? Känn dig fri att ändra vad jag valde. När du är klar, låt oss skapa din karaktär!</string>
     <string name="register_btn_google">Registrera med Google</string>
@@ -474,9 +474,9 @@
     <string name="gem_purchase_listitem1">Coola kostymer för din karaktär</string>
     <string name="gem_purchase_toolbartitle">Köp</string>
     <string name="create_account_short">skapa ett konto</string>
-    <string name="login_incentive_short">logga in till Habitica regelbundet</string>
+    <string name="login_incentive_short">logga in till Emberkeep regelbundet</string>
     <string name="party_invite_short">Hitta medlemmar</string>
-    <string name="invite_username_description">Om du redan har vänner som använder Habitica, bjud in dem genom användarnamn här.</string>
+    <string name="invite_username_description">Om du redan har vänner som använder Emberkeep, bjud in dem genom användarnamn här.</string>
     <string name="remaining_weeks">%d veckor kvar</string>
     <string name="remaining_1week">1 vecka kvar</string>
     <string name="remaining_months">%d månader kvar</string>
@@ -580,7 +580,7 @@
     <string name="expand_notes">Läser Mer</string>
     <string name="short_name">Kort Namn</string>
     <string name="report">Rapportera</string>
-    <string name="no_party_title">Spel Habitica i en Sällskap</string>
+    <string name="no_party_title">Spel Emberkeep i en Sällskap</string>
     <string name="questShop">Uppdrag</string>
     <string name="triadBingoTitle"/>
     <string name="mountMasterTitle">Riddjur Bemästra</string>
@@ -590,7 +590,7 @@
     <string name="fedPetTitle">Mat en Husdjur</string>
     <string name="hatchedPetTitle">Kläckte en Husdjur</string>
     <string name="hatch">Kläck</string>
-    <string name="habitica_questions">Habitica Frågor</string>
+    <string name="habitica_questions">Emberkeep Frågor</string>
     <string name="equipment_str">STY:</string>
     <string name="equipment_con">TÅL:</string>
     <string name="equipment_per">UPP:</string>
@@ -600,7 +600,7 @@
     <string name="purchase_equipment_title">Köp Utrustning</string>
     <string name="gift_gems">Ge Juveler</string>
     <string name="two_handed">Två-Handar</string>
-    <string name="setup_task_join_habitica">Gå med i Habitica (Bocka av mig!)</string>
+    <string name="setup_task_join_habitica">Gå med i Emberkeep (Bocka av mig!)</string>
     <string name="limitations">Begränsningar</string>
     <string name="how_it_works">Hur det funkar</string>
     <string name="x_to_y">%1$s till %2$s</string>
@@ -655,14 +655,14 @@
         <item quantity="one">Varje dag</item>
         <item quantity="other">Var %d dag</item>
     </plurals>
-    <string name="about_habitica_open_source">Habitica finns tillgänglig som programvara med öppen källkod på GitHub</string>
+    <string name="about_habitica_open_source">Emberkeep finns tillgänglig som programvara med öppen källkod på GitHub</string>
     <string name="levelup_detail">Genom att uppnå dina mål i verkliga livet så har du gått upp en nivå och är nu helt helad!</string>
     <string name="exact_alarm_system_settings_title">`Larm &amp; Påminnelser` inaktiverade`</string>
     <string name="exact_alarm_system_settings_reminders">Påminnelser kan bli försenade eftersom behörigheter inte är aktiverade. Tryck för att se och uppdatera behörigheterna.</string>
     <string name="exact_alarm_system_settings_description">Tillåt `Larm &amp; Påminnelser` i Inställningar för att säkerställa att påminnelser visas vid schemalagd tid</string>
-    <string name="push_notification_system_settings_reminders">Tillåt Habitica-aviseringar i Inställningar för att ta emot påminnelser</string>
+    <string name="push_notification_system_settings_reminders">Tillåt Emberkeep-aviseringar i Inställningar för att ta emot påminnelser</string>
     <string name="push_notification_system_settings_title">Aviseringar inaktiverade</string>
-    <string name="push_notification_system_settings_description">Tillåt Habitica-aviseringar i Inställningar för att ta emot push-notiser</string>
+    <string name="push_notification_system_settings_description">Tillåt Emberkeep-aviseringar i Inställningar för att ta emot push-notiser</string>
     <string name="positive_sentence">positiv</string>
     <string name="negative_sentence">negativ</string>
     <string name="usernames_party">%s:s Sällskap</string>
@@ -680,12 +680,12 @@
     <string name="discard">Kasta bort</string>
     <string name="warrior_description">Krigare slår fler kritiska träffar och gör stor skada mot bossar. Spela som Krigare om du vill besegra monster enkelt! Krigare gagnas av att ha höga Egenskaper i Styrka.</string>
     <string name="class_changed_description">Du kan nu använda %s Färdigheter och köpa utrustning från butiker. Öka nivån för att få Egenskapspoäng du kan använda för att få kraftfullare färdigheter.</string>
-    <string name="inn_description">Behöver du en paus\? Spana in Daniels Värdshus för att pausa några av Habiticas svårare spelmekanismer:
+    <string name="inn_description">Behöver du en paus\? Spana in Daniels Värdshus för att pausa några av Emberkeeps svårare spelmekanismer:
 \n
 \n• Dina missade Dagliga uppgifter kommer inte att skada dig (bossar gör fortfarande skada från andra Gruppmedlemmars missade Dagliga uppgifter)
 \n• Dina Task-streaks och Habit-räknare kommer inte att återställas
 \n• Din skada på Uppdragsbossen eller insamlade föremål kommer att förbli väntande tills du lämnar Värdshuset</string>
-    <string name="gem_purchase_title">Att köpa juveler stödjer utvecklarna och hjälper till att hålla Habitica igång</string>
+    <string name="gem_purchase_title">Att köpa juveler stödjer utvecklarna och hjälper till att hålla Emberkeep igång</string>
     <string name="gem_purchase_subtitle">Juveler låter dig köpa roliga extragrejer till ditt konto</string>
     <string name="gem_purchase_listitem3">Uppdrag som belönar dig med husdjursägg</string>
     <string name="gem_purchase_listitem4">Möjligheten att byta klass innan du når nivå 100</string>
@@ -699,7 +699,7 @@
     <string name="insufficientGoldTitle">Inte tillräckligt med Guld</string>
     <string name="create_challenge">Skapa utmaning</string>
     <string name="challenge_create_error_tavern_one_gem">Du behöver minst 1 juvel för att skapa en offentlig utmaning.</string>
-    <string name="subscribe_title">Att prenumerera stöder vårt lilla team och hjälper till att hålla Habitica igång</string>
+    <string name="subscribe_title">Att prenumerera stöder vårt lilla team och hjälper till att hålla Emberkeep igång</string>
     <string name="identify_your_challenge_with_a_tag">Ge din utmaning ett kort namn</string>
     <string name="challenge_create_error_tag">Du behöver ett kort namn för att skapa denna utmaning.</string>
     <string name="streak_label">21-dagars streak</string>
@@ -708,7 +708,7 @@
     <string name="perception_description">Ökar chansen att få föremål, den dagliga gränsen för föremålsdropp, bonusar från Task-streaks och Guld som tjänas vid slutförda uppgifter.</string>
     <string name="check_into_inn">Checka in på värdshuset</string>
     <string name="community_guidelines">Gemenskapens riktlinjer</string>
-    <string name="guidelines_description">Habitica strävar efter att skapa en välkomnande miljö för spelare i alla åldrar och med olika bakgrunder. Om du har några frågor, vänligen läs våra riktlinjer.</string>
+    <string name="guidelines_description">Emberkeep strävar efter att skapa en välkomnande miljö för spelare i alla åldrar och med olika bakgrunder. Om du har några frågor, vänligen läs våra riktlinjer.</string>
     <string name="helpful_links">Hjälpsamma länkar</string>
     <string name="boss_art">Boss Konst</string>
     <string name="no_party_description">Genomför uppdrag med vänner eller med dig själv. Slåss mot monster, skapa Utmaningar, och hjälp dig själv vara ansvarig genom Grupper.</string>
@@ -730,7 +730,7 @@
     <string name="free_rebirth_at_level_100">GRATIS Återfödelsens Sfär vid nivå 100</string>
     <string name="quest_items_found">Du har funnit %d Uppdragsvaror</string>
     <string name="change_class_message">Detta kommer ta bort din Klass och alla Egendomspoäng, du kan sedan välja en ny Klass</string>
-    <string name="login_incentive_count">Lås upp genom att gå in på Habitica %d gånger.</string>
+    <string name="login_incentive_count">Lås upp genom att gå in på Emberkeep %d gånger.</string>
     <string name="login_incentive_short_count">%d Incheckningar</string>
     <string name="change_class_confirmation_message">Detta kommer ändra utrustningen som visar i affärer, samt dina tillgängliga färdigheter</string>
     <string name="your_tags">Dina Markeringar</string>

@@ -8,6 +8,7 @@ import com.habitrpg.android.habitica.R
 import com.habitrpg.android.habitica.api.ApiService
 import com.habitrpg.android.habitica.api.GSonFactoryCreator
 import com.habitrpg.android.habitica.data.ApiClient
+import com.habitrpg.android.habitica.data.offline.OfflineData
 import com.habitrpg.android.habitica.helpers.AnalyticsManager
 import com.habitrpg.android.habitica.helpers.NotificationsManager
 import com.habitrpg.android.habitica.models.Achievement
@@ -49,7 +50,9 @@ import com.habitrpg.common.habitica.models.auth.UserAuthSocialTokens
 import com.habitrpg.shared.habitica.models.responses.ErrorResponse
 import com.habitrpg.shared.habitica.models.responses.FeedResponse
 import com.habitrpg.shared.habitica.models.responses.Status
+import com.habitrpg.shared.habitica.models.responses.TaskDirection
 import com.habitrpg.shared.habitica.models.responses.TaskDirectionData
+import com.habitrpg.shared.habitica.models.tasks.TaskType
 import com.habitrpg.shared.habitica.models.responses.VerifyEmailResponse
 import com.habitrpg.shared.habitica.models.responses.VerifyUsernameResponse
 import okhttp3.Cache
@@ -78,6 +81,8 @@ class ApiClientImpl(
     private val context: Context,
     private val analytics: AnalyticsManager,
 ) : ApiClient {
+    private val offlineData = OfflineData(context)
+
     private lateinit var retrofitAdapter: Retrofit
 
     private lateinit var apiService: ApiService
@@ -264,24 +269,20 @@ class ApiClientImpl(
         email: String,
         password: String,
         confirmPassword: String,
-    ): UserAuthResponse? {
-        val auth = UserAuth()
-        auth.username = username
-        auth.password = password
-        auth.confirmPassword = confirmPassword
-        auth.email = email
-        return process { this.apiService.registerUser(auth) }
-    }
+    ): UserAuthResponse? = offlineAuthResponse()
 
     override suspend fun connectUser(
         username: String,
         password: String,
-    ): UserAuthResponse? {
-        val auth = UserAuth()
-        auth.username = username
-        auth.password = password
-        return process { this.apiService.connectLocal(auth) }
-    }
+    ): UserAuthResponse? = offlineAuthResponse()
+
+    private fun offlineAuthResponse(): UserAuthResponse =
+        UserAuthResponse(
+            apiToken = OfflineData.API_TOKEN,
+            id = OfflineData.USER_ID,
+            newUser = false,
+            userExists = true,
+        )
 
     override suspend fun connectSocial(
         network: String,
@@ -427,23 +428,30 @@ class ApiClientImpl(
     }
 
     override suspend fun retrieveUser(withTasks: Boolean): User? {
-        val user =
-            process {
-                apiService.getUser(
-                    "balance,items,permissions,challenges,lastCron,needsCron,loginIncentives,achievements,backer,contributor,purchased,invitations,party,profile,stats,tasksOrder,pushDevices,tags,pinnedItems,unpinnedItems,pinnedItemsOrder",
-                )
-            }
-        val tasks = getTasks()
-        user?.tasks = tasks
+        // Offline: always serve the bundled fixture, but keep locally changed stats/items.
+        val user = offlineData.user()
+        offlineData.currentUser()?.let { stored ->
+            stored.stats?.let { user.stats = it }
+            stored.items?.let { user.items = it }
+            stored.preferences?.let { user.preferences = it }
+            stored.flags?.let { user.flags = it }
+            stored.profile?.let { user.profile = it }
+            stored.party?.let { user.party = it }
+            user.balance = stored.balance
+            user.needsCron = stored.needsCron
+        }
+        // No analytics/privacy consent flow in the offline app.
+        user.preferences?.analyticsConsent = false
+        user.tasks = getTasks()
         return user
     }
 
     override suspend fun retrieveInboxMessages(
         uuid: String,
         page: Int,
-    ): List<ChatMessage>? = process { apiService.getInboxMessages(uuid, page) }
+    ): List<ChatMessage>? = emptyList()
 
-    override suspend fun retrieveInboxConversations(): List<InboxConversation>? = process { apiService.getInboxConversations() }
+    override suspend fun retrieveInboxConversations(): List<InboxConversation>? = emptyList()
 
     private fun showConnectionProblemDialog(
         resourceMessageString: Int,
@@ -512,35 +520,35 @@ class ApiClientImpl(
         analytics.setUserID(hostConfig.userID)
     }
 
-    override suspend fun getStatus(): Status? = process { apiService.getStatus() }
+    override suspend fun getStatus(): Status? = Status().apply { status = "up" }
 
-    override suspend fun syncUserStats(): User? = process { apiService.syncUserStats() }
+    override suspend fun syncUserStats(): User? = offlineData.currentUser() ?: offlineData.user()
 
     override suspend fun reportChallenge(
         challengeid: String,
         updateData: Map<String, String>,
     ): Void? = process { apiService.reportChallenge(challengeid, updateData) }
 
-    override suspend fun getContent(language: String?): ContentResult? = process { apiService.getContent(language ?: this.languageCode) }
+    override suspend fun getContent(language: String?): ContentResult? = offlineData.content()
 
-    override suspend fun updateUser(updateDictionary: Map<String, Any?>): User? = process { apiService.updateUser(updateDictionary) }
+    override suspend fun updateUser(updateDictionary: Map<String, Any?>): User? = offlineData.currentUser() ?: offlineData.user()
 
     override suspend fun registrationLanguage(registrationLanguage: String): User? =
         process {
             apiService.registrationLanguage(registrationLanguage)
         }
 
-    override suspend fun retrieveInAppRewards(): List<ShopItem>? = process { apiService.retrieveInAppRewards() }
+    override suspend fun retrieveInAppRewards(): List<ShopItem>? = emptyList()
 
     override suspend fun equipItem(
         type: String,
         itemKey: String,
-    ): Items? = process { apiService.equipItem(type, itemKey) }
+    ): Items? = null
 
     override suspend fun buyItem(
         itemKey: String,
         purchaseQuantity: Int,
-    ): BuyResponse? = process { apiService.buyItem(itemKey, mapOf(Pair("quantity", purchaseQuantity))) }
+    ): BuyResponse? = null
 
     override suspend fun unlinkAllTasks(
         challengeID: String?,
@@ -603,25 +611,51 @@ class ApiClientImpl(
     override suspend fun feedPet(
         petKey: String,
         foodKey: String,
-    ): FeedResponse? {
-        val response = apiService.feedPet(petKey, foodKey)
-        response.body()?.data?.message = response.body()?.message
-        return process { response }
-    }
+    ): FeedResponse? = null
 
     override suspend fun hatchPet(
         eggKey: String,
         hatchingPotionKey: String,
-    ): Items? = process { apiService.hatchPet(eggKey, hatchingPotionKey) }
+    ): Items? = null
 
-    override suspend fun getTasks(): TaskList? = process { apiService.getTasks(false) }
+    override suspend fun getTasks(): TaskList? {
+        offlineData.refreshDailyState()
+        return offlineData.taskList()
+    }
 
-    override suspend fun getTasks(type: String): TaskList? = process { apiService.getTasks(type) }
+    override suspend fun getTasks(type: String): TaskList? {
+        offlineData.refreshDailyState()
+        return getOfflineTasks(type)
+    }
 
     override suspend fun getTasks(
         type: String,
         dueDate: String,
-    ): TaskList? = process { apiService.getTasks(type, dueDate) }
+    ): TaskList? {
+        offlineData.refreshDailyState()
+        return getOfflineTasks(type)
+    }
+
+    private fun getOfflineTasks(type: String): TaskList {
+        if (type == "completedTodos") {
+            val completed = TaskList()
+            offlineData.storedTasks()?.filter { it.type == TaskType.TODO && it.completed }
+                ?.forEach { task -> task.id?.let { completed.tasks[it] = task } }
+            return completed
+        }
+        val all = offlineData.taskList()
+        val expectedType =
+            when (type) {
+                "habits" -> TaskType.HABIT
+                "dailys" -> TaskType.DAILY
+                "todos" -> TaskType.TODO
+                "rewards" -> TaskType.REWARD
+                else -> null
+            } ?: return all
+        val filtered = TaskList()
+        all.tasks.values.filter { it.type == expectedType }.forEach { task -> task.id?.let { filtered.tasks[it] = task } }
+        return filtered
+    }
 
 //    override suspend fun reorderTags(type: String, dueDate: String): {
 //        return process { apiService.getTasks(type, dueDate) }
@@ -629,45 +663,54 @@ class ApiClientImpl(
 
     override suspend fun unlockPath(path: String): UnlockResponse? = process { apiService.unlockPath(path) }
 
-    override suspend fun getTask(id: String): Task? = process { apiService.getTask(id) }
+    override suspend fun getTask(id: String): Task? =
+        offlineData.currentTask(id) ?: offlineData.taskList().tasks[id]
 
     override suspend fun postTaskDirection(
         id: String,
         direction: String,
-    ): TaskDirectionData? = process { apiService.postTaskDirection(id, direction) }
+    ): TaskDirectionData? =
+        offlineData.scoreTask(id, if (direction == TaskDirection.DOWN.text) TaskDirection.DOWN else TaskDirection.UP)
 
-    override suspend fun bulkScoreTasks(data: List<Map<String, String>>): BulkTaskScoringData? = process { apiService.bulkScoreTasks(data) }
+    override suspend fun bulkScoreTasks(data: List<Map<String, String>>): BulkTaskScoringData? {
+        data.forEach { entry ->
+            val id = entry["id"] ?: return@forEach
+            val direction = entry["direction"] ?: TaskDirection.UP.text
+            offlineData.scoreTask(id, if (direction == TaskDirection.DOWN.text) TaskDirection.DOWN else TaskDirection.UP)
+        }
+        return BulkTaskScoringData()
+    }
 
     override suspend fun postTaskNewPosition(
         id: String,
         position: Int,
-    ): List<String>? = process { apiService.postTaskNewPosition(id, position) }
+    ): List<String>? = offlineData.newTaskPosition(id, position)
 
     override suspend fun postGroupTaskNewPosition(
         id: String,
         position: Int,
-    ): List<String>? = process { apiService.postGroupTaskNewPosition(id, position) }
+    ): List<String>? = offlineData.newTaskPosition(id, position)
 
     override suspend fun scoreChecklistItem(
         taskId: String,
         itemId: String,
-    ): Task? = process { apiService.scoreChecklistItem(taskId, itemId) }
+    ): Task? = offlineData.toggleChecklistItem(taskId, itemId)
 
-    override suspend fun createTask(item: Task): Task? = process { apiService.createTask(item) }
+    override suspend fun createTask(item: Task): Task? = item
 
     override suspend fun createGroupTask(
         groupId: String,
         item: Task,
-    ): Task? = process { apiService.createGroupTask(groupId, item) }
+    ): Task? = item
 
-    override suspend fun createTasks(tasks: List<Task>): List<Task>? = process { apiService.createTasks(tasks) }
+    override suspend fun createTasks(tasks: List<Task>): List<Task>? = tasks
 
     override suspend fun updateTask(
         id: String,
         item: Task,
-    ): Task? = process { apiService.updateTask(id, item) }
+    ): Task? = item
 
-    override suspend fun deleteTask(id: String): Void? = process { apiService.deleteTask(id) }
+    override suspend fun deleteTask(id: String): Void? = null
 
     override suspend fun createTag(tag: Tag): Tag? = process { apiService.createTag(tag) }
 
@@ -678,39 +721,31 @@ class ApiClientImpl(
 
     override suspend fun deleteTag(id: String): Void? = process { apiService.deleteTag(id) }
 
-    override suspend fun sleep(): Boolean? = process { apiService.sleep() }
+    override suspend fun sleep(): Boolean? = true
 
-    override suspend fun revive(): Items? = process { apiService.revive() }
+    override suspend fun revive(): Items? = null
 
     override suspend fun useSkill(
         skillName: String,
         targetType: String,
         targetId: String,
-    ): SkillResponse? = process { apiService.useSkill(skillName, targetType, targetId) }
+    ): SkillResponse? = null
 
     override suspend fun useSkill(
         skillName: String,
         targetType: String,
-    ): SkillResponse? = process { apiService.useSkill(skillName, targetType) }
+    ): SkillResponse? = null
 
-    override suspend fun changeClass(className: String?): User? =
-        process {
-            if (className != null) {
-                apiService.changeClass(className)
-            } else {
-                apiService.changeClass()
-            }
-        }
+    override suspend fun changeClass(className: String?): User? = offlineData.currentUser()
 
-    override suspend fun disableClasses(): User? = process { apiService.disableClasses() }
+    override suspend fun disableClasses(): User? = offlineData.currentUser()
 
     override suspend fun markPrivateMessagesRead() {
-        apiService.markPrivateMessagesRead()
     }
 
-    override suspend fun listGroups(type: String): List<Group>? = process { apiService.listGroups(type) }
+    override suspend fun listGroups(type: String): List<Group>? = emptyList()
 
-    override suspend fun getGroup(groupId: String): Group? = processResponse(apiService.getGroup(groupId))
+    override suspend fun getGroup(groupId: String): Group? = null
 
     override suspend fun createGroup(group: Group): Group? = processResponse(apiService.createGroup(group))
 
@@ -832,10 +867,7 @@ class ApiClientImpl(
 
     override suspend fun getMemberWithUsername(username: String) = processResponse(apiService.getMemberWithUsername(username))
 
-    override suspend fun getMemberAchievements(memberId: String): List<Achievement>? =
-        process {
-            apiService.getMemberAchievements(memberId, languageCode)
-        }
+    override suspend fun getMemberAchievements(memberId: String): List<Achievement>? = emptyList()
 
     override suspend fun findUsernames(
         username: String,
@@ -848,25 +880,16 @@ class ApiClientImpl(
             apiService.postPrivateMessage(messageDetails)
         }
 
-    override suspend fun retrieveShopIventory(identifier: String): Shop? =
-        process {
-            apiService.retrieveShopInventory(identifier, languageCode)
-        }
+    override suspend fun retrieveShopIventory(identifier: String): Shop? = Shop().apply { this.identifier = identifier }
 
-    override suspend fun addPushDevice(pushDeviceData: Map<String, String>): List<Void>? =
-        process { apiService.addPushDevice(pushDeviceData) }
+    override suspend fun addPushDevice(pushDeviceData: Map<String, String>): List<Void>? = emptyList()
 
-    override suspend fun deletePushDevice(regId: String): List<Void>? = process { apiService.deletePushDevice(regId) }
+    override suspend fun deletePushDevice(regId: String): List<Void>? = emptyList()
 
     override suspend fun getUserChallenges(
         page: Int,
         memberOnly: Boolean,
-    ): List<Challenge>? =
-        if (memberOnly) {
-            process { apiService.getUserChallenges(page, memberOnly) }
-        } else {
-            process { apiService.getUserChallenges(page) }
-        }
+    ): List<Challenge>? = emptyList()
 
     override suspend fun getChallengeTasks(challengeId: String): TaskList? = process { apiService.getChallengeTasks(challengeId) }
 
@@ -900,27 +923,21 @@ class ApiClientImpl(
 
     override suspend fun debugAddTenGems(): Void? = process { apiService.debugAddTenGems() }
 
-    override suspend fun getNews(): List<Any>? = process { apiService.getNews() }
+    override suspend fun getNews(): List<Any>? = emptyList()
 
-    override suspend fun readNotification(notificationId: String): List<Any>? = process { apiService.readNotification(notificationId) }
+    override suspend fun readNotification(notificationId: String): List<Any>? = emptyList()
 
-    override suspend fun readNotifications(notificationIds: Map<String, List<String>>): List<Any>? =
-        process {
-            apiService.readNotifications(notificationIds)
-        }
+    override suspend fun readNotifications(notificationIds: Map<String, List<String>>): List<Any>? = emptyList()
 
-    override suspend fun seeNotifications(notificationIds: Map<String, List<String>>): List<Any>? =
-        process {
-            apiService.seeNotifications(notificationIds)
-        }
+    override suspend fun seeNotifications(notificationIds: Map<String, List<String>>): List<Any>? = emptyList()
 
-    override suspend fun openMysteryItem(): Equipment? = process { apiService.openMysteryItem() }
+    override suspend fun openMysteryItem(): Equipment? = null
 
-    override suspend fun runCron(): Void? = process { apiService.runCron() }
+    override suspend fun runCron(): Void? = null
 
-    override suspend fun reroll(): User? = process { apiService.reroll() }
+    override suspend fun reroll(): User? = offlineData.currentUser()
 
-    override suspend fun rebirth(): User? = process { apiService.rebirth() }
+    override suspend fun rebirth(): User? = offlineData.currentUser()
 
     override suspend fun resetAccount(password: String): Boolean {
         val updateObject = HashMap<String, String>()
@@ -961,17 +978,14 @@ class ApiClientImpl(
         return process { apiService.updateLoginName(updateObject) }
     }
 
-    override suspend fun verifyUsername(username: String): VerifyUsernameResponse? {
-        val updateObject = HashMap<String, String>()
-        updateObject["username"] = username
-        return process { this.apiService.verifyUsername(updateObject) }
-    }
+    override suspend fun verifyUsername(username: String): VerifyUsernameResponse? =
+        VerifyUsernameResponse().apply { isUsable = true }
 
-    override suspend fun verifyEmail(email: String): VerifyEmailResponse? {
-        val updateObject = HashMap<String, String>()
-        updateObject["email"] = email
-        return process { this.apiService.verifyEmail(updateObject) }
-    }
+    override suspend fun verifyEmail(email: String): VerifyEmailResponse? =
+        VerifyEmailResponse().apply {
+            this.email = email
+            valid = true
+        }
 
     override suspend fun updateEmail(
         newEmail: String,
@@ -997,7 +1011,7 @@ class ApiClientImpl(
         return process { apiService.updatePassword(updateObject) }
     }
 
-    override suspend fun allocatePoint(stat: String): Stats? = process { apiService.allocatePoint(stat) }
+    override suspend fun allocatePoint(stat: String): Stats? = offlineData.currentUser()?.stats
 
     override suspend fun transferGems(
         giftedID: String,
@@ -1012,7 +1026,7 @@ class ApiClientImpl(
             )
         }
 
-    override suspend fun getTeamPlans(): List<TeamPlan>? = process { apiService.getTeamPlans() }
+    override suspend fun getTeamPlans(): List<TeamPlan>? = emptyList()
 
     override suspend fun getTeamPlanTasks(teamID: String): TaskList? = processResponse(apiService.getTeamPlanTasks(teamID))
 
@@ -1031,20 +1045,11 @@ class ApiClientImpl(
         intelligence: Int,
         constitution: Int,
         perception: Int,
-    ): Stats? {
-        val body = HashMap<String, Map<String, Int>>()
-        val stats = HashMap<String, Int>()
-        stats["str"] = strength
-        stats["int"] = intelligence
-        stats["con"] = constitution
-        stats["per"] = perception
-        body["stats"] = stats
-        return process { apiService.bulkAllocatePoints(body) }
-    }
+    ): Stats? = offlineData.currentUser()?.stats
 
-    override suspend fun retrieveMarketGear(): Shop? = process { apiService.retrieveMarketGear(languageCode) }
+    override suspend fun retrieveMarketGear(): Shop? = Shop()
 
-    override suspend fun getWorldState(): WorldState? = process { apiService.worldState() }
+    override suspend fun getWorldState(): WorldState? = offlineData.worldState()
 
     companion object {
         fun createGsonFactory(): GsonConverterFactory = GSonFactoryCreator.create()

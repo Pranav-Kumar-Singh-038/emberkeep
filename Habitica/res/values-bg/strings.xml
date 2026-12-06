@@ -209,7 +209,7 @@
     <string name="notification_pet_fed">Вие нахранихте своя(та/то) %s!</string>
     <string name="notification_purchase_reward">Вие закупихте награда</string>
     <string name="world_quest">Световна мисия</string>
-    <string name="inn_description">Нуждаете се от почивка\? Идете в странноприемницата на Даниел, за да спрете някои от по-трудните механики на Habitica: 
+    <string name="inn_description">Нуждаете се от почивка\? Идете в странноприемницата на Даниел, за да спрете някои от по-трудните механики на Emberkeep: 
 \n 
 \n • Пропуснатите ежедневни задачи няма да Ви нараняват; 
 \n • Задачите няма да губят серията си или да променят цвета си; 
@@ -592,8 +592,8 @@
     <string name="two_handed">За две ръце</string>
     <string name="usernamePromptTitle">Време е да си създадете потребителско име!</string>
     <string name="usernamePromptBody">Имената за вписване вече са уникални потребителски имена, които се виждат до екранните имена и се използват за покани, @споменавания в чата и за изпращане на съобщения.</string>
-    <string name="usernamePromptWiki">Ако искате да научите повече за тази промяна, посетете <a href="https://habitica.wikia_com/wiki/Player_Names">уикито ни</a></string>
-    <string name="usernamePromptDisclaimer">Потребителските имена трябва са съобразени с <a href="https://habitica.com/static/terms">Условията за ползване</a> и <a href="https://habitica_com/static/community-guidelines">Обществените правила</a>. Ако преди това не сте имали име за вписване, то потребителското Ви име е създадено автоматично.</string>
+    <string name="usernamePromptWiki">Ако искате да научите повече за тази промяна, посетете <a href="https://emberkeep.wikia_com/wiki/Player_Names">уикито ни</a></string>
+    <string name="usernamePromptDisclaimer">Потребителските имена трябва са съобразени с <a href="https://emberkeep.com/static/terms">Условията за ползване</a> и <a href="https://emberkeep_com/static/community-guidelines">Обществените правила</a>. Ако преди това не сте имали име за вписване, то потребителското Ви име е създадено автоматично.</string>
     <string name="confirm_username_title">Наистина ли искате да потвърдите текущото си потребителско име?</string>
     <string name="confirm_username_description">Ако потвърдите потребителското си име, то ще стане публично и ще може да се използва за покани, @споменавания и съобщения. Можете да промените потребителското си име по всяко време в настройките.</string>
     <string name="cancel">Отказ</string>
@@ -679,8 +679,8 @@
     <string name="remaining_1month">остава 1 месец</string>
     <string name="ago_1month">Преди 1 месец</string>
     <string name="remaining_1Minute">остава 1мин</string>
-    <string name="push_notification_system_settings_description">Разрешете на Habitica да изпраща известия от настройките на телефона си</string>
-    <string name="push_notification_system_settings_reminders">Разрешете на Habitica да изпраща напомняне от настройките на телефона си</string>
+    <string name="push_notification_system_settings_description">Разрешете на Emberkeep да изпраща известия от настройките на телефона си</string>
+    <string name="push_notification_system_settings_reminders">Разрешете на Emberkeep да изпраща напомняне от настройките на телефона си</string>
     <string name="remaining_months">остават %dмесеца</string>
     <string name="remaining_minutes">остават %dмин</string>
     <string name="quest_items_found">Ти намери %d предмет от мисия</string>

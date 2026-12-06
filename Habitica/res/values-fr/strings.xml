@@ -11,7 +11,7 @@
     <string name="SP_APIToken_title">Jeton d\'API</string>
     <string name="SP_APIToken_summary">Votre jeton d\'API</string>
     <string name="Language_title">Langue</string>
-    <string name="Language_summary">Changer la langue d\'Habitica</string>
+    <string name="Language_summary">Changer la langue d\'Emberkeep</string>
     <string name="PS_contact_title">Contactez-moi</string>
     <string name="pref_account_header">Compte</string>
     <string name="pref_first_day_of_the_week_title">Premier jour de la semaine</string>
@@ -33,7 +33,7 @@
     <string name="preference_push_invited_to_quest">Invitation à une quête</string>
     <!--Adding tasks-->
     <string name="about_libraries">Bibliothèques</string>
-    <string name="about_habitica_open_source">Habitica est disponible sur Github en open source </string>
+    <string name="about_habitica_open_source">Emberkeep est disponible sur Github en open source </string>
     <string name="about_rate_our_app">Notez notre application</string>
     <string name="about_give_us_feedback">Envoyez-nous votre avis !</string>
     <string name="about_bugreport">Signaler un problème</string>
@@ -239,14 +239,14 @@
     <string name="invite_existing_users">Inviter des proches déjà inscrits</string>
     <string name="send">Envoyer</string>
     <string name="invite">Trouver des membres</string>
-    <string name="invite_username_description">Si vous avez des amis qui utilisent déjà Habitica, invitez les ici avec leur identifiant.</string>
-    <string name="invite_email_description">Si des proches rejoignent Habitica via votre email, ils seront automatiquement invités à rejoindre votre équipe !</string>
+    <string name="invite_username_description">Si vous avez des amis qui utilisent déjà Emberkeep, invitez les ici avec leur identifiant.</string>
+    <string name="invite_email_description">Si des proches rejoignent Emberkeep via votre email, ils seront automatiquement invités à rejoindre votre équipe !</string>
     <string name="add_invites">Ajouter des invitations</string>
     <string name="email">Email</string>
     <string name="share_using">Partager avec</string>
-    <string name="share_levelup">J\'ai atteint le niveau %d à Habitica en améliorant mes habitudes dans le monde réel !</string>
-    <string name="share_hatched">Je viens de faire éclore un familier%1$s %2$s à Habitica en réalisant mes tâches quotidiennes !</string>
-    <string name="share_raised">Je viens de faire éclore une monture %1$s à Habitica en réalisant mes tâches quotidiennes !</string>
+    <string name="share_levelup">J\'ai atteint le niveau %d à Emberkeep en améliorant mes habitudes dans le monde réel !</string>
+    <string name="share_hatched">Je viens de faire éclore un familier%1$s %2$s à Emberkeep en réalisant mes tâches quotidiennes !</string>
+    <string name="share_raised">Je viens de faire éclore une monture %1$s à Emberkeep en réalisant mes tâches quotidiennes !</string>
     <string name="open_in_store">Ouvrir dans le Play Store</string>
     <string name="change_class_confirmation">Voulez-vous changer de classe pour 3 gemmes \?</string>
     <string name="change_class_equipment_warning">Cela va remettre vos attributs à zéro, changer les équipements qui sont achetables dans les boutiques, et changer vos talents disponibles.</string>
@@ -256,7 +256,7 @@
     <string name="seasonalShop">Boutique saisonnière</string>
     <string name="empty_inbox">Vous n\'avez pas de message. Vous pouvez envoyer un nouveau message à quelqu\'un à partir de ses messages de discussion publics !</string>
     <string name="party_invite">Débloqué en invitant des proches</string>
-    <string name="login_incentive">Débloquez en vous connectant régulièrement à Habitica</string>
+    <string name="login_incentive">Débloquez en vous connectant régulièrement à Emberkeep</string>
     <string name="create_account">Débloquez en créant un compte</string>
     <string name="successful_purchase">%1$s acheté</string>
     <string name="chat_message_copied">Message copié dans le presse-papier</string>
@@ -267,38 +267,38 @@
     <string name="choose_recipient_title">Choisissez un destinataire</string>
     <string name="action_continue">Continuer</string>
     <string name="invited_to_party">Vous avez été invité·e à rejoindre une équipe !</string>
-    <string name="stats_widget_label">Statistiques d\'Habitica</string>
+    <string name="stats_widget_label">Statistiques d\'Emberkeep</string>
     <string name="add_task">Ajouter une tâche</string>
     <string name="add_habit">Ajouter une habitude</string>
     <string name="add_daily">Ajouter une quotidienne</string>
     <string name="add_todo">Ajouter une tâche à faire</string>
     <string name="add_reward">Ajouter une récompense</string>
     <string name="all_dailies_completed">Vous avez accompli toutes vos tâches quotidiennes. Bravo !</string>
-    <string name="widget_habit_button">Réaliser une tâche Habitica</string>
-    <string name="widget_dailies">Quotidiennes Habitica</string>
-    <string name="widget_todo_list">Liste des tâches à faire d\'Habitica</string>
+    <string name="widget_habit_button">Réaliser une tâche Emberkeep</string>
+    <string name="widget_dailies">Quotidiennes Emberkeep</string>
+    <string name="widget_todo_list">Liste des tâches à faire d\'Emberkeep</string>
     <string name="google_services_missing">Le service Google Play n\'a pas pu être trouvé.</string>
     <string name="gem_purchase_toolbartitle">Acheter</string>
-    <string name="gem_purchase_title">Acheter des gemmes soutient les développeurs et aide Habitica à fonctionner</string>
+    <string name="gem_purchase_title">Acheter des gemmes soutient les développeurs et aide Emberkeep à fonctionner</string>
     <string name="gem_purchase_subtitle">Les gemmes permettent d\'acheter des suppléments amusants pour votre compte</string>
     <string name="gem_purchase_listitem1">Des costumes chouettes pour votre avatar</string>
     <string name="gem_purchase_listitem2">De magnifiques arrière-plans</string>
     <string name="gem_purchase_listitem3">Des quêtes qui vous récompensent avec des oeufs de familiers</string>
     <string name="gem_purchase_listitem4">La possibilité de changer de classe avant le niveau 100</string>
-    <string name="support_habitica">Soutenir Habitica</string>
+    <string name="support_habitica">Soutenir Emberkeep</string>
     <string name="skill_transformation_use">Utiliser</string>
     <string name="hatching_market_info">Vous ne recevez pas le bon butin ? Allez voir au marché !</string>
     <string name="feeding_market_info">Besoin de plus de nourriture ? Achetez-en au marché !</string>
     <string name="open_market">Ouvrir le Marché</string>
-    <string name="cds_description">Vos quotidiennes se réinitialiseront la première fois que vous utiliserez Habitica après %1$s. Faites attention à les accomplir avant cette heure !</string>
+    <string name="cds_description">Vos quotidiennes se réinitialiseront la première fois que vous utiliserez Emberkeep après %1$s. Faites attention à les accomplir avant cette heure !</string>
     <string name="AudioTheme_title">Thème audio</string>
-    <string name="AudioTheme_summary">Changer le thème audio d\'Habitica</string>
+    <string name="AudioTheme_summary">Changer le thème audio d\'Emberkeep</string>
     <!--Login Incentives-->
     <string name="see_you_tomorrow">A demain !</string>
     <string name="belongs_to_challenge">Appartient au défi</string>
     <string name="has_reminder">A un rappel</string>
     <string name="has_tag">A une étiquette</string>
-    <string name="subscribe_title">L\'abonnement aide notre petite équipe et nous aide à faire fonctionner Habitica</string>
+    <string name="subscribe_title">L\'abonnement aide notre petite équipe et nous aide à faire fonctionner Emberkeep</string>
     <string name="subscribe_prompt">Gardez votre motivation avec toujours plus de récompenses en vous abonnant</string>
     <string name="subscribe_listitem1">Gemmes Gratuites Mensuelles</string>
     <string name="subscribe_listitem2">Sablier Mystique Mensuel</string>
@@ -324,7 +324,7 @@
     <string name="cancel_subscription">Annuler l\'inscription</string>
     <string name="cancel_subscription_google_description">Vous ne souhaitez plus vous abonner \? Vous trouverez l\'option pour vous désabonner en allant dans le menu Paiements et Abonnements de l\'application Google Play Store. Tous mois d\'abonnement restants seront recrédités sur votre forfait après annulation.</string>
     <string name="cancel_subscription_notgoogle_description">Vous ne souhaitez plus être abonné·e \? Du fait de votre méthode de paiement, vous devrez vous désabonner depuis le site web. Pour cela, appuyez sur le bouton ci-dessous, connectez vous à votre compte, cliquez sur l\'icône utilisat·eur·rice en haut à droite, puis allez dans le menu Abonnements. Tous mois d\'abonnement restants seront recrédités sur votre forfait après annulation. Vous allez nous manquer !</string>
-    <string name="visit_habitica_website">Rendez-vous sur le site Habitica</string>
+    <string name="visit_habitica_website">Rendez-vous sur le site Emberkeep</string>
     <string name="current_bonuses">Bonus actuels</string>
     <string name="months_subscribed">Mois souscrits</string>
     <string name="current_hourclasses">Sabliers mystiques actuels</string>
@@ -366,7 +366,7 @@
     <string name="not_owned">Non possédé</string>
     <string name="login_btn_fb">Se connecter via Facebook</string>
     <string name="action_back">Retour</string>
-    <string name="welcome_text">Oh, vous venez d\'arriver \? Je m\'appelle Justin et je vais vous guider dans Habitica. 
+    <string name="welcome_text">Oh, vous venez d\'arriver \? Je m\'appelle Justin et je vais vous guider dans Emberkeep. 
 \n 
 \nPour commencer, comment devons-nous vous appeler \? Sentez-vous libre de changer ce que j\'ai choisi. Quand vous aurez finis, nous créerons votre avatar !</string>
     <string name="randomize">Aléatoire</string>
@@ -397,8 +397,8 @@
     <string name="reload_content">Recharger le contenu</string>
     <string name="dailyDueDefaultView">Passez les quotidiennes sur l\'onglet \'échéance\' par défaut</string>
     <string name="dailyDueDefaultViewDescription">Une fois cette option définie, les quotidiennes seront organisées par défaut sur l\'onglet \'échéance\' à la place de \'toutes\'</string>
-    <string name="no_billing_gems">Votre appareil ne dispose pas de méthode de paiement supportée. Utilisez le site Habitica pour acheter des gemmes.</string>
-    <string name="no_billing_subscriptions">Votre appareil ne dispose pas de méthode de paiement supportée. Utilisez le site d\'Habitica pour souscrire un abonnement.</string>
+    <string name="no_billing_gems">Votre appareil ne dispose pas de méthode de paiement supportée. Utilisez le site Emberkeep pour acheter des gemmes.</string>
+    <string name="no_billing_subscriptions">Votre appareil ne dispose pas de méthode de paiement supportée. Utilisez le site d\'Emberkeep pour souscrire un abonnement.</string>
     <string name="save">Enregistrer</string>
     <string name="location">Localisation</string>
     <string name="gem_reward">Récompense en gemmes</string>
@@ -473,7 +473,7 @@
     <string name="fix_character_values">Corriger les valeurs du personnage</string>
     <string name="saving">Enregistrement</string>
     <string name="forgot_password_title">Envoyer par email un lien de réinitialisation de mot de passe</string>
-    <string name="forgot_password_description">Entrez votre identifiant ou l\'adresse courriel que vous avez utilisée pour créer votre compte Habitica.</string>
+    <string name="forgot_password_description">Entrez votre identifiant ou l\'adresse courriel que vous avez utilisée pour créer votre compte Emberkeep.</string>
     <string name="forgot_password_confirmation">Si votre email est dans nos bases, les instructions pour définir un nouveau mot de passe vous ont été envoyées à cette adresse.</string>
     <string name="ok">OK</string>
     <string name="profile">Profil</string>
@@ -521,13 +521,13 @@
     <string name="check_into_inn">Se reposer à l\'auberge</string>
     <string name="community_guidelines">Règles de vie en communauté</string>
     <string name="view_community_guidelines">Voir les règles de vie en communauté</string>
-    <string name="guidelines_description">Habitica essaye de créer un environnement bienveillant pour les personnes de tout âge et de toute origine qui y participent, en particulier dans les espaces publics comme la taverne. Si vous avez une question, veuillez consulter nos règles de vie en communauté.</string>
+    <string name="guidelines_description">Emberkeep essaye de créer un environnement bienveillant pour les personnes de tout âge et de toute origine qui y participent, en particulier dans les espaces publics comme la taverne. Si vous avez une question, veuillez consulter nos règles de vie en communauté.</string>
     <string name="helpful_links">Liens utiles</string>
     <string name="view_faq">Voir la FAQ</string>
     <string name="report_bug">Signaler un bug</string>
     <string name="player_tiers">Paliers de contribution</string>
     <string name="staff_moderators">Équipes d\'administration et de modération</string>
-    <string name="tiers_descriptions">Les pseudos de couleur que vous pouvez voir dans les discussions représentent le palier de contribution d\'une personne. Plus le palier est élevé, plus la personne a contribué à Habitica avec de l\'art, du code, du temps ou plus !</string>
+    <string name="tiers_descriptions">Les pseudos de couleur que vous pouvez voir dans les discussions représentent le palier de contribution d\'une personne. Plus le palier est élevé, plus la personne a contribué à Emberkeep avec de l\'art, du code, du temps ou plus !</string>
     <string name="navigation_drawer_open">Ouvrir le volet de navigation</string>
     <string name="navigation_drawer_close">Fermer le volet de navigation</string>
     <string name="world_boss">Boss mondial</string>
@@ -537,7 +537,7 @@
     <string name="pending_strike_title">Attaque en cours</string>
     <string name="strike_description_title">Qu\'est-ce qu\'une attaque de rage ?</string>
     <string name="strike_active_title">%s a été attaqué !</string>
-    <string name="strike_active_description">Notre %1$s a eu le cœur brisé lorsque %2$s a fracassé %3$s. Vite, réalisez vos quotidiennes pour vaincre le monstre et aider à reconstruire Habitica ! !</string>
+    <string name="strike_active_description">Notre %1$s a eu le cœur brisé lorsque %2$s a fracassé %3$s. Vite, réalisez vos quotidiennes pour vaincre le monstre et aider à reconstruire Emberkeep ! !</string>
     <string name="questShop">Magasin de quêtes</string>
     <string name="market_owner_long">Alex le marchand</string>
     <string name="tavern_owner_long">Daniel l\'aubergiste</string>
@@ -545,7 +545,7 @@
     <string name="hide_boss_art">Cacher l\'image du boss</string>
     <string name="active_world_boss">Boss mondial actif</string>
     <string name="no_party_description">Partez en quête avec des amis ou en solitaire. combattez des monstres, créez des défis et rendez vous responsable dans une équipe.</string>
-    <string name="no_party_title">Jouer à Habitica dans une équipe</string>
+    <string name="no_party_title">Jouer à Emberkeep dans une équipe</string>
     <string name="join_party_description">Donnez le nom d\'utilisateur ci-dessous à un membre de l\'équipe pour pouvoir recevoir l\'invitation</string>
     <string name="join_party_title">Vous voulez rejoindre une équipe ?</string>
     <string name="insufficientSubscriberGems">Vous avez acheté toutes les gemmes possibles de ce mois. D\'autres seront disponibles dans les trois premiers jours de chaque mois. Merci pour votre abonnement !</string>
@@ -555,7 +555,7 @@
     <string name="world_boss_description_2">Le boss ne vous infligera pas de dégâts pour les tâches non réalisées, mais sa jauge de rage augmentera. Si la barre se remplit, le boss attaquera l\'un des marchands !</string>
     <string name="world_boss_description_3">Vous pouvez continuer à faire vos quêtes de boss habituelles, vos dégâts s\'appliqueront aux deux</string>
     <string name="world_boss_description_4">Visitez la taverne pour voir l\'avancée du combat et la jauge de rage</string>
-    <string name="world_boss_action_prompt">Combattez le boss pour obtenir une récompense spéciale et sauver Habitica de la terreur de %s !</string>
+    <string name="world_boss_action_prompt">Combattez le boss pour obtenir une récompense spéciale et sauver Emberkeep de la terreur de %s !</string>
     <string name="questShop_owner_long">Ian le guide des quêtes</string>
     <string name="seasonalShop_owner_long">Sorcière saisonnière</string>
     <string name="rage_attack">Attaque de rage :</string>
@@ -588,14 +588,14 @@
     <string name="collapse_notes">Montrer moins</string>
     <string name="reset_streak">Réinitialiser le combo</string>
     <string name="week_reminder_title">Les choses avancent \?</string>
-    <string name="week_reminder_text">Validez-lez dans Habitica maintenant pour du butin et de l\'expérience !</string>
+    <string name="week_reminder_text">Validez-lez dans Emberkeep maintenant pour du butin et de l\'expérience !</string>
     <string name="last_login">Dernière connexion</string>
     <string name="total_checkins">Connexions totales</string>
     <string name="two_handed">Deux mains</string>
     <string name="usernamePromptTitle">Il est temps de choisir votre identifiant !</string>
     <string name="usernamePromptBody">Les identifiants sont maintenant uniques. Ils seront visibles sous votre pseudo, et seront utilisés pour les invitations, les @mentions et les discussions.</string>
-    <string name="usernamePromptWiki">Si vous souhaitez en savoir plus sur ce changement, <a href="https://habitica.wikia.com/wiki/Player_Names">visitez notre wiki.</a></string>
-    <string name="usernamePromptDisclaimer">Les identifiants doivent respecter nos <a href="https://habitica.com/static/terms">Conditions d\'Utilisation</a> et nos <a href="https://habitica.com/static/community-guidelines">règles de vie en communauté</a>. Si vous n\'avez pas choisi un pseudo précédemment, votre identifiant a été généré automatiquement.</string>
+    <string name="usernamePromptWiki">Si vous souhaitez en savoir plus sur ce changement, <a href="https://emberkeep.wikia.com/wiki/Player_Names">visitez notre wiki.</a></string>
+    <string name="usernamePromptDisclaimer">Les identifiants doivent respecter nos <a href="https://emberkeep.com/static/terms">Conditions d\'Utilisation</a> et nos <a href="https://emberkeep.com/static/community-guidelines">règles de vie en communauté</a>. Si vous n\'avez pas choisi un pseudo précédemment, votre identifiant a été généré automatiquement.</string>
     <string name="confirm_username_title">Êtes-vous sûr(e) de vouloir confirmer votre identifiant actuel \?</string>
     <string name="confirm_username_description">Confirmer votre identifiant le rendra public pour les invitations, les @mentions et les messages. Vous pouvez le changer depuis les paramètres à n\'importe quel moment.</string>
     <string name="cancel">Annuler</string>
@@ -607,7 +607,7 @@
     <string name="verification_pet">Un de ces familiers vétérans vous attendra une fois la confirmation effectuée !</string>
     <string name="welcomeNameTitle">Comment devrions-nous vous appeler \?</string>
     <string name="display_name_length_error">Les pseudos doivent comporter entre 1 et 30 caractères</string>
-    <string name="setup_task_join_habitica">Rejoindre Habitica (Cochez-moi!)</string>
+    <string name="setup_task_join_habitica">Rejoindre Emberkeep (Cochez-moi!)</string>
     <string name="setup_task_join_habitica_notes">Vous pouvez réaliser cette tâche, l\'éditer ou la supprimer.</string>
     <string name="setup_task_reward">Récompensez-vous</string>
     <string name="setup_task_reward_notes">Regarder la TV, jouer, manger une friandise, à vous de choisir !</string>
@@ -672,7 +672,7 @@
     <string name="inviteFriendTitle">A invité un ami</string>
     <string name="joinedChallengeDescription">Vous vous êtes mis à l\'épreuve en rejoignant un défi !</string>
     <string name="joinedChallengeTitle">A rejoint un défi</string>
-    <string name="joinedGuildDescription">A exploré le côté social d\'Habitica en rejoignant une guilde !</string>
+    <string name="joinedGuildDescription">A exploré le côté social d\'Emberkeep en rejoignant une guilde !</string>
     <string name="joinedGuildTitle">A rejoint une guilde</string>
     <string name="triadBingoDescription">Vous avez remporté le succès \"Triple bingo\" pour avoir trouvé tous les familiers, dompté toutes les montures, et trouvé tous les familiers à nouveau !</string>
     <string name="triadBingoTitle">Triple bingo</string>
@@ -724,7 +724,7 @@
     <string name="setup_task_habit_2_notes">ou supprimez la depuis la fenêtre d\'édition</string>
     <string name="setup_task_habit_2">Cliquez ici pour éditer une mauvaise habitude que vous voudriez perdre</string>
     <string name="setup_task_habit_1_notes">Soit une habitude, soit une quotidienne ou encore une tâche à faire</string>
-    <string name="setup_task_habit_1">Ajoutez une tâche à Habitica</string>
+    <string name="setup_task_habit_1">Ajoutez une tâche à Emberkeep</string>
     <string name="cost">Prix</string>
     <string name="joined_guild">Vous avez rejoint la guilde</string>
     <string name="left_guild">Vous avez quitté la guilde</string>
@@ -740,7 +740,7 @@
     <string name="mystery_sets">Ensembles mystère</string>
     <string name="report_message_hint">Motif du signalement (optionnel)</string>
     <string name="report_message_title">Signaler %s pour violation :</string>
-    <string name="report_explanation">Ne signalez **que** les messages qui enfreignent les [règles de vie en communauté](https://habitica.com/static/community-guidelines) et/ou les [conditions de service](https://habitica.com/static/terms). Signaler des messages de façon inadéquate pourrait vous valoir une infraction.</string>
+    <string name="report_explanation">Ne signalez **que** les messages qui enfreignent les [règles de vie en communauté](https://emberkeep.com/static/community-guidelines) et/ou les [conditions de service](https://emberkeep.com/static/terms). Signaler des messages de façon inadéquate pourrait vous valoir une infraction.</string>
     <string name="x_class">Classe %s</string>
     <string name="become_x">Devenez un %s</string>
     <string name="need_more_help">Besoin d\'un peu plus d\'aide \?</string>
@@ -779,8 +779,8 @@
     <string name="from_balance">Offrir vos propres gemmes</string>
     <string name="purchase">Acheter</string>
     <string name="preference_push_party_mention">\@mentions dans l\'équipe</string>
-    <string name="more_out_of_habitica">Profitez encore plus d\'Habitica</string>
-    <string name="gift_gems_disclaimer">Habitica ne vous obligera jamais à offrir des gemmes à d\'autres personnes. Réclamer des gemmes est une violation de notre guide de vie en communauté qui doit être reportée à admin@habitica.com.</string>
+    <string name="more_out_of_habitica">Profitez encore plus d\'Emberkeep</string>
+    <string name="gift_gems_disclaimer">Emberkeep ne vous obligera jamais à offrir des gemmes à d\'autres personnes. Réclamer des gemmes est une violation de notre guide de vie en communauté qui doit être reportée à admin@emberkeep.com.</string>
     <string name="gems_gift_description">Vous voulez octroyer un butin scintillant à quelqu\'un d\'autre \?</string>
     <string name="profile_gift_subscription">Offrir
 \nun abonnement</string>
@@ -811,9 +811,9 @@
     <string name="subscribe_listitem5">Un Familier Unique et plus de Drop</string>
     <string name="create_account_short">Créer un compte</string>
     <string name="login_incentive_short_count">%d connexions</string>
-    <string name="login_incentive_short">Connectez-vous régulièrement à Habitica</string>
+    <string name="login_incentive_short">Connectez-vous régulièrement à Emberkeep</string>
     <string name="party_invite_short">Trouver des Membres</string>
-    <string name="login_incentive_count">Débloqué en se connectant à Habitica %d fois.</string>
+    <string name="login_incentive_count">Débloqué en se connectant à Emberkeep %d fois.</string>
     <string name="id_copied">Identifiant copié dans le presse-papier</string>
     <string name="g1g1_duration">17 Déc jusqu\'au 6 Jan</string>
     <string name="quest_completed">Quête terminée !</string>
@@ -823,7 +823,7 @@
     <string name="unlock_previous">Débloqué en finissant la quête %d</string>
     <string name="locked">Verrouillé</string>
     <string name="skill_unlocks_at">Compétence débloquée au niveau %d</string>
-    <string name="preference_email_onboarding">Aide à la configuration de votre compte Habitica</string>
+    <string name="preference_email_onboarding">Aide à la configuration de votre compte Emberkeep</string>
     <string name="preference_email_kicked_group">Sorti·e du groupe</string>
     <string name="preference_email_subscription_reminder">Rappels de souscription</string>
     <string name="pref_emails_checkbox">Utiliser les notifications par courriel</string>
@@ -845,7 +845,7 @@
     <string name="member_group_plan">Membre d\'une offre de groupe</string>
     <string name="member">Membre</string>
     <string name="owner">Propriétaire</string>
-    <string name="cancel_subscription_group_plan_owner">Vous bénéficiez d\'un abonnement gratuit parce que vous appartenez à une équipe ou une guilde qui a une offre de groupe. Cela s\'arrêtera si vous annulez l\'offre de groupe. Chaque mois de crédit d\'abonnement que vous avez sera appliqué à la fin de l\'offre de groupe. Vous pouvez l\'annuler depuis le site Habitica.</string>
+    <string name="cancel_subscription_group_plan_owner">Vous bénéficiez d\'un abonnement gratuit parce que vous appartenez à une équipe ou une guilde qui a une offre de groupe. Cela s\'arrêtera si vous annulez l\'offre de groupe. Chaque mois de crédit d\'abonnement que vous avez sera appliqué à la fin de l\'offre de groupe. Vous pouvez l\'annuler depuis le site Emberkeep.</string>
     <string name="cancel_subscription_group_plan">Vous bénéficiez d\'un abonnement gratuit parce que vous appartenez à une équipe ou une guilde qui a une offre de groupe. Cet abonnement se terminera si vous quittez l\'équipe ou la guilde, ou si son propriétaire annule l\'offre de groupe. Tous les mois d\'abonnements dont vous disposiez déjà seront appliqués à la fin de l\'offre de groupe.</string>
     <string name="group_plan">Offre de groupe</string>
     <string name="subscription_credit">Crédit d\'abonnement</string>
@@ -872,15 +872,15 @@
     <string name="subscriber_currency">Monnaie d\'abonnement</string>
     <string name="game_mechanics">Mécaniques de jeu</string>
     <string name="common_questions">Questions habituelles</string>
-    <string name="gems_description">Les gemmes sont une monnaie achetée avec de l\'argent, qui vous permet d\'acheter plus de contenu dans Habitica et est la principale source de soutien financier pour l\'équipe d\'Habitica, avec les abonnements. 
+    <string name="gems_description">Les gemmes sont une monnaie achetée avec de l\'argent, qui vous permet d\'acheter plus de contenu dans Emberkeep et est la principale source de soutien financier pour l\'équipe d\'Emberkeep, avec les abonnements. 
 \n 
 \nTout le contenu acheté avec des gemmes est purement esthétique ou peut être obtenu gratuitement avec le temps. 
 \n 
-\nVous pouvez aussi recevoir des gemmes offertes par d\'autres personnes, par des récompenses de défi, en contribuant à Habitica ou en vous abonnant.</string>
+\nVous pouvez aussi recevoir des gemmes offertes par d\'autres personnes, par des récompenses de défi, en contribuant à Emberkeep ou en vous abonnant.</string>
     <string name="currency">Monnaie</string>
     <string name="premium_currency">Monnaie premium</string>
     <string name="standard">Standard</string>
-    <string name="stat_description">Tout le monde à Habitica dispose de quatre attributs qui affectent différents aspects du jeu.
+    <string name="stat_description">Tout le monde à Emberkeep dispose de quatre attributs qui affectent différents aspects du jeu.
 \n
 \nLa **force (FOR)** affecte les coups critiques et augmente les dégâts infligés aux boss de quêtes. les guerriers et les voleurs gagnent de la force grâce à leur équipement.
 \n
@@ -895,11 +895,11 @@
     <string name="mana_description">Les points de mana sont débloqués avec le système de classe au niveau 10, et vous permettent d\'**utiliser des compétences** au fur et à mesure que vous les apprenez dès le niveau 11.
 \n
 \nQuelques ** points de mana sont gagnés** chaque nouveau jour, mais vous pouvez en gagner plus en réalisant des tâches ou en utilisant des compétences de la classe Mage.</string>
-    <string name="gold_description">L\'or est la **principale forme de monnaie** dans Habitica et vous permet d\'acheter de l\'équipement, des quêtes, des objets ou même des récompenses personnalisées que vous créez vous-même.
+    <string name="gold_description">L\'or est la **principale forme de monnaie** dans Emberkeep et vous permet d\'acheter de l\'équipement, des quêtes, des objets ou même des récompenses personnalisées que vous créez vous-même.
 \n
 \n**Gagnez de l\'or** en validant vos tâches ou en réalisant des quêtes, ou avec certaines compétences de classe. Un **attribut de perception** plus élevé augmente l\'or que vous gagnez.
 \n
-\nSi vous vous abonnez à Habitica, vous pourrez même utiliser l\'or pour acheter un nombre de gemmes déterminé par la durée de votre abonnement.</string>
+\nSi vous vous abonnez à Emberkeep, vous pourrez même utiliser l\'or pour acheter un nombre de gemmes déterminé par la durée de votre abonnement.</string>
     <string name="mana_points">Points de mana</string>
     <string name="experience_description">Les points d\'expérience représentent vos progrès et vous permettent de monter de niveau. Vous allez **gagner de l\'expérience** surtout en validant des tâches et en réussissant des quêtes, mais il y a également des compétences de classe qui donnent de l\'expérience. 
 \n 
@@ -912,7 +912,7 @@
 \nSi vos **points de vie tombent à 0**, vous perdrez un niveau, tout votre or, et une pièce d\'équipement. L\'équipement perdu peut être racheté.</string>
     <string name="health_points">Points de vie</string>
     <string name="stats_currency">Stats &amp; monnaie</string>
-    <string name="how_best_habitica">Des doutes sur la meilleure façon d\'utiliser Habitica \?</string>
+    <string name="how_best_habitica">Des doutes sur la meilleure façon d\'utiliser Emberkeep \?</string>
     <string name="overview">Vue d\'ensemble</string>
     <string name="send_bug_prompt">Envoyez-nous un rapport d\'erreur et nous reviendrons vers vous !</string>
     <string name="common_fixes">Solutions courantes</string>
@@ -925,7 +925,7 @@
     <string name="contact_us">Contactez-nous</string>
     <string name="suggestions_feedback_description">Vous avez des suggestions pour améliorer les fonctionnalités ou une idée pour quelque chose de nouveau \? Dites-le nous !</string>
     <string name="using_habitica_description">Nous allons vous expliquer les bases et répondre aux questions les plus courantes pour vous mettre au fait</string>
-    <string name="using_habitica">Utilisation d\'Habitica</string>
+    <string name="using_habitica">Utilisation d\'Emberkeep</string>
     <string name="level_unabbreviated">Niveau %d</string>
     <string name="delete_reminder">Supprimer le rappel</string>
     <string name="number_responded">%1$d/%2$d réponses</string>
@@ -944,16 +944,16 @@
     <string name="animal_tail">Queues d\'animaux</string>
     <string name="animal_ears">Oreilles d\'animaux</string>
     <string name="could_not_find_user">Impossible de trouver l\'utilisateur</string>
-    <string name="habitica_questions">Questions sur Habitica</string>
+    <string name="habitica_questions">Questions sur Emberkeep</string>
     <string name="wacky">Farfelus</string>
     <string name="support">Assistance</string>
     <string name="update_app_description">Nous publions constamment de nouveaux correctifs, vérifiez sur le Play Store si de nouvelles mises à jour sont disponibles.</string>
     <string name="update_app">Mettre à jour l\'application</string>
     <string name="manual_sync_restart_description">Parfois l\'application peut ne pas mettre à jour le contenu. Essayez de tirer vers le bas pour rafraîchir, ou forcez la fermeture de l\'application et rouvrez-la.</string>
     <string name="manual_sync_restart">Synchronisez ou redémarrez</string>
-    <string name="clear_cache_description">Pour vider votre cache, ouvrez l\'application de paramètres de votre téléphone. Ensuite, allez dans le menu Stockage &gt; Applications &gt; Habitica, puis sélectionnez l\'option Vider le cache.</string>
+    <string name="clear_cache_description">Pour vider votre cache, ouvrez l\'application de paramètres de votre téléphone. Ensuite, allez dans le menu Stockage &gt; Applications &gt; Emberkeep, puis sélectionnez l\'option Vider le cache.</string>
     <string name="clear_cache">Videz votre cache</string>
-    <string name="hourglasses_description">Les Sabliers Mystiques sont une forme de monnaie extrêmement rare que vous ne recevrez qu\'en vous abonnant à Habitica. Ils sont utilisables dans la Boutique des Voyageu·r·se·s Temporel·le·s pour acheter des ensembles d\'Armures d\'Abonnements précédents, des Familiers exclusifs, des Montures, des Arrière-plans animés ou même des Quêtes spéciales ! Ces avantages supplémentaires sont une excellente façon de rester motivé·e tout au long de l\'année et de vous récompenser pour tout ce que vous avez accompli.
+    <string name="hourglasses_description">Les Sabliers Mystiques sont une forme de monnaie extrêmement rare que vous ne recevrez qu\'en vous abonnant à Emberkeep. Ils sont utilisables dans la Boutique des Voyageu·r·se·s Temporel·le·s pour acheter des ensembles d\'Armures d\'Abonnements précédents, des Familiers exclusifs, des Montures, des Arrière-plans animés ou même des Quêtes spéciales ! Ces avantages supplémentaires sont une excellente façon de rester motivé·e tout au long de l\'année et de vous récompenser pour tout ce que vous avez accompli.
 \n
 \nLes abonné·e·s reçoivent un Sablier Mystique au début de chaque mois pendant lequel ils·elles bénéficient des avantages de l’abonnement, ainsi que plein d\'autres avantages. Assurez-vous de consulter nos différentes formules d\'abonnement si la marchandise des Voyageu·r·se·s Temporel·le·s vous intrigue !</string>
     <string name="leave_keep_tasks">Quitter et conserver les tâches</string>
@@ -1056,7 +1056,7 @@
     <string name="caused_damage">Vous avez infligé des dégâts au boss</string>
     <string name="locked_equipment_shop_dialog">Vous devez acheter l\'objet précédent de cette séquence pour débloquer celui-ci</string>
     <string name="survey_menu_description">Remplissez cette enquête de 5 minutes pour nous aider à grandir, et recevez un succès !</string>
-    <string name="survey_title">Enquête des membres d\'Habitica</string>
+    <string name="survey_title">Enquête des membres d\'Emberkeep</string>
     <string name="go_to_survey">Aller à l\'enquête</string>
     <string name="no_longer_available">Plus disponible</string>
     <string name="open_for">Ouvert pendant %s</string>
@@ -1080,17 +1080,17 @@
     <string name="congratulations">Félicitations !</string>
     <string name="you_won_challenge">Vous avez gagné un défi</string>
     <string name="hurray">Hourra !</string>
-    <string name="end_challenge_description">Pour clôturer un défi, connectez-vous sur le site Habitica et utilisez le bouton \"Clore le défi\" à droite dans l\'écran du défi.</string>
+    <string name="end_challenge_description">Pour clôturer un défi, connectez-vous sur le site Emberkeep et utilisez le bouton \"Clore le défi\" à droite dans l\'écran du défi.</string>
     <string name="action_end_challenge">Clore le défi</string>
     <string name="open_website">Ouvrir le site</string>
-    <string name="create_guild_description">Pour créer une guilde, connectez-vous sur le site Habitica et utilisez le bouton \"Créer\" sur l\'écran \"Mes guildes\".</string>
+    <string name="create_guild_description">Pour créer une guilde, connectez-vous sur le site Emberkeep et utilisez le bouton \"Créer\" sur l\'écran \"Mes guildes\".</string>
     <string name="create_guild">Créer une guilde</string>
     <string name="purchase_immediately_description">Cela prendra effet immédiatement après l\'achat !</string>
     <string name="fortify_shop_description">Fait revenir toutes les tâches à une valeur neutre (couleur jaune) et restaure tous les points de santé que vous aviez perdus</string>
     <string name="fortify_shop">Potion de fortification</string>
     <string name="invitation_title_no_leader">Vous avez reçu une invitation à rejoindre une équipe</string>
     <string name="you">Vous</string>
-    <string name="login_disclaimer">En vous inscrivant, vous confirmez avoir lu et accepté les <a href="https://habitica.com/static/terms">Termes du service</a> et le <a href="https://habitica.com/static/privacy">règles de confidentialité.</a></string>
+    <string name="login_disclaimer">En vous inscrivant, vous confirmez avoir lu et accepté les <a href="https://emberkeep.com/static/terms">Termes du service</a> et le <a href="https://emberkeep.com/static/privacy">règles de confidentialité.</a></string>
     <string name="finish">Terminer</string>
     <string name="user_is_blocked_explanation">Un·e joueu·r·se bloqué·e ne peut vous envoyer de message privé mais vous verrez toujours leurs publications</string>
     <string name="user_is_blocked">Vous avez bloqué cette personne</string>
@@ -1102,7 +1102,7 @@
     <string name="inbox_messages_title_single">Nouveau message de %1$s</string>
     <string name="rejoin_guild">Vous pouvez rejoindre cette guilde depuis la page Guildes : Découvrir</string>
     <string name="leave_guild_challenges_confirmation">Voulez-vous continuer à participer aux défis après avoir quitté la guilde \?</string>
-    <string name="month_reminder_text">Parfois, recommencer à zéro est la meilleure option, et Habitica peut vous y aider !</string>
+    <string name="month_reminder_text">Parfois, recommencer à zéro est la meilleure option, et Emberkeep peut vous y aider !</string>
     <string name="month_reminder_title">Vous avez besoin de changer de routine \?</string>
     <string name="available_for">Disponible pendant %s</string>
     <string name="reloaded_content">Contenu actualisé</string>
@@ -1223,7 +1223,7 @@
     <string name="delete_account_subscription_active">Vous ne pouvez pas supprimer votre compte tant que vous avez un abonnement en cours. Veuillez annuler votre abonnement d\'abord.</string>
     <string name="go_to_subscription">Aller aux abonnements</string>
     <string name="mor_gems_title">Vous avez besoin de plus de gemmes pour acheter ça !</string>
-    <string name="gems_support">Acheter des gemmes soutient notre petite équipe à Habitica</string>
+    <string name="gems_support">Acheter des gemmes soutient notre petite équipe à Emberkeep</string>
     <string name="month_released">Mois de sortie</string>
     <string name="incorrect_password">Le mot de passe était incorrect</string>
     <string name="academics">Études</string>
@@ -1236,7 +1236,7 @@
     <string name="self_improvement">Épanouissement</string>
     <string name="spirituality">Spiritualité</string>
     <string name="time_management">Gestion du temps + Responsabilités</string>
-    <string name="habitica_official">Habitica officiel</string>
+    <string name="habitica_official">Emberkeep officiel</string>
     <string name="finance">Finance</string>
     <string name="advocacy_causes">Engagement + causes</string>
     <string name="hobbies_occupations">Loisirs + occupations</string>
@@ -1257,10 +1257,10 @@
     <string name="level_abbreviated">Niv. %d</string>
     <string name="change_class_selected_confirmation">Voulez-vous changer de classe en devenant %1$s pour 3 gemmes \?</string>
     <string name="enable_notifications">Activer les Notifications</string>
-    <string name="push_notification_system_settings_description">Accepter les notifications Habitica dans les Paramètres de l\'application pour recevoir des notifications push</string>
+    <string name="push_notification_system_settings_description">Accepter les notifications Emberkeep dans les Paramètres de l\'application pour recevoir des notifications push</string>
     <string name="push_notification_system_settings_title">Notifications Désactivées</string>
     <string name="title">Titre</string>
-    <string name="push_notification_system_settings_reminders">Accepter les notifications Habitica dans les Paramètres de l\'application pour recevoir des rappels</string>
+    <string name="push_notification_system_settings_reminders">Accepter les notifications Emberkeep dans les Paramètres de l\'application pour recevoir des rappels</string>
     <string name="positive_sentence">positif</string>
     <string name="negative_sentence">négatif</string>
     <string name="class_changed_description">Vous pouvez utiliser %s talents et acheter de l\'équipement depuis les boutiques. Gagnez des niveaux pour obtenir des points d\'amélioration que vous pourrez utiliser pour augmenter vos compétences.</string>
@@ -1340,13 +1340,13 @@
     <string name="rejoin_party_quest_leader">Vous ne pourrez plus rejoindre cette équipe à moins d\'y être invité·e.
 \n
 \nQuitter cette équipe va également annuler la quête en cours.</string>
-    <string name="report_challenge_explanation">Vous ne devez signaler un défi qui enfreint le [Guide de la communauté] (https://habitica.com/static/community-guidelines) et/ou les [Conditions d\'utilisation] (https://habitica.com/static/terms). La soumission d\'un faux rapport est une violation des directives communautaires d\'Habitica.</string>
+    <string name="report_challenge_explanation">Vous ne devez signaler un défi qui enfreint le [Guide de la communauté] (https://emberkeep.com/static/community-guidelines) et/ou les [Conditions d\'utilisation] (https://emberkeep.com/static/terms). La soumission d\'un faux rapport est une violation des directives communautaires d\'Emberkeep.</string>
     <string name="amazon">Amazon</string>
     <string name="apple_pay">Apple Pay</string>
     <string name="unban_user">Débannir l·e·a Joueu·r·se</string>
     <string name="third">troisième</string>
     <string name="fourth">quatrième</string>
-    <string name="birthday_title_description">Célébrez le 10ème anniversaire d\'Habitica avec des cadeaux et des objets exclusifs ci-dessous !</string>
+    <string name="birthday_title_description">Célébrez le 10ème anniversaire d\'Emberkeep avec des cadeaux et des objets exclusifs ci-dessous !</string>
     <string name="birthday_limitations">Cet événement est limité dans le temps et commencera le %1$s pour se finir le %2$s. La Gryphatrice Jubilante en édition limitée et dix Potions Magiques d\'Éclosion seront disponibles à l\'achat durant cette période. Les autres cadeaux listés dans la section \"Quatre gratuits\" seront automatiquement distribués à tous les comptes qui étaient actifs dans les 30 jours avant l\'envoi des cadeaux. Les comptes créés après l\'envoi des cadeaux ne pourront pas les réclamer.</string>
     <string name="for_for_free_description">Pour faire durer la fête, nous allons faire don de Robes Festives, de 20 Gemmes et d\'une Cape et un Arrière-plan édition limitée !</string>
     <string name="limited_edition">Édition Limitée</string>
@@ -1363,8 +1363,8 @@
     <string name="jubilant_gryphatrice_confirmation">Vous avez acheté la Gryphatrice Jubilante !</string>
     <string name="jubilant_gryphatrice_confirmation_gift">Vous avez offert la Gryphatrice Jubilante !</string>
     <string name="open_settings">Ouvrir les Paramètres</string>
-    <string name="report_message_explanation">Vous ne devez signaler qu\'un message qui enfreint le [Guide de la Communauté](https://habitica.com/static/community-guidelines) et/ou les [Conditions d\'utilisation](https://habitica.com/static/terms). Établir un faux rapport est une violation du Guide de la Communauté d\'Habitica.</string>
-    <string name="report_user_explanation">Vous ne devez signaler qu\'un·e joueu·r·se qui enfreint le [Guide de la communauté] (https://habitica.com/static/community-guidelines) et/ou les [Conditions d\'utilisation] (https://habitica.com/static/terms). La soumission d\'un faux rapport est une violation des directives communautaires d\'Habitica.</string>
+    <string name="report_message_explanation">Vous ne devez signaler qu\'un message qui enfreint le [Guide de la Communauté](https://emberkeep.com/static/community-guidelines) et/ou les [Conditions d\'utilisation](https://emberkeep.com/static/terms). Établir un faux rapport est une violation du Guide de la Communauté d\'Emberkeep.</string>
+    <string name="report_user_explanation">Vous ne devez signaler qu\'un·e joueu·r·se qui enfreint le [Guide de la communauté] (https://emberkeep.com/static/community-guidelines) et/ou les [Conditions d\'utilisation] (https://emberkeep.com/static/terms). La soumission d\'un faux rapport est une violation des directives communautaires d\'Emberkeep.</string>
     <string name="see_other_sub_options">Voir les autres possibilités d\'abonnement</string>
     <string name="benefits_end">Vos avantages se terminent en %s</string>
     <string name="resubscribe_description_gift">Vous souhaitez continuer à recevoir les avantages de l\'abonnement \? Vous pouvez prendre un abonnement récurrent pour conserver tous vos avantages.</string>
@@ -1583,7 +1583,7 @@
     <string name="twelve_mystic_hourglasses">12 Sabliers Mystiques</string>
     <string name="set">Ensemble</string>
     <string name="rescrubscribe_to_pick_up">Abonnez vous de nouveau pour reprendre là où vous vous étiez arrêté·e !</string>
-    <string name="open_habitica_website">Ouvrir le site web Habitica</string>
+    <string name="open_habitica_website">Ouvrir le site web Emberkeep</string>
     <string name="unlock_x_gems_per_month">Débloque %d Gemmes par mois au Marché</string>
     <string name="max_gem_cap_text_gift">Il·elle débutera instantanément en débloquant la Limite maximale de Gemmes</string>
     <string name="empty_eggs_description">Accomplissez des tâches, des Quêtes d\'Œufs de Familier, ou allez visiter le [Marché](/shops/market) pour vous ravitailler !</string>
@@ -1606,7 +1606,7 @@
     </plurals>
     <string name="username_requirements">Ne peut contenir que des lettres a-z, des chiffres, des tirets ou des tirets bas</string>
     <string name="contributor_tiers">Grades de Contribut·eur·rice</string>
-    <string name="contrib_tier_description">Si vous voyez un compte avec un pseudonyme coloré et une icône, c\'est un grade de contribut·eur·rice ! Les grades sont donnés aux personnes qui aident Habitica, que ce soit en faisant de la traduction, du codage, ou juste en étant utile. Plus haut est le grade, plus l·e·a joueu·r·se a contribué.</string>
+    <string name="contrib_tier_description">Si vous voyez un compte avec un pseudonyme coloré et une icône, c\'est un grade de contribut·eur·rice ! Les grades sont donnés aux personnes qui aident Emberkeep, que ce soit en faisant de la traduction, du codage, ou juste en étant utile. Plus haut est le grade, plus l·e·a joueu·r·se a contribué.</string>
     <string name="visit_faq">Consulter les FAQ</string>
     <plurals name="repeat_daily">
         <item quantity="one">chaque jour</item>
@@ -1619,25 +1619,25 @@
         <item quantity="other">toutes les %d semaines</item>
     </plurals>
     <string name="next_switch_in_x">Prochaine sélection dans %s</string>
-    <string name="register_tos_confirm">Vous acceptez nos <a href="https://habitica.com/static/terms">Conditions d\'Utilisation</a> et avez lu notre <a href="https://habitica.com/static/privacy">Politique de Confidentialité</a>.</string>
+    <string name="register_tos_confirm">Vous acceptez nos <a href="https://emberkeep.com/static/terms">Conditions d\'Utilisation</a> et avez lu notre <a href="https://emberkeep.com/static/privacy">Politique de Confidentialité</a>.</string>
     <string name="use_skill">Utiliser une Compétence</string>
-    <string name="photo_url_description">Vous pouvez ajouter une image sur votre profil Habitica qui pourra être vue par les autres en ajoutant un lien vers l\'image ici.</string>
+    <string name="photo_url_description">Vous pouvez ajouter une image sur votre profil Emberkeep qui pourra être vue par les autres en ajoutant un lien vers l\'image ici.</string>
     <string name="save_photo_url">Enregistrer le lien vers la Photo</string>
-    <string name="change_email_description">C\'est l\'adresse mail que vous utilisez pour vous connecter à Habitica, ainsi que pour recevoir des notifications.</string>
+    <string name="change_email_description">C\'est l\'adresse mail que vous utilisez pour vous connecter à Emberkeep, ainsi que pour recevoir des notifications.</string>
     <string name="change_username_description">Les noms d\'utilisat·eur·rices doivent comprendre entre 1 et 20 caractères, composés de lettres de A à Z, de numéros de 0 à 9, de trait d\'union et/ou de tiret bas.</string>
     <string name="change_display_name">Changer le Pseudo</string>
-    <string name="display_name_description">C\'est le pseudonyme qui sera affiché pour votre avatar Habitica. Contrairement à votre nom d\'utilisat·eur·rice, ce pseudo n\'a pas besoin d\'être unique.</string>
+    <string name="display_name_description">C\'est le pseudonyme qui sera affiché pour votre avatar Emberkeep. Contrairement à votre nom d\'utilisat·eur·rice, ce pseudo n\'a pas besoin d\'être unique.</string>
     <string name="confirm_new_password">Confirmer le nouveau Mot de Passe</string>
     <string name="use_on_party">Utiliser sur l\'Équipe</string>
     <string name="save_about_me">Enregister le \"À propos\"</string>
     <string name="password_change_info">Votre mot de passe doit contenir au minimum 8 caractères. Si vous changez votre mot de passe, vous serez déconnecté·e des autres plateformes et add-ons.</string>
-    <string name="about_me_description">Présentez-vous dans un petit descriptif qui apparaîtra sur votre profil Habitica et que les autres utilisat·eur·rice·s pourront voir.</string>
+    <string name="about_me_description">Présentez-vous dans un petit descriptif qui apparaîtra sur votre profil Emberkeep et que les autres utilisat·eur·rice·s pourront voir.</string>
     <string name="chat_empty_state_title">Commencez à discuter !</string>
     <string name="chat_empty_state_description">N\'oubliez pas d\'être bienveillant·e, et de respecter le Guide de la Communauté.</string>
     <string name="api_token_title">Clé API</string>
     <string name="api_token_is_password">Votre Clé API est comme un mot de passe</string>
     <string name="api_token_reset_title">Si vous avez besoin d\'une nouvelle Clé API</string>
-    <string name="api_token_reset_info">Vous pouvez changer votre mot de passe pour la réinitialiser. Une fois réinitialisée, vous devrez vous reconnecter sur toutes les plateformes sur lesquelles vous étiez connecté·e à Habitica et renseigner votre nouvelle Clé API aux applications tierces que utilisez.</string>
+    <string name="api_token_reset_info">Vous pouvez changer votre mot de passe pour la réinitialiser. Une fois réinitialisée, vous devrez vous reconnecter sur toutes les plateformes sur lesquelles vous étiez connecté·e à Emberkeep et renseigner votre nouvelle Clé API aux applications tierces que utilisez.</string>
     <string name="copy_token">Copier la Clé</string>
     <string name="api_token_is_password_info">Ne le partagez pas. Il est possible que votre ID d\'Utilisat·eur·rice vous soit demandé, mais ne postez jamais votre Clé API sur des pages publiques, pas même sur Github.</string>
     <string name="faint_broken_gear_info">L\'équipement endommagé peut être racheté depuis le Marché</string>
@@ -1664,7 +1664,7 @@
     <string name="server_settings_unlocked">Paramètres du serveur débloqués !</string>
     <string name="custom_server">Serveur Customisé</string>
     <string name="reset_server_to_default">Réinitialiser valeurs par Défaut</string>
-    <string name="reset_server_confirmation">Voulez-vous vraiment vous réinitialiser le serveur au serveur Habitica par défaut \? L\'application va reprendre.</string>
+    <string name="reset_server_confirmation">Voulez-vous vraiment vous réinitialiser le serveur au serveur Emberkeep par défaut \? L\'application va reprendre.</string>
     <string name="search_questions">Rechercher dans les questions</string>
     <string name="no_matching_questions">Votre recherche n\'a donné aucun résultat</string>
     <string name="rebirth_shop">Orbe de Renaissance</string>
@@ -1683,13 +1683,13 @@
     <string name="go_back">Retourner</string>
     <string name="rebirth_enabled_title">Orbe de Renaissance Débloqué</string>
     <string name="rebirth_enabled_subtitle">Une nouvelle aventure vous attend !</string>
-    <string name="rebirth_enabled_description">L\'utilisation de l\'Orbe de Renaissance insufflera une nouvelle vie dans votre aventure Habitica une fois que vous vous sentirez que vous concrétisé tout ce que vous vouliez ! Recommencer à niveau 1, tout en gardé vos Tâches, vos Succès et vos Familiers avec cet objet spécial au Marché.</string>
+    <string name="rebirth_enabled_description">L\'utilisation de l\'Orbe de Renaissance insufflera une nouvelle vie dans votre aventure Emberkeep une fois que vous vous sentirez que vous concrétisé tout ce que vous vouliez ! Recommencer à niveau 1, tout en gardé vos Tâches, vos Succès et vos Familiers avec cet objet spécial au Marché.</string>
     <string name="go_to_market">Allez au Marché</string>
     <string name="rebirth_achievement_title">Vous Avez René !</string>
     <string name="rebirth_achievement_description">Vous avez commencé une nouvelle aventure ! C\'est votre Renaissance %1$d. Le plus haut niveau qui vous avez atteint est %2$d.</string>
     <string name="rebirth_achievement_description_max">Vous avez commencé une nouvelle aventure ! C\'est votre Renaissance %1$d. Le plus haut niveau qui vous avez atteint est %2$d ou plus haut.</string>
     <string name="subscriber_button_faint_use">Utiliser votre Seconde Chance !</string>
-    <string name="server_custom_warning">Attention : Des comptes sur des serveurs customisés sont séparés de votre compte principal sur Habitica.com.</string>
+    <string name="server_custom_warning">Attention : Des comptes sur des serveurs customisés sont séparés de votre compte principal sur Emberkeep.com.</string>
     <string name="server_settings_unlock_remaining">Vous êtes à %d pas de débloquer les paramètres du serveur.</string>
     <string name="rebirth_shop_description">Recommencer instantanément votre aventure en tant qu\'un Guerri·er·ère de niveau 1, tout en gardé vos Succès, vos Objets et votre Équipement. Vos tâches seront réinitialisées à une valeur neutre (couleur jaune) cependant retiendront l\'historique. Tous vos combos de tâches seront réinitialisées. Votre Or, votre Expérience, votre Mana et tous effets de Compétences seront retirés.</string>
     <string name="rebirth_confirm_reset_item_4">Tous vos combos et valeurs de tâches</string>

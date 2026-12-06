@@ -149,19 +149,11 @@ abstract class BaseMainFragment<VB : ViewBinding> : BaseFragment<VB>() {
     }
 
     private fun hideToolbar() {
-        mainActivity
-            ?.binding
-            ?.content
-            ?.headerView
-            ?.visibility = View.GONE
+        mainActivity?.binding?.content?.appbar?.visibility = View.GONE
     }
 
     private fun showToolbar() {
-        mainActivity
-            ?.binding
-            ?.content
-            ?.headerView
-            ?.visibility = View.VISIBLE
+        mainActivity?.binding?.content?.appbar?.visibility = View.VISIBLE
     }
 
     private fun disableToolbarScrolling() {

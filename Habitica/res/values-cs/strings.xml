@@ -11,7 +11,7 @@
     <string name="SP_APIToken_title">API Token</string>
     <string name="SP_APIToken_summary">Tvůj API Token</string>
     <string name="Language_title">Jazyk</string>
-    <string name="Language_summary">Změnit jazyk v Habitica</string>
+    <string name="Language_summary">Změnit jazyk v Emberkeep</string>
     <string name="PS_contact_title">Kontaktovat mě</string>
     <string name="pref_account_header">Účet</string>
     <string name="pref_first_day_of_the_week_title">První den v týdnu</string>
@@ -235,7 +235,7 @@
     <string name="seasonalShop">Sezóní obchod</string>
     <string name="empty_inbox">Nemáš žádné zprávy. Můžeš poslat uživateli novou zprávu skrz jejich veřejné chatové zprávy!</string>
     <string name="party_invite">Odemčít pomocí pozvání přátel</string>
-    <string name="login_incentive">Odemkni pravidelným přihlašováním se do appky Habitica</string>
+    <string name="login_incentive">Odemkni pravidelným přihlašováním se do appky Emberkeep</string>
     <string name="create_account">Odemkni vytvořením účtu</string>
     <string name="successful_purchase">Koupeno %1$s</string>
     <string name="chat_message_copied">Zpráva zkopírována do schránky</string>
@@ -246,16 +246,16 @@
     <string name="choose_recipient_title">Vyber příjemce zprávy</string>
     <string name="action_continue">Pokračovat</string>
     <string name="invited_to_party">Byl si pozván k družině!</string>
-    <string name="stats_widget_label">Habitica statistiky</string>
+    <string name="stats_widget_label">Emberkeep statistiky</string>
     <string name="add_task">Přidat úkol</string>
     <string name="add_habit">Přidat zvyk</string>
     <string name="add_daily">Přidat denní úkol</string>
     <string name="add_todo">Přidat úkol</string>
     <string name="add_reward">Přidat odměnu</string>
     <string name="all_dailies_completed">Udělal si všechny své denní úkoly. Výborně!</string>
-    <string name="widget_habit_button">Habitica Zvyky</string>
-    <string name="widget_dailies">Habitica Denní úkoly</string>
-    <string name="widget_todo_list">Habitica Úkolníček</string>
+    <string name="widget_habit_button">Emberkeep Zvyky</string>
+    <string name="widget_dailies">Emberkeep Denní úkoly</string>
+    <string name="widget_todo_list">Emberkeep Úkolníček</string>
     <string name="google_services_missing">Služba Google play nebyla nalezena.</string>
     <string name="support_habitica">Podpořit Habiticu</string>
     <string name="skill_transformation_use">použít</string>
@@ -279,7 +279,7 @@
     <string name="subscription">Předplatné</string>
     <string name="active">Aktivní</string>
     <string name="cancel_subscription">Zrušit předplatné</string>
-    <string name="visit_habitica_website">Navštiv stránky Habitica</string>
+    <string name="visit_habitica_website">Navštiv stránky Emberkeep</string>
     <string name="current_bonuses">Aktuální bonusy</string>
     <string name="current_hourclasses">Aktuální Mystické přesýpací hodiny</string>
     <string name="monthly_gem_cap">Měsíčný strop drahokamů</string>
@@ -300,7 +300,7 @@
     <string name="challenge">Výzva</string>
     <string name="inbox">Zprávy</string>
     <string name="special">Speciální</string>
-    <string name="gem_for_gold_description">Protože si předplácíš program Habitica, tak můžeš koupit několik drahokamů každý měsíc za zlaťáky.</string>
+    <string name="gem_for_gold_description">Protože si předplácíš program Emberkeep, tak můžeš koupit několik drahokamů každý měsíc za zlaťáky.</string>
     <string name="gem_shop">Drahokam</string>
     <string name="mystery_item">Záhadný předmět</string>
     <string name="myster_item_notes">Každý měsíc předplatitelé získají záhadný předmět. Ten je obvykle vypuštěn kolem posledního týdne v měsíci.</string>
@@ -335,7 +335,7 @@
     <string name="empty_title_habits">Nemáš žádné zvyky</string>
     <string name="tasks">Úkoly</string>
     <string name="description_optional">Popis (volitelný)</string>
-    <string name="about_habitica_open_source">Habitica je dostupná na Github jako open source software</string>
+    <string name="about_habitica_open_source">Emberkeep je dostupná na Github jako open source software</string>
     <string name="about_libraries">Knihovny</string>
     <string name="about_bugreport">Nahlásit chybu</string>
     <string name="about_source_code">Zdrojový kód</string>
@@ -373,7 +373,7 @@
     <string name="subscribe6month_gemcap">Limit 35 drahokamů</string>
     <string name="subscribe3month_gemcap">Limit 30 drahokamů</string>
     <string name="subscribe1month_gemcap">Limit 25 drahokamů</string>
-    <string name="subscribe_listitem5_description">Objev ještě více předmětů v Habitica s 2x větším denním limitem na kořist.</string>
+    <string name="subscribe_listitem5_description">Objev ještě více předmětů v Emberkeep s 2x větším denním limitem na kořist.</string>
     <string name="subscribe_listitem4_description">Získáš královského fialového Zajdalena jako mazlíčka, jakmile se staneš novým/ou předplatitelem/kou.</string>
     <string name="subscribe_listitem3_description_new">Staň se předplatitelem/kou nyní a získej tuto sadu: %s, a každý měsíc obdržíš nové předměty!</string>
     <string name="subscribe_listitem3_description">Staň se předplatitelem/kou nyní a získej exkluzivní sadu a každý měsíc obdržíš nové předměty!</string>
@@ -391,7 +391,7 @@
     <string name="remaining_1hour">Zbývá 1 hodina</string>
     <string name="gem_purchase_listitem3">Úkoly, které vás odmění vajíčky zvířátek</string>
     <string name="party_invite_short">Pozvat přátele</string>
-    <string name="login_incentive_short">přihlašuj se do Habitica pravidelně</string>
+    <string name="login_incentive_short">přihlašuj se do Emberkeep pravidelně</string>
     <string name="due">Do</string>
     <string name="remaining_1Minute">zbývá 1 minuta</string>
     <string name="remaining_minutes">zbývá %d minut</string>
@@ -399,15 +399,15 @@
     <string name="user_level_with_class_unabbreviated">Úroveň %1$d %2$s</string>
     <string name="invite_username_description">Pokud někdo z tvých přátel už Habiticu používá, pozvi je pomocí jejich přihlašovacího jména.</string>
     <string name="create_account_short">Vytvořit účet</string>
-    <string name="gem_purchase_title">Nákup drahokamů podporuje vývojáře a pomáhá udržovat Habitica v chodu</string>
+    <string name="gem_purchase_title">Nákup drahokamů podporuje vývojáře a pomáhá udržovat Emberkeep v chodu</string>
     <string name="gem_purchase_subtitle">Drahokamy vám umožní koupit zábavné doplňky pro váš účet</string>
     <string name="gem_purchase_listitem1">Parádní kostýmy pro Váš avatar</string>
-    <string name="subscribe_title">Předplatné podporuje vývojáře a pomáhá udržovat Habitica v chodu</string>
+    <string name="subscribe_title">Předplatné podporuje vývojáře a pomáhá udržovat Emberkeep v chodu</string>
     <string name="subscribe_listitem3">Měsíční tajné předměty</string>
     <string name="subscribe_listitem5">Dvojnásobné odměny</string>
     <string name="cancel_subscription_notgoogle_description">Chcete zrušit své předplatné\? Kvůli omezením na mobilní platby musíte předplatné zrušit skrze webovou stránku. Klikněte na tlačítko níže, přihlašte se, klikněte na ikonu uživatele vpravo nahoře, pak na položku předplatné. Zbývající měsíce kreditu na předplatné budou použity po skončení předplatného. Budete nám chybět!</string>
     <string name="challenge_leave_description">Můžeš si vybrat zda nechat úkoly z této výzvy mezi tvými osobními úkoly, nebo je smazat při odpojení se</string>
-    <string name="join_a_challenge">Připojte se k výzvě a přidejte si do seznamu vybranou sadu úkolů, pak soutěžte s ostatními Habiticany o získání úspěchů a dokonce i drahokamů!</string>
+    <string name="join_a_challenge">Připojte se k výzvě a přidejte si do seznamu vybranou sadu úkolů, pak soutěžte s ostatními Emberkeepery o získání úspěchů a dokonce i drahokamů!</string>
     <string name="welcome_text">Oh, ty musíš být nováček! Já jsem Justin, budu tě provázet Habiticou.
 \n
 \nNejdřív, jak bychom ti měli říkat\? Klidně si zvol něco jiného, než jsem ti vybral. Až budeš mít hotovo, vytvoříme tvou postavu!</string>
@@ -454,7 +454,7 @@
     <string name="number_participants">%1$d účastníků</string>
     <string name="delete_account_confirmation">Smazat můj účet</string>
     <string name="start_quest">Začít novou výpravu</string>
-    <string name="no_billing_subscriptions">Vaše zařízení nemá žádný z podporovaných způsobů platby. Pokud si chcete zakoupit předplatné, použijte webovou stránku Habitica.</string>
+    <string name="no_billing_subscriptions">Vaše zařízení nemá žádný z podporovaných způsobů platby. Pokud si chcete zakoupit předplatné, použijte webovou stránku Emberkeep.</string>
     <string name="rejoin_party">Nebudete se moct přidat zpět k této družině, pokud nebudete pozváni.</string>
     <string name="available_for">K dispozici pro %s</string>
     <string name="insufficientGold">Než si budete moci tuto položku dovolit, musíte dokončit více úkolů!</string>
@@ -483,7 +483,7 @@
     <string name="quest_reward_count">%1$s x%2$d</string>
     <string name="empty_title_rewards_filtered">Žádné odměny</string>
     <string name="read_community_guidelines">Před tím, než něco přidáte, si přečtěte naše <u>Zásady komunity</u></string>
-    <string name="no_billing_gems">Vaše zařízení nemá žádný z podporovaných způsobů platby. Pokud si chcete koupit drahokamy, použijte webovou stránku Habitica.</string>
+    <string name="no_billing_gems">Vaše zařízení nemá žádný z podporovaných způsobů platby. Pokud si chcete koupit drahokamy, použijte webovou stránku Emberkeep.</string>
     <string name="location">Lokace</string>
     <string name="challenge_create_error_tavern_one_gem">K vytvoření veřejné výzvy potřebujete alespoň 1 drahokam.</string>
     <string name="challenge_create_error_enough_gems">Nemáte dostatek drahokamů k vytvoření výzvy.</string>
@@ -493,8 +493,8 @@
     <string name="exact_alarm_system_settings_title">Budík a připomenutí zakázány</string>
     <string name="exact_alarm_system_settings_description">V aplikaci Nastavení povolte „Budíky a připomenutí“, aby se připomenutí zobrazovala přesně v naplánovaný čas.</string>
     <string name="enable_notifications">Povolit oznámení</string>
-    <string name="push_notification_system_settings_description">Povolte aplikaci Habitica v aplikaci Nastavení, aby vám byla povolena push notifikace.</string>
-    <string name="push_notification_system_settings_reminders">Povolte oznámení Habitica v aplikaci Nastavení pro příjem připomenutí</string>
+    <string name="push_notification_system_settings_description">Povolte aplikaci Emberkeep v aplikaci Nastavení, aby vám byla povolena push notifikace.</string>
+    <string name="push_notification_system_settings_reminders">Povolte oznámení Emberkeep v aplikaci Nastavení pro příjem připomenutí</string>
     <string name="push_notification_system_settings_title">Oznámení zakázána</string>
     <string name="trillion_abbrev">t</string>
     <string name="ok">OK</string>

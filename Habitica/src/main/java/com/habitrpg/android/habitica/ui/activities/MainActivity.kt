@@ -308,13 +308,6 @@ open class MainActivity :
         } else {
             Wearable.getCapabilityClient(this).addLocalCapability("provide_auth")
         }
-        val headerPaddingTop = binding.content.headerView.paddingTop
-        ViewCompat.setOnApplyWindowInsetsListener(binding.content.headerView) { v, windowInsets ->
-            val insets = windowInsets.getInsets(WindowInsetsCompat.Type.systemBars())
-            v.updatePadding(top = insets.top + headerPaddingTop)
-            windowInsets
-        }
-
         sideAvatarView = AvatarView(this, showBackground = true, showMount = false, showPet = false)
 
         viewModel.user.observe(this) {
@@ -408,128 +401,6 @@ open class MainActivity :
         setupNotifications()
         setupBottomnavigationLayoutListener()
 
-        binding.content.headerView.setContent {
-            HabiticaTheme {
-                val user by viewModel.user.observeAsState(null)
-                val teamPlan by viewModel.userViewModel.currentTeamPlan.collectAsStateLifecycleAware(
-                    null,
-                )
-                val teamPlanMembers by viewModel.userViewModel.currentTeamPlanMembersData.observeAsState()
-                val canShowTeamHeader: Boolean by viewModel.canShowTeamPlanHeader
-                AppHeaderView(
-                    user,
-                    teamPlan = if (canShowTeamHeader) teamPlan else null,
-                    teamPlanMembers = teamPlanMembers,
-                    isMyProfile = true,
-                    onAvatarClicked = {
-                        showAsBottomSheet { dismiss ->
-                            Box(
-                                Modifier
-                                    .fillMaxWidth()
-                                    .heightIn(max = LocalConfiguration.current.screenHeightDp.dp * 0.8f)
-                                    .padding(22.dp),
-                            ) {
-                                Column(
-                                    horizontalAlignment = Alignment.CenterHorizontally,
-                                    verticalArrangement = Arrangement.spacedBy(4.dp),
-                                    modifier = Modifier.verticalScroll(rememberScrollState()),
-                                ) {
-                                    ComposableAvatarView(
-                                        avatar = user,
-                                        configManager = appConfigManager,
-                                    )
-                                    Column(
-                                        horizontalAlignment = Alignment.CenterHorizontally,
-                                        verticalArrangement = Arrangement.spacedBy(15.dp),
-                                    ) {
-                                        HabiticaButton(
-                                            background = HabiticaTheme.colors.tintedUiSub,
-                                            color = Color.White,
-                                            modifier = Modifier.height(48.dp),
-                                            onClick = {
-                                                dismiss()
-                                                MainNavigationController.navigate(
-                                                    MainNavDirections.openProfileActivity(
-                                                        user?.id ?: "",
-                                                    ),
-                                                )
-                                            },
-                                        ) {
-                                            Text(stringResource(id = R.string.open_profile))
-                                        }
-
-                                        HabiticaButton(
-                                            background = HabiticaTheme.colors.tintedUiSub,
-                                            color = Color.White,
-                                            modifier = Modifier.height(48.dp),
-                                            onClick = {
-                                                dismiss()
-                                                MainNavigationController.navigate(R.id.avatarOverviewFragment)
-                                            },
-                                        ) {
-                                            Text(stringResource(id = R.string.customize_avatar))
-                                        }
-
-                                        HabiticaButton(
-                                            background = HabiticaTheme.colors.tintedUiSub,
-                                            color = Color.White,
-                                            modifier = Modifier.height(48.dp),
-                                            onClick = {
-                                                dismiss()
-                                                user?.let {
-                                                    val usecase = ShareAvatarUseCase()
-                                                    lifecycleScope.launchCatching {
-                                                        usecase.callInteractor(
-                                                            ShareAvatarUseCase.RequestValues(
-                                                                this@MainActivity,
-                                                                it,
-                                                                "Check out my avatar on Habitica!",
-                                                                "avatar_bottomsheet",
-                                                            ),
-                                                        )
-                                                    }
-                                                }
-                                            },
-                                        ) {
-                                            Text(stringResource(id = R.string.share_avatar))
-                                        }
-                                    }
-                                }
-                            }
-                        }
-                    },
-                    onMemberRowClicked = {
-                        showAsBottomSheet { onClose ->
-                            val group by viewModel.userViewModel.currentTeamPlanGroup.collectAsState(
-                                null,
-                            )
-                            val members by viewModel.userViewModel.currentTeamPlanMembersData.observeAsState()
-                            Box(
-                                Modifier
-                                    .fillMaxWidth()
-                                    .heightIn(max = LocalConfiguration.current.screenHeightDp.dp * 0.8f)
-                                    .padding(horizontal = 16.dp, vertical = 12.dp),
-                            ) {
-                                GroupPlanMemberList(members, group, appConfigManager) { member ->
-                                    onClose()
-                                    FullProfileActivity.open(member)
-                                }
-                            }
-                        }
-                    },
-                    onClassSelectionClicked = {
-                        val bundle = Bundle()
-                        val isClassSelected = user?.flags?.classSelected ?: false
-                        bundle.putBoolean("isInitialSelection", isClassSelected)
-                        val intent = Intent(this@MainActivity, ClassSelectionActivity::class.java)
-                        intent.putExtras(bundle)
-                        classSelectionResult.launch(intent)
-                    },
-                    configManager = appConfigManager,
-                )
-            }
-        }
-
         viewModel.onCreate()
         val navHostFragment =
             supportFragmentManager.findFragmentById(R.id.nav_host_fragment) as NavHostFragment
@@ -572,7 +443,7 @@ open class MainActivity :
         val channel =
             NotificationChannel(
                 channelId,
-                "Habitica Notifications",
+                "Emberkeep Reminders",
                 NotificationManager.IMPORTANCE_DEFAULT,
             )
         val manager = getSystemService(NotificationManager::class.java)
@@ -660,10 +531,6 @@ open class MainActivity :
             supportFragmentManager.findFragmentById(R.id.nav_host_fragment) as NavHostFragment
         val navigationController = navHostFragment.navController
 
-        if (Build.VERSION.SDK_INT >= 33) {
-            observeNotificationPermission()
-        }
-
         if (launchScreen == "/party") {
             viewModel.user.observeOnce(this) {
                 if (viewModel.userViewModel.isUserInParty) {
@@ -675,7 +542,6 @@ open class MainActivity :
 
         if (!resumeFromActivity) {
             retrieveUser()
-            this.checkMaintenance()
         }
         resumeFromActivity = false
 

@@ -73,7 +73,7 @@ android {
     namespace = "com.habitrpg.android.habitica"
 
     defaultConfig {
-        applicationId = "com.habitrpg.android.habitica"
+        applicationId = "com.emberkeep.app"
         minSdk =
             libs.versions.minSdk
                 .get()
@@ -138,8 +138,8 @@ android {
             ext["alwaysUpdateBuildId"] = false
             enableUnitTestCoverage = true
             enableAndroidTestCoverage = true
-            resValue("string", "content_provider", "com.habitrpg.android.habitica.debug.fileprovider")
-            resValue("string", "app_name", "Habitica Debug")
+            resValue("string", "content_provider", "com.emberkeep.app.debug.fileprovider")
+            resValue("string", "app_name", "Emberkeep")
         }
         create("debugIAP") {
             signingConfigs.asMap["release"]?.let { releaseSigning -> signingConfig = releaseSigning }
@@ -150,8 +150,8 @@ android {
             // Disable fabric build ID generation for debug builds
             ext["enableCrashlytics"] = false
             ext["alwaysUpdateBuildId"] = false
-            resValue("string", "content_provider", "com.habitrpg.android.habitica.fileprovider")
-            resValue("string", "app_name", "Habitica Debug")
+            resValue("string", "content_provider", "com.emberkeep.app.fileprovider")
+            resValue("string", "app_name", "Emberkeep")
         }
         release {
             signingConfigs.asMap["release"]?.let { releaseSigning -> signingConfig = releaseSigning }
@@ -159,8 +159,8 @@ android {
             isShrinkResources = true
             isMinifyEnabled = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-            resValue("string", "content_provider", "com.habitrpg.android.habitica.fileprovider")
-            resValue("string", "app_name", "Habitica")
+            resValue("string", "content_provider", "com.emberkeep.app.fileprovider")
+            resValue("string", "app_name", "Emberkeep")
         }
     }
 
@@ -278,7 +278,7 @@ dependencies {
     implementation(libs.shimmer)
 
     // Leak Detection
-    debugImplementation(libs.leakcanary)
+    // debugImplementation(libs.leakcanary)
 
     // Google Services
     implementation(platform(libs.firebase.bom))

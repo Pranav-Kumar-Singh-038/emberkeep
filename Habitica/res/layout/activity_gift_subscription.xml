@@ -39,7 +39,7 @@
                         android:layout_toStartOf="@id/toolbar_accessory_container"
                         android:layout_alignParentStart="true"
                         style="@style/TextAppearance.AppCompat.Widget.ActionBar.Title"
-                        tools:text="Habitica"/>
+                        tools:text="Emberkeep"/>
 
                 <FrameLayout
                         android:id="@+id/toolbar_accessory_container"

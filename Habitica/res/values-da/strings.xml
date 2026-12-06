@@ -11,7 +11,7 @@
     <string name="SP_APIToken_title">API Nøgle</string>
     <string name="SP_APIToken_summary">Din API Nøgle</string>
     <string name="Language_title">Sprog</string>
-    <string name="Language_summary">Skift Habiticas sprog</string>
+    <string name="Language_summary">Skift Emberkeeps sprog</string>
     <string name="PS_contact_title">Kontakt mig</string>
     <string name="pref_account_header">Konto</string>
     <string name="pref_first_day_of_the_week_title">Første dag af ugen</string>
@@ -195,8 +195,8 @@
     <string name="add_daily">Tilføj Daglig Opgave</string>
     <string name="add_todo">Tilføj To Do</string>
     <string name="add_reward">Tilføj Belønning</string>
-    <string name="widget_dailies">Habitica Daglige Opgaver</string>
-    <string name="widget_todo_list">Habitica To Do Liste</string>
+    <string name="widget_dailies">Emberkeep Daglige Opgaver</string>
+    <string name="widget_todo_list">Emberkeep To Do Liste</string>
     <!--Login Incentives-->
     <string name="subscription_hourglasses">+%d Mystisk Timeglas</string>
     <string name="payment_method">Betalingsmetode</string>
@@ -219,7 +219,7 @@
     <string name="official">Officiel</string>
     <string name="challenge">Udfordring</string>
     <string name="special">Special</string>
-    <string name="gem_for_gold_description">Fordi du abonnere på Habitica, kan du købe et antal Ædelsten hver måned ved at bruge Guld.</string>
+    <string name="gem_for_gold_description">Fordi du abonnere på Emberkeep, kan du købe et antal Ædelsten hver måned ved at bruge Guld.</string>
     <string name="gem_shop">Ædelsten</string>
     <string name="mystery_item">Mystisk Vare</string>
     <string name="myster_item_notes">Hver måned modtager abonnenter en mystisk vare. Den er typisk frigivet ca. en uge før slutningen af måneden. </string>
@@ -228,6 +228,6 @@
     <string name="nextPrizeUnlocks" tools:ignore="PluralsCandidate">Din næste præmie vil åbne ved %1$d Check-ins</string>
     <string name="pending_approval">afventer godkendelse</string>
     <string name="enable_notifications">Aktiver beskeder</string>
-    <string name="push_notification_system_settings_description">Tillad Habitica notifikationer i indstillinger-appen for at modtage push-beskeder</string>
-    <string name="push_notification_system_settings_reminders">Tillad Habitica notifikationer i indstillinger-appen for at modtage push-beskeder</string>
+    <string name="push_notification_system_settings_description">Tillad Emberkeep notifikationer i indstillinger-appen for at modtage push-beskeder</string>
+    <string name="push_notification_system_settings_reminders">Tillad Emberkeep notifikationer i indstillinger-appen for at modtage push-beskeder</string>
 </resources>

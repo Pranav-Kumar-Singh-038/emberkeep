@@ -17,7 +17,7 @@
     <string name="sync_data">데이터 동기화</string>
     <string name="hide_task_rewards">과제 리워드 숨기기</string>
     <string name="version_info">버전 %1$s (%2$d)</string>
-    <string name="log_out_of_habitica">Habitica에서 로그아웃 하시겠습니까\?</string>
+    <string name="log_out_of_habitica">Emberkeep에서 로그아웃 하시겠습니까\?</string>
     <string name="no_tasks">이 목록에 추가하기 위하여 %s를(을) 생성</string>
     <string name="an_egg">알</string>
     <string name="a_potion">물약</string>

@@ -188,7 +188,7 @@
                 android:layout_marginEnd="@dimen/spacing_medium"
                 android:layout_marginBottom="@dimen/spacing_medium"
                 app:description="@string/contrib_tier_description"
-                app:subtitle="Habitica helpers"
+                app:subtitle="Emberkeep helpers"
                 app:title="@string/contributor_tiers"
                 app:titleColor="@color/text_teal" />
 

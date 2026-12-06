@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="180dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Keep silhouette -->
+    <path
+        android:fillColor="#F4E9D8"
+        android:pathData="M30,50 h8 v-8 h10 v8 h12 v-8 h10 v8 h8 v36 h-48 z" />
+    <!-- Door arch -->
+    <path
+        android:fillColor="#1B1320"
+        android:pathData="M46,86 v-12 a8,8 0 0 1 16,0 v12 z" />
+    <!-- Ember flame -->
+    <path
+        android:fillColor="#FF7A1A"
+        android:pathData="M54,84 c-6.8,0 -10.4,-4.8 -10.4,-9.8 c0,-5.6 4.4,-8.6 7,-13.2 c1,3.4 2.4,5.4 4.2,6.7 c-0.8,-4.2 1,-8.4 4.2,-11.7 c2,4.9 5.4,9.8 5.4,16 c0,6.3 -4.2,12 -10.4,12 z" />
+    <path
+        android:fillColor="#FFC24B"
+        android:pathData="M54,81 c-3.6,0 -5.6,-2.7 -5.6,-5.5 c0,-3.2 2.4,-4.9 3.9,-7.6 c0.5,2 1.3,3 2.3,3.8 c-0.5,-2.4 0.5,-4.7 2.3,-6.5 c1.1,2.8 2.9,5.5 2.9,8.9 c0,3.7 -2.3,6.9 -5.8,6.9 z" />
+</vector>

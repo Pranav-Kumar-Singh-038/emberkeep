@@ -29,7 +29,7 @@
     <string name="task_title_hint">أدخل عنوان المهمة</string>
     <string name="sync_data">مزامنة البيانات</string>
     <string name="hide_task_rewards">إخفاء مكافآت المهام</string>
-    <string name="log_out_of_habitica">تسجيل الخروج من Habitica؟</string>
+    <string name="log_out_of_habitica">تسجيل الخروج من Emberkeep؟</string>
     <string name="no_tasks">أنشئ %s لإضافتها إلى هذه القائمة</string>
     <string name="an_egg">بيضة</string>
     <string name="a_potion">جرعة</string>

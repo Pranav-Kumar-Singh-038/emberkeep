@@ -12,7 +12,7 @@
     <string name="continue_text">Continuar</string>
     <string name="review_dailies">Revisar Tareas Diarias</string>
     <string name="rya_description">Hay Tareas Diarias incompletas de ayer</string>
-    <string name="log_out_of_habitica">¿Cerrar sesión en Habitica\?</string>
+    <string name="log_out_of_habitica">¿Cerrar sesión en Emberkeep\?</string>
     <string name="version_info">Versión %1$s (%2$d)</string>
     <string name="no_tasks">Crea una %s para añadir a esta lista</string>
     <string name="an_egg">un Huevo</string>

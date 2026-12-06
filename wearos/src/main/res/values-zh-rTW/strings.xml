@@ -18,7 +18,7 @@
     <string name="start_new_day">開始新的一天</string>
     <string name="save">儲存</string>
     <string name="version_info">版本%1$s (%2$d)</string>
-    <string name="log_out_of_habitica">登出 Habitica\?</string>
+    <string name="log_out_of_habitica">登出 Emberkeep\?</string>
     <string name="no_tasks">建立一個 %s 以添加到此清單</string>
     <string name="an_egg">一顆蛋</string>
     <string name="a_potion">一瓶藥水</string>

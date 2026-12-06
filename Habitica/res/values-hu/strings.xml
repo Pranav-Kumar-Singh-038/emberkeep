@@ -11,7 +11,7 @@
     <string name="SP_APIToken_title">API kulcs</string>
     <string name="SP_APIToken_summary">API kulcsod</string>
     <string name="Language_title">Nyelv</string>
-    <string name="Language_summary">A Habitica nyelvének megváltoztatása</string>
+    <string name="Language_summary">A Emberkeep nyelvének megváltoztatása</string>
     <string name="PS_contact_title">Kapcsolat</string>
     <string name="pref_account_header">Fiók</string>
     <string name="pref_first_day_of_the_week_title">A hét első napja</string>
@@ -171,15 +171,15 @@
     <!--QR Strings-->
     <string name="action_continue">Folytatás</string>
     <string name="invited_to_party">Meghívtak egy csapatba!</string>
-    <string name="stats_widget_label">Habitica statisztikák</string>
+    <string name="stats_widget_label">Emberkeep statisztikák</string>
     <string name="add_task">Feladat hozzáadása</string>
     <string name="add_habit">Szokás hozzáadása</string>
     <string name="add_daily">Napi teendő hozzáadása</string>
     <string name="add_todo">Tennivaló hozzáadása</string>
     <string name="add_reward">Jutalom hozzáadása</string>
     <string name="all_dailies_completed">Minden napi teendődet elvégezted. Szép munka!</string>
-    <string name="widget_dailies">Habitica napi teendők</string>
-    <string name="widget_todo_list">Habitica tennivaló lista</string>
+    <string name="widget_dailies">Emberkeep napi teendők</string>
+    <string name="widget_todo_list">Emberkeep tennivaló lista</string>
     <string name="support_habitica">Támogasd a Habiticát</string>
     <string name="open_market">Piac megnyitása</string>
     <!--Login Incentives-->
@@ -270,7 +270,7 @@
     <string name="evolved_pet_title">Megszelídítetted %s-t, irány a kaland!</string>
     <string name="notification_pet_fed">Megetetted a(z) %s-t!</string>
     <string name="notification_purchase_reward">Megvásároltál egy jutalmat</string>
-    <string name="inn_description">Kell egy kis pihenő\? Jelentkezz be Daniel fogadójába, hogy szüneteltesd a Habitica néhány nehezebb játékelemeit:
+    <string name="inn_description">Kell egy kis pihenő\? Jelentkezz be Daniel fogadójába, hogy szüneteltesd a Emberkeep néhány nehezebb játékelemeit:
 \n
 \n• A kihagyott napi teendők nem fognak sebezni (a főellenség továbbra is támad, ha csapattársaid kihagytak napi teendőket)
 \n• A feladataid sorozatai és a szokások számlálói nem nullázódnak
@@ -307,7 +307,7 @@
     <string name="subscription_hourglasses_3month_timeframe">Homokóra 3 hónap múlva</string>
     <string name="due">Esedékes</string>
     <string name="cancel_subscription">Előfizetés lemondása</string>
-    <string name="visit_habitica_website">Habitica weboldal meglátogatása</string>
+    <string name="visit_habitica_website">Emberkeep weboldal meglátogatása</string>
     <string name="months_subscribed">hónapja előfizetve</string>
     <string name="monthly_gem_cap">havi gyémánt keret</string>
     <string name="cancel_subscription_apple_description">Nem szeretnél tovább előfizetni\? A fizetési módod miatt az előfizetésedet az Apple ID előfizetési beállításain keresztül kell lemondanod az iOS eszközödön.</string>
@@ -344,7 +344,7 @@
     <string name="off">Ki</string>
     <string name="selected">Kiválasztva</string>
     <string name="about_libraries">Könyvtárak</string>
-    <string name="about_habitica_open_source">A Habitica nyílt forráskódú szoftverként elérhető a GitHubon</string>
+    <string name="about_habitica_open_source">A Emberkeep nyílt forráskódú szoftverként elérhető a GitHubon</string>
     <string name="about_give_us_feedback">Küldj nekünk visszajelzést!</string>
     <string name="about_bugreport">Hibabejelentés</string>
     <string name="about_source_code">Forráskód</string>
@@ -356,8 +356,8 @@
     <string name="subscribe_listitem1_description">Havonta akár 50 aranyért megvásárolható gyémántot kapsz a piacon, amelyeket küldetésekre, testreszabásokra, kisállatokra és egyéb dolgokra költhetsz!</string>
     <string name="warrior_description">A harcosok több kritikus találatot érnek el és nagy sebzést okoznak a főellenségeknek. Ha könnyedén szeretnél szörnyeket legyőzni, válassz harcost! A harcosok számára az ERŐ tulajdonság a legfontosabb.</string>
     <string name="party_invite">Barátok meghívásával oldható fel</string>
-    <string name="share_levelup">Elértem a %d. szintet a #Habitica-ban azzal, hogy fejlesztettem a való életbeli szokásaimat!</string>
-    <string name="share_raised">Megszelídítettem egy %1$s hátast a #Habitica-ban azzal, hogy teljesítettem a való életbeli feladataimat!</string>
+    <string name="share_levelup">Elértem a %d. szintet a #Emberkeep-ban azzal, hogy fejlesztettem a való életbeli szokásaimat!</string>
+    <string name="share_raised">Megszelídítettem egy %1$s hátast a #Emberkeep-ban azzal, hogy teljesítettem a való életbeli feladataimat!</string>
     <string name="quest_cancel_message">Biztosan megszakítod ezt a küldetést\? A küldetés megszakítása törli az összes elfogadott és függőben lévő meghívást. A küldetés visszakerül a tulajdonos leltárába.</string>
     <string name="subscribe_listitem2_description">Ne maradj le egyetlen tárgyról sem! Havonta 1 misztikus homokórát kapsz, amelyet az Időutazók boltjában használhatsz fel!</string>
     <string name="subscribe_listitem4">Különleges előfizetői kisállat</string>
@@ -365,10 +365,10 @@
     <string name="intro_1_description">Itt az idő, hogy szórakozz, miközben elvégzed a feladataidat. Csatlakozz több mint %s emberhez, akik egy feladat elvégzésével egy időben javítják az életüket.</string>
     <string name="choose_recipient_title">Válassz címzettet</string>
     <string name="subscribe_listitem1">Ingyenes havi gyémántok</string>
-    <string name="share_hatched">Kikeltettem egy %1$s %2$s kisállatot a #Habitica-ban azzal, hogy teljesítettem a való életbeli feladataimat!</string>
+    <string name="share_hatched">Kikeltettem egy %1$s %2$s kisállatot a #Emberkeep-ban azzal, hogy teljesítettem a való életbeli feladataimat!</string>
     <string name="about_rate_our_app">Értékeld az alkalmazásunkat</string>
     <string name="subscribe_listitem3_description_new">Fizess elő most, hogy megszerezd ezt: %s, és minden hónapban új tárgyakat kapj!</string>
-    <string name="gem_purchase_title">A gyémántok vásárlásával támogatod a fejlesztőket és segítesz a Habitica működésének fenntartásában</string>
+    <string name="gem_purchase_title">A gyémántok vásárlásával támogatod a fejlesztőket és segítesz a Emberkeep működésének fenntartásában</string>
     <string name="mage_description">A mágusok olyan képességeket tanulnak, amelyek sebzik a főellenségeket és növelik a TP-t és a manát. Ha gyors szintlépés motivál, válassz mágust! A mágusok számára az INTELLIGENCIA tulajdonság a legfontosabb.</string>
     <string name="gem_purchase_listitem4">Lehetőség a kasztváltásra 100. szint előtt</string>
     <string name="quest_reject">Elutasítás</string>
@@ -386,8 +386,8 @@
     <string name="tavern_inn_checkOut">A napi teendőid újraaktiválása</string>
     <string name="discard">Eldobás</string>
     <string name="class_confirmation_price">Biztosan átváltasz %1$s kasztra %2$d gyémántért\?</string>
-    <string name="push_notification_system_settings_description">Engedélyezd a Habitica értesítéseit a telefon Beállítások alkalmazásában, hogy push értesítéseket kapj</string>
-    <string name="push_notification_system_settings_reminders">Engedélyezd a Habitica értesítéseit a telefon Beállítások alkalmazásában, hogy emlékeztetőket kapj</string>
+    <string name="push_notification_system_settings_description">Engedélyezd a Emberkeep értesítéseit a telefon Beállítások alkalmazásában, hogy push értesítéseket kapj</string>
+    <string name="push_notification_system_settings_reminders">Engedélyezd a Emberkeep értesítéseit a telefon Beállítások alkalmazásában, hogy emlékeztetőket kapj</string>
     <string name="push_notification_system_settings_title">Értesítések letiltva</string>
     <string name="title">Cím</string>
     <string name="positive_sentence">pozitív</string>
@@ -448,7 +448,7 @@
     <string name="create_account_short">fiók létrehozása</string>
     <string name="successful_purchase">Megvásárolva: %1$s</string>
     <string name="chat_message_copied">Üzenet másolva a vágólapra</string>
-    <string name="widget_habit_button">Habitica – Hajrá</string>
+    <string name="widget_habit_button">Emberkeep – Hajrá</string>
     <string name="google_services_missing">A Google Play-szolgáltatások nem találhatók.</string>
     <string name="gem_purchase_toolbartitle">Vásárlás</string>
     <string name="gem_purchase_subtitle">A gyémántokkal szórakoztató extrákat vásárolhatsz a fiókodhoz</string>
@@ -458,9 +458,9 @@
     <string name="hatching_market_info">Nem a megfelelő zsákmányt kapod\? Nézz be a piacra!</string>
     <string name="feeding_market_info">Másfajta élelemre van szükséged\? Vásárolj többet a piacon!</string>
     <string name="AudioTheme_title">Hangtéma</string>
-    <string name="AudioTheme_summary">A Habitica hangtémájának megváltoztatása</string>
+    <string name="AudioTheme_summary">A Emberkeep hangtémájának megváltoztatása</string>
     <string name="belongs_to_challenge">Kihívás része</string>
-    <string name="subscribe_title">Az előfizetéssel támogatod kis csapatunkat és segítesz a Habitica működésének fenntartásában</string>
+    <string name="subscribe_title">Az előfizetéssel támogatod kis csapatunkat és segítesz a Emberkeep működésének fenntartásában</string>
     <string name="subscribe_prompt">Maradj motivált még több jutalommal az előfizetés révén</string>
     <string name="subscribe_listitem4_description">Megkapod a Fenséges lila szarvasnyúl kisállatot, amikor először előfizetsz.</string>
     <string name="subscribe_listitem5_description">Szerezd meg a Fenséges lila szarvasnyúl kisállatot, plusz minden nap dupla tojást, keltetőfőzetet és élelmet, hogy gyorsabban bővíthesd a kisállatgyűjteményed!</string>
@@ -526,12 +526,12 @@
     <string name="delete_oauth_account_description">Ez véglegesen törli a fiókodat és soha nem állítható vissza! A bankban tárolt vagy elköltött gyémántokat nem térítjük vissza. Ha teljesen biztos vagy benne, írd be az alábbi mezőbe: DELETE.</string>
     <string name="streak_label">21 napos sorozatok</string>
     <string name="forgot_password_confirmation">Ha az email címed szerepel az adatbázisunkban, elküldtük az új jelszó beállítására vonatkozó utasításokat.</string>
-    <string name="forgot_password_description">Írd be a felhasználóneved vagy azt az e-mail címet, amellyel a Habitica-fiókodat regisztráltad.</string>
+    <string name="forgot_password_description">Írd be a felhasználóneved vagy azt az e-mail címet, amellyel a Emberkeep-fiókodat regisztráltad.</string>
     <string name="forgot_password_hint_example">pl. habitnyuszi vagy griff@example.com</string>
     <string name="insufficient_level_equipment_dialog">Ez a tárgy csak egy adott kaszt számára érhető el. Kasztot a 10. szint után választhatsz.</string>
     <string name="insufficient_level_equipment_dialog_new">Ez a tárgy csak %s számára érhető el. Kasztot a 10. szint után választhatsz.</string>
     <string name="clear">Törlés</string>
-    <string name="no_billing_gems">Az eszközödön nincs elérhető támogatott fizetési mód. Ha gyémántot szeretnél vásárolni, használd a Habitica weboldalát.</string>
+    <string name="no_billing_gems">Az eszközödön nincs elérhető támogatott fizetési mód. Ha gyémántot szeretnél vásárolni, használd a Emberkeep weboldalát.</string>
     <string name="unsaved_changes">Nem mentett változások</string>
     <string name="gold_reward">%d arany</string>
     <string name="insufficientGold">Több feladatot kell teljesítened, mielőtt megengedhetnéd magadnak ezt a tárgyat!</string>
@@ -604,10 +604,10 @@
     <string name="welcome_back">Üdv újra itt</string>
     <string name="check_into_inn">Bejelentkezés a fogadóba</string>
     <string name="insufficientGems">Több gyémántra lesz szükséged a vásárláshoz!</string>
-    <string name="guidelines_description">A Habitica arra törekszik, hogy minden korosztály és háttér előtt nyitott, barátságos környezetet teremtsen. Ha kérdésed van, olvasd el az irányelveinket.</string>
+    <string name="guidelines_description">A Emberkeep arra törekszik, hogy minden korosztály és háttér előtt nyitott, barátságos környezetet teremtsen. Ha kérdésed van, olvasd el az irányelveinket.</string>
     <string name="get_hourglasses">Homokórák beszerzése</string>
     <string name="navigation_drawer_close">Zárd be a navigációs menüt</string>
-    <string name="no_billing_subscriptions">Az eszközödön nincs elérhető támogatott fizetési mód. Ha előfizetést szeretnél vásárolni, használd a Habitica weboldalát.</string>
+    <string name="no_billing_subscriptions">Az eszközödön nincs elérhető támogatott fizetési mód. Ha előfizetést szeretnél vásárolni, használd a Emberkeep weboldalát.</string>
     <string name="tiers_descriptions">A csevegésben megjelenő színes felhasználónevek a közreműködők rangját jelzik. Minél magasabb a rang, annál többet járult hozzá a játékhoz művészettel, kóddal, a közösség támogatásával vagy más módon!</string>
     <string name="quest_owner_rewards">Küldetésindító jutalmai</string>
     <string name="world_boss">Főellenség</string>
@@ -622,7 +622,7 @@
     <string name="class_equipment_shop_dialog">Ez a tárgy csak egy adott kaszt számára érhető el. A kasztodat a Beállításokban módosíthatod.</string>
     <string name="nextPrizeUnlocks" tools:ignore="PluralsCandidate">Következő jutalom %1$d bejelentkezés után</string>
     <string name="empty_title_todos_filtered">Nincsenek tennivalók</string>
-    <string name="join_a_challenge">Csatlakozz egy kihíváshoz, hogy egy előre összeállított feladatsort adj hozzá a listádhoz, majd versenyezz más Habitica játékosokkal kitüntetésekért és akár gyémántokért is!</string>
+    <string name="join_a_challenge">Csatlakozz egy kihíváshoz, hogy egy előre összeállított feladatsort adj hozzá a listádhoz, majd versenyezz más Emberkeep játékosokkal kitüntetésekért és akár gyémántokért is!</string>
     <string name="number_responded">%1$d/%2$d válaszolt</string>
     <string name="check_the_public_challenge_tab">Koppints a „Nyilvános” fülre, hogy megtaláld a számodra legmegfelelőbb, felhasználók által létrehozott kihívásokat!</string>
     <string name="seasonal_closed_description">A Nagy gálák a napfordulók és napéjegyenlőségek környékén zajlanak, ezért térj vissza akkor, hogy felfedezd a különleges szezonális tárgyakat!</string>
@@ -713,7 +713,7 @@
     <string name="equipment_int">INT:</string>
     <string name="equipment_per">ÉSZ:</string>
     <string name="visit_website">látogasd meg a weboldalt</string>
-    <string name="gift_confirmation_text_sub_g1g1">\@%1$s kapott tőled egy %2$s hónapos Habitica előfizetést, és az akció keretében ugyanazt az előfizetést te is megkaptad!</string>
+    <string name="gift_confirmation_text_sub_g1g1">\@%1$s kapott tőled egy %2$s hónapos Emberkeep előfizetést, és az akció keretében ugyanazt az előfizetést te is megkaptad!</string>
     <string name="welcomeNameTitle">Hogyan szólíthatunk\?</string>
     <string name="world_boss_description_1">Teljesíts feladatokat, hogy sebzést okozz a főellenségnek</string>
     <string name="world_boss_description_2">A főellenség nem sebez meg kihagyott feladatok miatt, de a Düh-mérője növekszik. Ha a sáv megtelik, a főellenség megtámad egy bolttulajdonost!</string>
@@ -745,14 +745,14 @@
     <string name="new_msg_guild"><b>%1$s</b> új bejegyzései</string>
     <string name="daily_tip_6">Állíts be egy 10 perces időzítőt és nézd meg, mennyit tudsz elvégezni!</string>
     <string name="usernamePromptTitle">Itt az idő, hogy beállítsd a felhasználónevedet!</string>
-    <string name="usernamePromptDisclaimer">A felhasználóneveknek meg kell felelniük a <a href="https://habitica.com/static/terms">Felhasznalási feltételeknek</a> és a <a href="https://habitica.com/static/community-guidelines">Közösségi irányelveknek</a>. Ha korábban nem állítottál be bejelentkezési nevet, a rendszer automatikusan generált neked egyet.</string>
+    <string name="usernamePromptDisclaimer">A felhasználóneveknek meg kell felelniük a <a href="https://emberkeep.com/static/terms">Felhasznalási feltételeknek</a> és a <a href="https://emberkeep.com/static/community-guidelines">Közösségi irányelveknek</a>. Ha korábban nem állítottál be bejelentkezési nevet, a rendszer automatikusan generált neked egyet.</string>
     <string name="enter_recipient_username">Add meg a címzett @ felhasználónevét</string>
     <string name="world_boss_description_title">Mi az a Főellenség\?</string>
     <string name="week_reminder_text">Jelöld be őket most Habiticában és szerezz jutalmat és TP-t!</string>
     <string name="invited_to_quest">Meghívtak a <b>%1$s</b> küldetésre</string>
     <string name="world_boss_action_prompt">Győzd le a főellenséget, hogy különleges jutalmakat szerezz, és megmentsd Habiticát %s rémuralmától!</string>
     <string name="daily_tip_1">Adj ellenőrzőlistákat a tennivalóidhoz, hogy megsokszorozd a jutalmaidat!</string>
-    <string name="gift_confirmation_text_sub">\@%1$s kapott tőled egy %2$s hónapos Habitica előfizetést.</string>
+    <string name="gift_confirmation_text_sub">\@%1$s kapott tőled egy %2$s hónapos Emberkeep előfizetést.</string>
     <string name="daily_tip_5">Vegyél néhány mély levegőt, hogy jobban tudj koncentrálni. Menni fog!</string>
     <string name="setup_task_join_habitica">Csatlakozz Habiticához (Pipálj ki engem!)</string>
     <string name="gift_one_get_one">Ajándékozz egyet, kapj egyet</string>
@@ -769,8 +769,8 @@
     <string name="strike_active_title">A(z) %s támadás érte!</string>
     <string name="join_party_description">Add meg az alábbi felhasználónevet egy csapattagnak, és meghívhat téged</string>
     <string name="join_party_title">Szeretnél csatlakozni egy csapathoz\?</string>
-    <string name="usernamePromptWiki">Ha többet szeretnél megtudni erről a változásról, <a href="https://habitica.wikia.com/wiki/Player_Names">látogasd meg a wikinket.</a></string>
-    <string name="month_reminder_text">Néha a legjobb megoldás egy tiszta lap – Habitica segíthet ebben!</string>
+    <string name="usernamePromptWiki">Ha többet szeretnél megtudni erről a változásról, <a href="https://emberkeep.wikia.com/wiki/Player_Names">látogasd meg a wikinket.</a></string>
+    <string name="month_reminder_text">Néha a legjobb megoldás egy tiszta lap – Emberkeep segíthet ebben!</string>
     <string name="last_login">Utolsó bejelentkezés</string>
     <string name="two_handed">Kétkezes</string>
     <string name="confirm_username_title">Biztos vagy benne, hogy megerősíted a jelenlegi felhasználónevedet\?</string>
@@ -794,9 +794,9 @@
     <string name="need_more_help">További segítségre van szükséged\?</string>
     <string name="become_x">Legyél %s</string>
     <string name="x_class">%s kaszt</string>
-    <string name="report_user_explanation">Azon játékosokat jelentsd, akik megsértik a [Közösségi irányelveket](https://habitica.com/static/community-guidelines) és/vagy a [Felhasználási feltételeket](https://habitica.com/static/terms). Hamis jelentés beküldése a Habitica Közösségi irányelveinek megsértését jelenti.</string>
+    <string name="report_user_explanation">Azon játékosokat jelentsd, akik megsértik a [Közösségi irányelveket](https://emberkeep.com/static/community-guidelines) és/vagy a [Felhasználási feltételeket](https://emberkeep.com/static/terms). Hamis jelentés beküldése a Emberkeep Közösségi irányelveinek megsértését jelenti.</string>
     <string name="report_message_title">%s jelentése szabálysértés miatt:</string>
-    <string name="report_message_explanation">Bejegyzést csak akkor jelents, ha az megsérti a [Közösségi irányelveket](https://habitica.com/static/community-guidelines) és/vagy a [Felhasználási feltételeket](https://habitica.com/static/terms). Hamis jelentés beküldése a Habitica Közösségi irányelveinek megsértését jelenti.</string>
+    <string name="report_message_explanation">Bejegyzést csak akkor jelents, ha az megsérti a [Közösségi irányelveket](https://emberkeep.com/static/community-guidelines) és/vagy a [Felhasználási feltételeket](https://emberkeep.com/static/terms). Hamis jelentés beküldése a Emberkeep Közösségi irányelveinek megsértését jelenti.</string>
     <string name="report_player">Játékos jelentése</string>
     <string name="report_player_title">%s jelentése\?</string>
     <string name="report_hint">Jelentés oka</string>
@@ -819,7 +819,7 @@
     <string name="streak">Széria</string>
     <string name="update_available">Frissítés elérhető: %1$s (%2$d)</string>
     <string name="report_reason_title_player">Miért jelented ezt a játékost\?</string>
-    <string name="report_challenge_explanation">Kihívást csak akkor jelents, ha az megsérti a [Közösségi irányelveket](https://habitica.com/static/community-guidelines) és/vagy a [Felhasználási feltételeket](https://habitica.com/static/terms). Hamis jelentés beküldése a Habitica Közösségi irányelveinek megsértését jelenti.</string>
+    <string name="report_challenge_explanation">Kihívást csak akkor jelents, ha az megsérti a [Közösségi irányelveket](https://emberkeep.com/static/community-guidelines) és/vagy a [Felhasználási feltételeket](https://emberkeep.com/static/terms). Hamis jelentés beküldése a Emberkeep Közösségi irányelveinek megsértését jelenti.</string>
     <string name="invite_to_guild">Meghívás a céhbe</string>
     <string name="i_agree_to_follow_the_guidelines">Elfogadom az irányelveket</string>
     <string name="leave_guild">Céh elhagyása</string>
@@ -844,7 +844,7 @@
     <string name="repeats">Ismétlődik</string>
     <string name="new_password_repeat">Új jelszó ismétlése</string>
     <string name="scheduling">Ütemezés</string>
-    <string name="report_explanation">**Csak akkor** jelents egy bejegyzést, ha az megsérti a [Közösségi irányelveket](https://habitica.com/static/community-guidelines) és/vagy a [Felhasználási feltételeket](https://habitica.com/static/terms). A bejegyzés indokolatlan jelentése figyelmeztetést vonhat maga után.</string>
+    <string name="report_explanation">**Csak akkor** jelents egy bejegyzést, ha az megsérti a [Közösségi irányelveket](https://emberkeep.com/static/community-guidelines) és/vagy a [Felhasználási feltételeket](https://emberkeep.com/static/terms). A bejegyzés indokolatlan jelentése figyelmeztetést vonhat maga után.</string>
     <string name="mystery_sets">Rejtélyes szettek</string>
     <string name="setup_task_habit_1_notes">Lehet egy szokás, egy napi teendő vagy egy tennivaló</string>
     <string name="transfer_ownership">Vezetés átruházása</string>
@@ -857,7 +857,7 @@
     <string name="complete">Teljesítés</string>
     <string name="preference_push_party_activity">Csapattevékenység</string>
     <string name="see_other_sub_options">Nézd meg a többi előfizetési lehetőséget</string>
-    <string name="gift_gems_disclaimer">A Habitica soha nem fogja megkövetelni, hogy gyémántokat ajándékozz más játékosoknak. A gyémántokért való koldulás sérti a Közösségi irányelveket, és jelenteni kell az admin@habitica.com címen.</string>
+    <string name="gift_gems_disclaimer">A Emberkeep soha nem fogja megkövetelni, hogy gyémántokat ajándékozz más játékosoknak. A gyémántokért való koldulás sérti a Közösségi irányelveket, és jelenteni kell az admin@emberkeep.com címen.</string>
     <string name="preference_push_party_mention">\@Említések a csapatban</string>
     <string name="purchase">Vásárlás</string>
     <string name="from_balance">Egyenlegből</string>
@@ -876,7 +876,7 @@
     <string name="subscribe_options_title">Válassz előfizetési időtartamot, ami neked megfelelő</string>
     <string name="thanks_for_supporting">Köszönjük, hogy támogatod a Habiticát</string>
     <string name="resubscribe_description_gift">Szeretnéd továbbra is megkapni az előfizetés előnyeit\? Indíthatsz egy ismétlődő előfizetést, hogy az előnyök folyamatosan elérhetők legyenek.</string>
-    <string name="cancel_subscription_group_plan_owner">Ingyenes előfizetésed van, mert egy olyan csapat vagy csoport tulajdonosa vagy, amely rendelkezik csoportos előfizetéssel. Ez megszűnik, ha lemondod a csomagot. Az extra előfizetési hónapjaid a csoportos előfizetés végén lesznek felhasználva. A lemondás a Habitica weboldalán végezhető el.</string>
+    <string name="cancel_subscription_group_plan_owner">Ingyenes előfizetésed van, mert egy olyan csapat vagy csoport tulajdonosa vagy, amely rendelkezik csoportos előfizetéssel. Ez megszűnik, ha lemondod a csomagot. Az extra előfizetési hónapjaid a csoportos előfizetés végén lesznek felhasználva. A lemondás a Emberkeep weboldalán végezhető el.</string>
     <string name="member_group_plan">Csoportos előfizetés tagja</string>
     <string name="event">Esemény</string>
     <string name="g1g1_info_1">A jótékonykodás időszaka alkalmából visszatér egy különleges promóció. Most, ha előfizetést ajándékozol valakinek, ugyanazt az előfizetést ingyen megkapod te is!</string>
@@ -888,7 +888,7 @@
     <string name="theme_color">Téma színe</string>
     <string name="submit_feedback">Visszajelzés küldése</string>
     <string name="user_is_blocked_explanation">Egy tiltott játékos nem küldhet neked privát üzenetet, de továbbra is láthatod a bejegyzéseit</string>
-    <string name="login_disclaimer">A regisztrációval igazolod, hogy elolvastad és elfogadod a <a href="https://habitica.com/static/terms">Felhasználási feltételeket</a> és az <a href="https://habitica.com/static/privacy">Adatvédelmi szabályzatot</a></string>
+    <string name="login_disclaimer">A regisztrációval igazolod, hogy elolvastad és elfogadod a <a href="https://emberkeep.com/static/terms">Felhasználási feltételeket</a> és az <a href="https://emberkeep.com/static/privacy">Adatvédelmi szabályzatot</a></string>
     <string name="invitation_title_no_leader">Meghívtak egy csapatba</string>
     <string name="fortify_shop_description">Minden feladatot semleges értékre állít vissza (sárga színnel), és visszaállítja az elvesztett életerőt</string>
     <string name="purchase_immediately_description">A vásárlás után azonnal életbe lép!</string>
@@ -910,7 +910,7 @@
     <string name="death_description">De mindent visszaszerezhetsz kemény munkával! Sok sikert – menni fog!</string>
     <string name="creativity">Kreativitás</string>
     <string name="advocacy_causes">Képviselet + ügyek</string>
-    <string name="habitica_official">Habitica hivatalos</string>
+    <string name="habitica_official">Emberkeep hivatalos</string>
     <string name="academics">Tanulmányok</string>
     <string name="entertainment">Szórakozás</string>
     <string name="finance">Pénzügy</string>
@@ -932,7 +932,7 @@
     <string name="on_the_x">a(z) %s napján</string>
     <string name="first">első</string>
     <string name="see_what_s_new">Nézd meg, mi újság!</string>
-    <string name="preference_email_onboarding">Segítség a Habitica fiókod beállításához</string>
+    <string name="preference_email_onboarding">Segítség a Emberkeep fiókod beállításához</string>
     <string name="learn_more">Tudj meg többet</string>
     <string name="locked">Zárolva</string>
     <string name="bugs_fixes">Hibák és javítások</string>
@@ -941,7 +941,7 @@
     <string name="challenge_task_name">%s kihívásfeladat</string>
     <string name="action_end_challenge">Kihívás befejezése</string>
     <string name="watch_ad">Hirdetés megtekintése</string>
-    <string name="end_challenge_description">Egy kihívás befejezéséhez jelentkezz be a Habitica weboldalán, majd koppints a „Kihívás befejezése” gombra a kihívás képernyő jobb oldalán.</string>
+    <string name="end_challenge_description">Egy kihívás befejezéséhez jelentkezz be a Emberkeep weboldalán, majd koppints a „Kihívás befejezése” gombra a kihívás képernyő jobb oldalán.</string>
     <string name="triadBingoTitle">Triad bingó</string>
     <string name="joinedGuildTitle">Csatlakoztál egy céhhez</string>
     <string name="getting_organized">Rendszerezés</string>
@@ -1024,7 +1024,7 @@
     <string name="health_points">Életerő pontok</string>
     <string name="mana_points">Mana pontok</string>
     <string name="manual_sync_restart_description">Előfordulhat, hogy az alkalmazás nem frissíti automatikusan a tartalmakat. Próbáld meg lehúzással frissíteni vagy kényszerítsd a bezárását, majd nyisd meg újra.</string>
-    <string name="habitica_questions">Habitica kérdések</string>
+    <string name="habitica_questions">Emberkeep kérdések</string>
     <string name="unequip">Levétel</string>
     <string name="you">Te</string>
     <string name="user_is_blocked">Ezt a játékost tiltottad</string>
@@ -1035,10 +1035,10 @@
     <string name="third">harmadik</string>
     <string name="fourth">negyedik</string>
     <string name="group_plan">Csoportos előfizetés</string>
-    <string name="using_habitica">A Habitica használata</string>
+    <string name="using_habitica">A Emberkeep használata</string>
     <string name="suggestions_feedback_description">Van ötleted, hogyan lehetne jobban működtetni egy funkciót vagy egy új javaslatod\? Mondd el nekünk!</string>
     <string name="support_bug_title">Folyamatosan javítjuk az alkalmazásunkat a játékosok visszajelzései alapján, de néha előfordulhatnak hibák…</string>
-    <string name="stat_description">Minden Habitica karakter négy tulajdonsággal rendelkezik, amelyek befolyásolják a játékmenetet.
+    <string name="stat_description">Minden Emberkeep karakter négy tulajdonsággal rendelkezik, amelyek befolyásolják a játékmenetet.
 \n
 \n**Erő (ERŐ):** befolyásolja a kritikus találatokat és növeli a küldetési főellenségeknek okozott sebzést. A harcosok és a tolvajok kasztfelszerelése ERŐ-t növel.
 \n
@@ -1051,9 +1051,9 @@
 \nA 10. szint után minden szintlépéssel 1 tulajdonságpontot kapsz, amit bármelyik tulajdonságra kioszthatsz. Felszereléssel is növelheted a különböző tulajdonságaidat.</string>
     <string name="task_display">Feladatlista megjelenítése</string>
     <string name="spooky_promo_info_prompt">A gyémántakció visszatért, hogy kísértsen az Őszi gála végén! Ez az utolsó esély, hogy extra gyémántokat szerezz – használd ki, amíg tart!</string>
-    <string name="birthday_title_description">Ünnepeld Habitica 10. születésnapját ajándékokkal és exkluzív tárgyakkal!</string>
+    <string name="birthday_title_description">Ünnepeld Emberkeep 10. születésnapját ajándékokkal és exkluzív tárgyakkal!</string>
     <string name="copy_shared_tasks">Megosztott feladatok másolása</string>
-    <string name="g1g1_promo_info_limitations_noutc">Ez egy korlátozott ideig tartó esemény, amely %1$s - %2$s között zajlik. A promóció csak akkor érvényes, ha egy másik Habitica-játékosnak ajándékozol előfizetést. Ha te vagy az ajándékozott már rendelkezel előfizetéssel, akkor az ajándék előfizetés jóváírásként kerül hozzáadásra, és csak a jelenlegi előfizetés lejárta után kerül felhasználásra.</string>
+    <string name="g1g1_promo_info_limitations_noutc">Ez egy korlátozott ideig tartó esemény, amely %1$s - %2$s között zajlik. A promóció csak akkor érvényes, ha egy másik Emberkeep-játékosnak ajándékozol előfizetést. Ha te vagy az ajándékozott már rendelkezel előfizetéssel, akkor az ajándék előfizetés jóváírásként kerül hozzáadásra, és csak a jelenlegi előfizetés lejárta után kerül felhasználásra.</string>
     <string name="promo_subscription_buy_gems_description">Legyél előfizető, hogy arannyal vehess gyémántokat, havonta rejtélyes tárgyakat kapj, nagyobb zsákmány határt élvezhess és még sok mást!</string>
     <string name="gift_gems">Gyémánt ajándékozása</string>
     <string name="gems_gift_description">Szeretnél valakit meglepni egy adag csillogó gyémánttal\?</string>
@@ -1098,7 +1098,7 @@
     <string name="delete_account_subscription_active">Nem törölheted a fiókodat, amíg aktív előfizetésed van. Először mond le az előfizetésedet.</string>
     <string name="go_to_subscription">Ugrás az előfizetéshez</string>
     <string name="mor_gems_title">Több gyémántra van szükséged a vásárláshoz!</string>
-    <string name="gems_support">A gyémántok vásárlása támogatja a Habitica kis csapatát</string>
+    <string name="gems_support">A gyémántok vásárlása támogatja a Emberkeep kis csapatát</string>
     <string name="todo_summary_description">Ez egy **%1$s** tennivaló, amelynek nincs határideje.</string>
     <string name="daily_summary_description">Ez egy **%1$s** napi teendő, amely **%2$s%3$s** ismétlődik.</string>
     <string name="positive_and_negative">pozitív és negatív</string>
@@ -1107,7 +1107,7 @@
     <string name="assign">Hozzárendelés</string>
     <string name="mute_user">Játékos némítása</string>
     <string name="ban_user_confirm">Biztosan ki akarod tiltani ezt a játékost\?</string>
-    <string name="joinedGuildDescription">Felfedezted a Habitica közösségi oldalát, és csatlakoztál egy céhhez!</string>
+    <string name="joinedGuildDescription">Felfedezted a Emberkeep közösségi oldalát, és csatlakoztál egy céhhez!</string>
     <string name="joinedChallengeTitle">Csatlakoztál egy kihíváshoz</string>
     <string name="your_progress">A haladásod</string>
     <string name="month_released">Kiadás hónapja</string>
@@ -1121,7 +1121,7 @@
     <string name="todo_item_checkbox">Tennivaló jelölőnégyzet</string>
     <string name="guild_bank">Céh bank</string>
     <string name="bugs_fixes_description">Valami nem működik\? Nézd meg a válaszokat itt vagy vedd fel velünk a kapcsolatot.</string>
-    <string name="create_guild_description">Céh létrehozásához jelentkezz be a Habitica weboldalán, majd koppints a „Létrehozás” gombra a „Saját céheim” oldalon.</string>
+    <string name="create_guild_description">Céh létrehozásához jelentkezz be a Emberkeep weboldalán, majd koppints a „Létrehozás” gombra a „Saját céheim” oldalon.</string>
     <string name="remove_member">Tag eltávolítása</string>
     <string name="locked_equipment_shop_dialog">A feloldáshoz előbb meg kell vásárolnod az előző tárgyakat ebben a sorozatban</string>
     <string name="hurray">Hurrá!</string>
@@ -1140,11 +1140,11 @@
     <string name="see_other_options">Nézd meg a többi lehetőséget</string>
     <string name="cancel_subscription_group_plan">Ingyenes előfizetésed van, mert egy olyan csapat vagy csoport tagja vagy, amely rendelkezik csoportos előfizetéssel. Ez megszűnik, ha kilépsz vagy ha a tulajdonos megszünteti a csoportos előfizetést. Az extra előfizetési hónapjaid a csoportos előfizetés végén lesznek felhasználva.</string>
     <string name="gem_promo_info_instructions">%1$s és %2$s között vásárolj bármilyen gyémántcsomagot a szokásos módon, és az akciós mennyiség automatikusan jóváírásra kerül a fiókodban. Még több gyémánt költésre, ajándékozásra vagy jövőbeli kiadásokra!</string>
-    <string name="gems_description">A gyémántok valódi pénzért megvásárolható pénznemek, amelyekkel extra tartalmakat vásárolhatsz a Habiticában. Az előfizetések mellett ezek biztosítják a Habitica csapatának egyik fő bevételi forrását.
+    <string name="gems_description">A gyémántok valódi pénzért megvásárolható pénznemek, amelyekkel extra tartalmakat vásárolhatsz a Habiticában. Az előfizetések mellett ezek biztosítják a Emberkeep csapatának egyik fő bevételi forrását.
 \n
 \nA gyémántokkal vásárolt összes tartalom kizárólag kozmetikai jellegű vagy idővel ingyenesen is megszerezhető.
 \n
-\nGyémántokat ajándékként is kaphatsz más játékosoktól, kihívások nyereményeként, a Habitica fejlesztéséhez való hozzájárulásért vagy előfizetéssel.</string>
+\nGyémántokat ajándékként is kaphatsz más játékosoktól, kihívások nyereményeként, a Emberkeep fejlesztéséhez való hozzájárulásért vagy előfizetéssel.</string>
     <string name="create_task_description">Adj hozzá egy feladatot, amit a héten szeretnél teljesíteni</string>
     <string name="delete_task">Feladat törlése</string>
     <string name="survey_menu_description">Töltsd ki ezt az 5 perces kérdőívet, hogy segíts nekünk fejlődni, és szerezz egy kitüntetést!</string>
@@ -1164,7 +1164,7 @@
     <string name="transfer">Átruházás</string>
     <string name="claim_x_gems">Igényelj %d gyémántot</string>
     <string name="search">Keresés</string>
-    <string name="g1g1_info_3_text">Ez a promóció csak akkor érvényes, ha egy másik Habitica-játékosnak ajándékozol. Ha te vagy az ajándékozott már rendelkezel előfizetéssel, akkor az ajándék előfizetés jóváírásként kerül hozzáadásra és csak a jelenlegi előfizetés lejárta után kerül felhasználásra.</string>
+    <string name="g1g1_info_3_text">Ez a promóció csak akkor érvényes, ha egy másik Emberkeep-játékosnak ajándékozol. Ha te vagy az ajándékozott már rendelkezel előfizetéssel, akkor az ajándék előfizetés jóváírásként kerül hozzáadásra és csak a jelenlegi előfizetés lejárta után kerül felhasználásra.</string>
     <string name="preference_push_unjoined_guild_mention">\@Említések a nem csatlakozott céhekben</string>
     <string name="overview">Áttekintés</string>
     <string name="read_more">Tovább olvasom</string>
@@ -1237,7 +1237,7 @@
     <string name="level_unabbreviated">%d. szint</string>
     <string name="not_participating">Nem veszel részt</string>
     <string name="quest_completed">Küldetés teljesítve!</string>
-    <string name="gold_description">Az arany a **Habitica fő pénzneme**, amellyel felszereléseket, küldetéseket, tárgyakat vagy akár saját jutalmakat is vásárolhatsz.
+    <string name="gold_description">Az arany a **Emberkeep fő pénzneme**, amellyel felszereléseket, küldetéseket, tárgyakat vagy akár saját jutalmakat is vásárolhatsz.
 \n
 \n**Aranyat szerezhetsz** feladatok és küldetések teljesítésével vagy bizonyos kasztképességekkel. A **magasabb Észlelés** növeli a szerzett arany mennyiségét.
 \n
@@ -1250,11 +1250,11 @@
     <string name="standard">Normál</string>
     <string name="premium_currency">Prémium pénznem</string>
     <string name="subscriber_currency">Előfizetői pénznem</string>
-    <string name="hourglasses_description">A Misztikus homokórák egy rendkívül ritka fizetőeszköz, amit csak Habitica előfizetéssel szerezhetsz meg. A Időutazók boltjában használhatod fel őket korábbi előfizetői felszerelések, exkluzív kisállatok, hátasok, animált hátterek vagy akár különleges küldetések megvásárlására! Ezek az extra bónuszok szuper motivációt adnak egész évre, és megjutalmaznak a kemény munkáért.
+    <string name="hourglasses_description">A Misztikus homokórák egy rendkívül ritka fizetőeszköz, amit csak Emberkeep előfizetéssel szerezhetsz meg. A Időutazók boltjában használhatod fel őket korábbi előfizetői felszerelések, exkluzív kisállatok, hátasok, animált hátterek vagy akár különleges küldetések megvásárlására! Ezek az extra bónuszok szuper motivációt adnak egész évre, és megjutalmaznak a kemény munkáért.
 \n
 \nAz előfizetők minden hónap elején kapnak egy Misztikus homokórát, amíg aktív az előfizetésük, ráadásul sok más bónusz is jár mellé. Nézd meg az előfizetési lehetőségeket, ha kíváncsi vagy, mit kínálnak az Időutazók!</string>
     <string name="clear_cache">Gyorsítótár törlése</string>
-    <string name="clear_cache_description">A gyorsítótár törléséhez nyisd meg a telefonod Beállítások alkalmazását. Lépj a Tárhely &gt; Alkalmazások &gt; Habitica menüpontra, majd koppints a „Gyorsítótár törlése” lehetőségre.</string>
+    <string name="clear_cache_description">A gyorsítótár törléséhez nyisd meg a telefonod Beállítások alkalmazását. Lépj a Tárhely &gt; Alkalmazások &gt; Emberkeep menüpontra, majd koppints a „Gyorsítótár törlése” lehetőségre.</string>
     <string name="manual_sync_restart">Kézi szinkronizálás vagy újraindítás</string>
     <string name="update_app">Alkalmazás frissítése</string>
     <string name="avatar_accent">Díszítés</string>
@@ -1335,7 +1335,7 @@
     <string name="no_longer_available">Már nem elérhető</string>
     <string name="avatar_style">Stílus</string>
     <string name="go_to_survey">Ugorj a kérdőívhez</string>
-    <string name="survey_title">Habitica játékosfelmérés</string>
+    <string name="survey_title">Emberkeep játékosfelmérés</string>
     <string name="empty_challenge_list">Nem vagy tagja egyetlen kihívásnak sem.</string>
     <string name="empty_title">Még nincs itt semmi</string>
     <string name="daily_item_checkbox">Napi jelölőnégyzet</string>
@@ -1512,7 +1512,7 @@
     <string name="invalid_input">Érvénytelen bevitel</string>
     <string name="username_requirements">Csak a-z betűket, számokat, kötőjeleket vagy aláhúzásokat tartalmazhat</string>
     <string name="contributor_tiers">Közreműködői szintek</string>
-    <string name="contrib_tier_description">Ha egy fiók neve színes és van mellette egy ikon, az egy közreműködői szint! Ezeket azok kapják, akik segítenek a Habitica fejlesztésében, legyen az fordítás, programozás vagy más közösségi segítség. Minél magasabb a szint, annál többet tett hozzá a játékos.</string>
+    <string name="contrib_tier_description">Ha egy fiók neve színes és van mellette egy ikon, az egy közreműködői szint! Ezeket azok kapják, akik segítenek a Emberkeep fejlesztésében, legyen az fordítás, programozás vagy más közösségi segítség. Minél magasabb a szint, annál többet tett hozzá a játékos.</string>
     <string name="visit_faq">GYIK megtekintése</string>
     <string name="summer">Nyár</string>
     <string name="monthly_backgrounds">Havi hátterek</string>
@@ -1580,7 +1580,7 @@
     <string name="max_gem_cap_text">Azonnal elérheted a maximális gyémántkorlátot</string>
     <string name="max_gem_cap_text_gift">Ők azonnal elérik a maximális gyémántkorlátot</string>
     <string name="rescrubscribe_to_pick_up">Újítsd meg az előfizetésed, hogy ott folytathasd, ahol abbahagytad!</string>
-    <string name="open_habitica_website">Nyisd meg a Habitica weboldalát</string>
+    <string name="open_habitica_website">Nyisd meg a Emberkeep weboldalát</string>
     <plurals name="items_pending">
         <item quantity="one">%d függőben lévő tárgy</item>
         <item quantity="other">%d függőben lévő tárgy</item>
@@ -1609,7 +1609,7 @@
         <item quantity="other">%d személy</item>
     </plurals>
     <string name="next_switch_in_x">Következő váltás: %s</string>
-    <string name="register_tos_confirm">Elfogadod a <a href="https://habitica.com/static/terms">Felhasználási feltételeinket</a>, és elolvastad az <a href="https://habitica.com/static/privacy">Adatvédelmi nyilatkozatunkat</a>.</string>
+    <string name="register_tos_confirm">Elfogadod a <a href="https://emberkeep.com/static/terms">Felhasználási feltételeinket</a>, és elolvastad az <a href="https://emberkeep.com/static/privacy">Adatvédelmi nyilatkozatunkat</a>.</string>
     <string name="save_photo_url">Fénykép URL mentése</string>
     <string name="change_email_description">Ez az az email-cím, amellyel bejelentkezel a Habiticába és amelyre az értesítéseket kapod.</string>
     <string name="confirm_new_password">Új jelszó megerősítése</string>
@@ -1620,12 +1620,12 @@
     <string name="api_token_is_password">Az API tokened olyan, mint egy jelszó</string>
     <string name="api_token_reset_title">Ha új API tokenre van szükséged</string>
     <string name="copy_token">Token másolása</string>
-    <string name="photo_url_description">Megjeleníthetsz egy képet a Habitica profilodon, amit mások is láthatnak, ha ide beilleszted a kép linkjét.</string>
+    <string name="photo_url_description">Megjeleníthetsz egy képet a Emberkeep profilodon, amit mások is láthatnak, ha ide beilleszted a kép linkjét.</string>
     <string name="change_username_description">A felhasználónevek 1 és 20 karakter között lehetnek, és csak a–z betűket, 0–9 számokat, kötőjelet vagy aláhúzást tartalmazhatnak.</string>
     <string name="change_display_name">Megjelenített név módosítása</string>
     <string name="display_name_description">Ez az a név, amely az avatárodnál fog megjelenni a Habiticában. A felhasználónévvel ellentétben nem kell egyedinek lennie.</string>
     <string name="password_change_info">A jelszónak legalább 8 karakter hosszúnak kell lennie. A jelszó megváltoztatása kijelentkeztet minden más eszközről és külső eszközről, amit használsz.</string>
-    <string name="about_me_description">Írj néhány mondatot magadról – ez fog megjelenni a Habitica profilodon, amikor mások megnézik azt.</string>
+    <string name="about_me_description">Írj néhány mondatot magadról – ez fog megjelenni a Emberkeep profilodon, amikor mások megnézik azt.</string>
     <string name="chat_empty_state_title">Kezdj el csevegni!</string>
     <string name="api_token_is_password_info">Ne oszd meg nyilvánosan. Előfordulhat, hogy meg kell adnod a felhasználói azonosítódat, de soha ne tedd közzé az API tokened mások számára látható helyen, például a Githubon.</string>
     <string name="api_token_reset_info">A jelszavad megváltoztatásával visszaállíthatod. A visszaállítás után újra be kell jelentkezned minden olyan eszközön, ahol használod a Habiticát, és újra meg kell adnod az API tokent azokhoz a külső eszközökhöz, amiket használsz.</string>
@@ -1644,7 +1644,7 @@
     <string name="participating">Részt vesz</string>
     <string name="not_participating_filter">Nem vesz részt</string>
     <string name="category">Kategória</string>
-    <string name="server_custom_warning">Figyelmeztetés: Az egyéni szerveren lévő fiókok különállnak a fő Habitica.com fiókodtól.</string>
+    <string name="server_custom_warning">Figyelmeztetés: Az egyéni szerveren lévő fiókok különállnak a fő Emberkeep.com fiókodtól.</string>
     <string name="server_option_default">%s (Alapértelmezett)</string>
     <string name="server_option_custom">Egyéni</string>
     <string name="server_custom_address_label">Add meg az egyéni szerver címét</string>
@@ -1655,7 +1655,7 @@
     <string name="server_settings_unlock_remaining">%d lépésre vagy a szerver beállítások feloldásától.</string>
     <string name="custom_server">Egyéni szerver</string>
     <string name="reset_server_to_default">Visszaállítás alapértelmezettre</string>
-    <string name="reset_server_confirmation">Biztos, hogy vissza akarod állítani a szervert az alapértelmezett Habitica szerverre\? Az alkalmazás újraindul.</string>
+    <string name="reset_server_confirmation">Biztos, hogy vissza akarod állítani a szervert az alapértelmezett Emberkeep szerverre\? Az alkalmazás újraindul.</string>
     <string name="search_questions">Kérdések keresése</string>
     <string name="no_matching_questions">Nincs megfelelő kérdés</string>
     <string name="rebirth_shop">Újjászületés gömb</string>
@@ -1675,7 +1675,7 @@
     <string name="go_back">Vissza</string>
     <string name="rebirth_enabled_title">Újjászületés gömbje feloldva</string>
     <string name="rebirth_enabled_subtitle">Egy új kaland vár rád!</string>
-    <string name="rebirth_enabled_description">Használd az Újjászületés gömbjét, hogy új életet lehelj a Habitica kalandodba, ha úgy érzed, hogy már mindent elértél! Kezdj újra az 1. szintről, miközben megtartod a feladataidat, eredményeidet és kisállataidat ezzel a különleges tárggyal, amit a Piactéren találsz meg.</string>
+    <string name="rebirth_enabled_description">Használd az Újjászületés gömbjét, hogy új életet lehelj a Emberkeep kalandodba, ha úgy érzed, hogy már mindent elértél! Kezdj újra az 1. szintről, miközben megtartod a feladataidat, eredményeidet és kisállataidat ezzel a különleges tárggyal, amit a Piactéren találsz meg.</string>
     <string name="go_to_market">Ugrás a Piactérre</string>
     <string name="rebirth_achievement_title">Újjászülettél!</string>
     <string name="rebirth_achievement_description">Új kalandba kezdtél! Ez a %1$d. újjászületésed, és a legmagasabb szint, amit elértél, %2$d.</string>

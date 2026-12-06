@@ -25,6 +25,7 @@ import com.google.firebase.remoteconfig.FirebaseRemoteConfig
 import com.google.firebase.remoteconfig.FirebaseRemoteConfigException
 import com.google.firebase.remoteconfig.FirebaseRemoteConfigSettings
 import com.habitrpg.android.habitica.data.ApiClient
+import com.habitrpg.android.habitica.data.offline.OfflineData
 import com.habitrpg.android.habitica.extensions.DateUtils
 import com.habitrpg.android.habitica.helpers.AnalyticsManager
 import com.habitrpg.android.habitica.helpers.notifications.PushNotificationManager
@@ -131,10 +132,9 @@ abstract class HabiticaBaseApplication :
             }
         }
         registerActivityLifecycleCallbacks(this)
+        setupOfflineAccount()
         setLocale()
         setupLocaleChangeListener()
-        setupRemoteConfig()
-        setupNotifications()
         HabiticaIconsHelper.init(this)
         MarkdownParser.setup(this)
         AppCompatDelegate.setCompatVectorFromResourcesEnabled(true)
@@ -169,6 +169,23 @@ abstract class HabiticaBaseApplication :
         )
 
         checkIfNewVersion()
+    }
+
+    /**
+     * Emberkeep is a single-account, fully offline app. Sign in to the bundled local account on
+     * startup so the normal authenticated flows are used without any onboarding or network calls.
+     */
+    private fun setupOfflineAccount() {
+        val userID = OfflineData.USER_ID
+        val token = OfflineData.API_TOKEN
+        sharedPrefs.edit {
+            putString("UserID", userID)
+            putString("APIToken", token)
+            putInt("last_onboarding_step", -1)
+            putBoolean("usePushNotifications", false)
+        }
+        lazyApiHelper.updateAuthenticationCredentials(userID, token)
+        authenticationHandler.updateUserID(userID)
     }
 
     private var isSettingLocale = false

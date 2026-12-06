@@ -28,7 +28,7 @@
     <string name="task_title_hint">Entrer un nom pour cette Tâche</string>
     <string name="sync_data">Synchroniser les données</string>
     <string name="hide_task_rewards">Cacher les récompenses de tâche</string>
-    <string name="log_out_of_habitica">Se déconnecter d\'Habitica ?</string>
+    <string name="log_out_of_habitica">Se déconnecter d\'Emberkeep ?</string>
     <string name="an_egg">un Œuf</string>
     <string name="a_potion">une Potion</string>
     <string name="some_food">De la Nourriture</string>

@@ -3,7 +3,7 @@
     <!--  Prefs -->
     <string name="SP_userID" translatable="false">UserID</string>
     <string name="SP_APIToken" translatable="false">APIToken</string>
-    <string name="base_url" translatable="false">https://habitica.com</string>
+    <string name="base_url" translatable="false">https://emberkeep.com</string>
 
     <!-- Local notification actions -->
     <string name="accept_party_invite" translatable="false">ACCEPT_PARTY_INVITE</string>
@@ -17,7 +17,7 @@
     <string name="complete_task_action" translatable="false">COMPLETE_TASK</string>
 
     <string name="habitica_user_count" translatable="false">2,000,000</string>
-    <string name="brand_name" translatable="false">Habitica</string>
+    <string name="brand_name" translatable="false">Emberkeep</string>
 
     <string name="market_owner" translatable="false">Alex</string>
     <string name="questShop_owner" translatable="false">Ian</string>

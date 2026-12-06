@@ -96,16 +96,8 @@ class MainActivityViewModel
                 }
                 if (!hostConfig.hasAuthentication()) return@launch
                 contentRepository.retrieveWorldState()
-                userRepository.retrieveUser(true, forced)?.let { user ->
-                    pushNotificationManager.setUser(user)
-                    if (!pushNotificationManager.notificationPermissionEnabled()) {
-                        if (sharedPreferences.getBoolean("usePushNotifications", true)) {
-                            requestNotificationPermission.value = true
-                        }
-                    } else {
-                        pushNotificationManager.addPushDeviceUsingStoredToken()
-                    }
-                }
+                // Emberkeep is fully offline, so there is no push-notification registration.
+                userRepository.retrieveUser(true, forced)
                 inventoryRepository.retrieveInAppRewards()
                 contentRepository.retrieveContent()
             }
@@ -134,13 +126,7 @@ class MainActivityViewModel
         }
 
         fun ifNeedsMaintenance(onResult: ((MaintenanceResponse) -> Unit)) {
-            viewModelScope.launchCatching {
-                val maintenanceResponse = maintenanceService.getMaintenanceStatus()
-                if (maintenanceResponse?.activeMaintenance == null) {
-                    return@launchCatching
-                }
-                onResult(maintenanceResponse)
-            }
+            // Offline builds do not check the remote maintenance endpoint.
         }
 
         fun getToolbarTitle(

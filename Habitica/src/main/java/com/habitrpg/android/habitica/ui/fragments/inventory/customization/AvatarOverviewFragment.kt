@@ -291,7 +291,7 @@ open class AvatarOverviewFragment :
                         ShareAvatarUseCase.RequestValues(
                             requireActivity() as BaseActivity,
                             it,
-                            "Check out my avatar on Habitica!",
+                            "Check out my avatar on Emberkeep!",
                             "avatar_customization",
                         ),
                     )

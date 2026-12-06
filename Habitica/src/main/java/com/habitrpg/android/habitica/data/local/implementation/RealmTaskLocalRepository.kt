@@ -86,6 +86,9 @@ class RealmTaskLocalRepository(
         executeTransaction { realm ->
             val bgTask = getLiveObject(task) ?: return@executeTransaction
             val bgUser = getLiveObject(user) ?: return@executeTransaction
+            // Remember when this daily/task was last interacted with so daily completion
+            // can be reset on the next day by the offline scheduler.
+            bgTask.updatedAt = Date()
             if (bgTask.type != TaskType.REWARD && (bgTask.value - localDelta) + res.delta != bgTask.value) {
                 bgTask.value = (bgTask.value - localDelta) + res.delta
                 if (TaskType.DAILY == bgTask.type) {

@@ -11,7 +11,7 @@
     <string name="SP_APIToken_title">Token API</string>
     <string name="SP_APIToken_summary">Tokenul tău API</string>
     <string name="Language_title">Limbă</string>
-    <string name="Language_summary">Schimbă limba în Habitica</string>
+    <string name="Language_summary">Schimbă limba în Emberkeep</string>
     <string name="PS_contact_title">Contactează-mă</string>
     <string name="pref_account_header">Cont</string>
     <string name="pref_first_day_of_the_week_title">Prima zi a săptămânii</string>
@@ -198,7 +198,7 @@
     <string name="rogue">Bandit</string>
     <string name="mage">Vrăjitor</string>
     <string name="healer">Vraci</string>
-    <string name="mage_description">Vrăjitorii învață rapid, obținând Experiență și Niveluri mai rapid decât celelalte clase. Primesc de asemenea o cantitate sporită de Mana pentru utilizarea abilităților speciale. Joacă ca și Mag dacă îți place aspectul tactic al Habitica, sau dacă ești puternic motivat de creșterea în nivel și deblocarea facilităților avansate!</string>
+    <string name="mage_description">Vrăjitorii învață rapid, obținând Experiență și Niveluri mai rapid decât celelalte clase. Primesc de asemenea o cantitate sporită de Mana pentru utilizarea abilităților speciale. Joacă ca și Mag dacă îți place aspectul tactic al Emberkeep, sau dacă ești puternic motivat de creșterea în nivel și deblocarea facilităților avansate!</string>
     <string name="rogue_description">Bandiților le place să acumuleze bogății. Ei primesc mai mult Aur decât oricine altcineva și se pricep să găsească obiecte aleator. Discreția specifică le permite să scape de consecințele Cotidienelor ratate. Fă-te Bandit dacă ești puternic motivat de Răsplăți și Realizări, luptându-te pentru pradă și insigne!</string>
     <string name="healer_description">Vracii sunt protejați împotriva loviturilor și aplică această protecție și altora. Cotidienele ratate și obiceiurile proaste nu îi deranjează așa mult și au modalități de recuperare a sănătății în caz de eșec. Fă-te Vraci dacă îți face plăcere să-i ajuți pe alții din echipa ta sau dacă te inspiră ideea de a trișa Moartea prin muncă asiduă!</string>
     <string name="select_class">Selectează-ți Clasa</string>
@@ -216,13 +216,13 @@
     <string name="invite_existing_users">Invită jucători existenți</string>
     <string name="send">Trimite</string>
     <string name="invite">Găsește membri</string>
-    <string name="invite_email_description">Dacă un prieten se alătura Habitica prin intermediul email-ului tău, aceștia vor fi automat invitați în ceata ta!</string>
+    <string name="invite_email_description">Dacă un prieten se alătura Emberkeep prin intermediul email-ului tău, aceștia vor fi automat invitați în ceata ta!</string>
     <string name="add_invites">Adaugă Invitații</string>
     <string name="email">Email</string>
     <string name="share_using">Distribuie utilizând</string>
-    <string name="share_levelup">Am ajuns la nivelul %d în #Habitica îmbunătățindu-mi obiceiurile din viața reală!</string>
-    <string name="share_hatched">Tocmai am eclozat un %1$s%2$s ca animal de companie în #Habitica, completându-mi sarcinile din viața reala!</string>
-    <string name="share_raised">Tocmai am obținut un %s ca animal de călărit în Habitica, completându-mi sarcinile din viața reală!</string>
+    <string name="share_levelup">Am ajuns la nivelul %d în #Emberkeep îmbunătățindu-mi obiceiurile din viața reală!</string>
+    <string name="share_hatched">Tocmai am eclozat un %1$s%2$s ca animal de companie în #Emberkeep, completându-mi sarcinile din viața reala!</string>
+    <string name="share_raised">Tocmai am obținut un %s ca animal de călărit în Emberkeep, completându-mi sarcinile din viața reală!</string>
     <string name="open_in_store">Deschide Play Store</string>
     <string name="change_class_confirmation">Ești sigur că vrei să schimbi clasă pentru 3 nestemate\?</string>
     <string name="change_class_equipment_warning">Atenție: Nu vei mai putea cumpăra echipament din clasa %s.</string>
@@ -232,7 +232,7 @@
     <string name="seasonalShop">Magazinul de Sezon</string>
     <string name="empty_inbox">Nu ai niciun mesaj. Poți trimite un mesaj nou unui jucător din mesajele lor publice din chat.</string>
     <string name="party_invite">Deblochează invitând prieteni</string>
-    <string name="login_incentive">Deblochează logându-te în Habitica regulat</string>
+    <string name="login_incentive">Deblochează logându-te în Emberkeep regulat</string>
     <string name="create_account">Deblochează creând un cont nou</string>
     <string name="successful_purchase">Ai cumpărat %1$s</string>
     <string name="chat_message_copied">Mesaj copiat în Clipboard</string>
@@ -243,25 +243,25 @@
     <string name="choose_recipient_title">Alege un Destinatar</string>
     <string name="action_continue">Continuă</string>
     <string name="invited_to_party">Ai fost invitat să te alături unei cete!</string>
-    <string name="stats_widget_label">Status Habitica</string>
+    <string name="stats_widget_label">Status Emberkeep</string>
     <string name="add_task">Adaugă Sarcină</string>
     <string name="add_habit">Adaugă Obicei</string>
     <string name="add_daily">Adaugă Cotidiene</string>
     <string name="add_todo">Adaugă la lista de sarcini</string>
     <string name="add_reward">Adaugă Recompensă</string>
     <string name="all_dailies_completed">Ți-ai completat toate cotidienele. Bravo!</string>
-    <string name="widget_habit_button">Habitica Respectă Obiceiul</string>
-    <string name="widget_dailies">Cotidiene Habitica</string>
-    <string name="widget_todo_list">Lista de sarcini Habitica</string>
+    <string name="widget_habit_button">Emberkeep Respectă Obiceiul</string>
+    <string name="widget_dailies">Cotidiene Emberkeep</string>
+    <string name="widget_todo_list">Lista de sarcini Emberkeep</string>
     <string name="google_services_missing">Serviciile play Google nu au putut fi găsite.</string>
-    <string name="support_habitica">Susține Habitica</string>
+    <string name="support_habitica">Susține Emberkeep</string>
     <string name="skill_transformation_use">utilizează</string>
     <string name="hatching_market_info">Nu primești lucrurile pe care ți le dorești? Uită-te prin Târg!</string>
     <string name="feeding_market_info">Ai nevoie de hrană diferită? Cumpără mai multe de la târg!</string>
     <string name="open_market">Târg Deschis</string>
-    <string name="cds_description">Cotidienele tale se vor reseta prima dată când utilizezi Habitica după %1$s. Asigură-te că ți-ai completat Cotidienele înainte!</string>
+    <string name="cds_description">Cotidienele tale se vor reseta prima dată când utilizezi Emberkeep după %1$s. Asigură-te că ți-ai completat Cotidienele înainte!</string>
     <string name="AudioTheme_title">Temă Audio</string>
-    <string name="AudioTheme_summary">Schimbă Tema Audio Habitica</string>
+    <string name="AudioTheme_summary">Schimbă Tema Audio Emberkeep</string>
     <!--Login Incentives-->
     <string name="see_you_tomorrow">Ne vedem mâine!</string>
     <string name="belongs_to_challenge">Aparține unei Provocări</string>
@@ -276,7 +276,7 @@
     <string name="subscription">Abonament</string>
     <string name="active">Activ</string>
     <string name="cancel_subscription">Anulează-ți Abonamentul</string>
-    <string name="visit_habitica_website">Vizitează Site-ul Habitica</string>
+    <string name="visit_habitica_website">Vizitează Site-ul Emberkeep</string>
     <string name="current_bonuses">Bonusuri curente</string>
     <string name="months_subscribed">Luni de abonament</string>
     <string name="current_hourclasses">Clepsidre Mistice curente</string>
@@ -297,11 +297,11 @@
     <string name="official">Oficial</string>
     <string name="challenge">Provocare</string>
     <string name="not_part_of_a_challenge">Nu faci parte din nicio Provocare acum!</string>
-    <string name="join_a_challenge">Alătură-te unei Provocări pentru a adăuga un set special ales de sarcini listei tale, apoi intră în competiție împotriva altor Habiticans pentru a câștiga realizări și chiar nestemate!</string>
+    <string name="join_a_challenge">Alătură-te unei Provocări pentru a adăuga un set special ales de sarcini listei tale, apoi intră în competiție împotriva altor Emberkeepers pentru a câștiga realizări și chiar nestemate!</string>
     <string name="check_the_public_challenge_tab">Apasă pe tab-ul ”Public” pentru a găsi Provocările create de utilizatori care sunt cele mai potrivite pentru tine!</string>
     <string name="inbox">Mesaje</string>
     <string name="special">Special</string>
-    <string name="gem_for_gold_description">Datorită faptului că ești abonat la Habitica, poți cumpăra un anumit număr de Nestemate în fiecare lună, folosind Aur. </string>
+    <string name="gem_for_gold_description">Datorită faptului că ești abonat la Emberkeep, poți cumpăra un anumit număr de Nestemate în fiecare lună, folosind Aur. </string>
     <string name="gem_shop">Nestemată</string>
     <string name="mystery_item">Obiect Misterios</string>
     <string name="myster_item_notes">În fiecare lună, abonații vor primi un obiect misterios. Acesta apare de regulă cu aproximativ o săptămână înainte de finalul lunii.</string>
@@ -347,8 +347,8 @@
     <string name="dailyDueDefaultView">Setează Cotidienele la tabul cu termen limită</string>
     <string name="dailyDueDefaultViewDescription">Cu această opțiune selectată, Cotidienele tale vor fi setate ca default la ‘termen limită’ în loc de ‘toate’</string>
     <string name="repeat_summary">Repetă %1$s la fiecare %2$s %3$s %4$s</string>
-    <string name="no_billing_gems">Dispozitivul tău nu deține niciun din metodele de plată disponibile. Te rugăm să utilizezi site-ul habitica pentru a achiziționa nestemate.</string>
-    <string name="no_billing_subscriptions">Dispozitivul tău nu deține niciun din metodele de plată disponibile. Te rugăm să utilizezi site-ul habitica pentru a te abona.</string>
+    <string name="no_billing_gems">Dispozitivul tău nu deține niciun din metodele de plată disponibile. Te rugăm să utilizezi site-ul emberkeep pentru a achiziționa nestemate.</string>
+    <string name="no_billing_subscriptions">Dispozitivul tău nu deține niciun din metodele de plată disponibile. Te rugăm să utilizezi site-ul emberkeep pentru a te abona.</string>
     <string name="save">Salvează</string>
     <string name="location">Locație</string>
     <string name="tasks">Sarcini</string>
@@ -396,7 +396,7 @@
     <string name="con_abbrv">Con</string>
     <string name="reset_account">Resetează Contul</string>
     <string name="delete_account">Șterge Contul</string>
-    <string name="delete_account_description">Ești sigur(ă)? Această acțiune îți va șterge contul pentru totdeauna, cu imposibilitatea recuperării acestuia. Pentru a utiliza Habitica din nou, va fi necesar să te înregistrezi cu un cont nou. Nestematele deținute sau cheltuite nu vor fi restituite. Dacă ești absolut sigur(ă), introdu-ți parola în căsuța de mai jos. </string>
+    <string name="delete_account_description">Ești sigur(ă)? Această acțiune îți va șterge contul pentru totdeauna, cu imposibilitatea recuperării acestuia. Pentru a utiliza Emberkeep din nou, va fi necesar să te înregistrezi cu un cont nou. Nestematele deținute sau cheltuite nu vor fi restituite. Dacă ești absolut sigur(ă), introdu-ți parola în căsuța de mai jos. </string>
     <string name="reset_account_confirmation">resetează-mi contul</string>
     <string name="delete_account_confirmation">șterge-mi contul</string>
     <string name="danger_zone">Zona de Pericol</string>
@@ -418,7 +418,7 @@
     <string name="fix_character_values">Corectează Valorile Personajului</string>
     <string name="saving">Se salvează</string>
     <string name="forgot_password_title">Trimite-mi Link-ul de Resetare a Parolei prin Email</string>
-    <string name="forgot_password_description">Introdu adresa de email utilizată la înregistrarea contului tău Habitica.</string>
+    <string name="forgot_password_description">Introdu adresa de email utilizată la înregistrarea contului tău Emberkeep.</string>
     <string name="forgot_password_confirmation">Dacă ai pus la dispoziție o adresă de email, instrucțiuni cu setările noii tale parole au fost trimise.</string>
     <string name="ok">OK</string>
     <string name="profile">Profil</string>
@@ -465,13 +465,13 @@
     <string name="check_into_inn">Cazează-te în Han</string>
     <string name="community_guidelines">Ghidurile Comunității</string>
     <string name="view_community_guidelines">Vezi Ghidurile Comunității</string>
-    <string name="guidelines_description">Habitica încearcă să creeze un mediu primitor tuturor utilizatorilor, indiferent de vârsă și proveniență, în special în spații publice precum Taverna. Dacă ai întrebări, te rugăm să consulți ghidurile.</string>
+    <string name="guidelines_description">Emberkeep încearcă să creeze un mediu primitor tuturor utilizatorilor, indiferent de vârsă și proveniență, în special în spații publice precum Taverna. Dacă ai întrebări, te rugăm să consulți ghidurile.</string>
     <string name="helpful_links">Link-uri utile</string>
     <string name="view_faq">Vezi FAQ</string>
     <string name="report_bug">Raportează o Eroare</string>
     <string name="player_tiers">Nivelurile Jucătorului</string>
     <string name="staff_moderators">Staff și Moderatori</string>
-    <string name="tiers_descriptions">Numele de Utilizator colorat pe care îl vezi în chat reprezintă nivelul de contribuitor al persoanei respective. Cu cât este mai mare nivelul, cu atât mai mult a contribuit persoana pentru Habitica prin artă, cod, comunitate, sau altele!</string>
+    <string name="tiers_descriptions">Numele de Utilizator colorat pe care îl vezi în chat reprezintă nivelul de contribuitor al persoanei respective. Cu cât este mai mare nivelul, cu atât mai mult a contribuit persoana pentru Emberkeep prin artă, cod, comunitate, sau altele!</string>
     <string name="navigation_drawer_open">Deschize sertarul de navigație</string>
     <string name="navigation_drawer_close">Închide sertarul de navigație</string>
     <string name="world_boss">Căpcăunul Global</string>
@@ -489,7 +489,7 @@
     <string name="hide_boss_art">Ascunde Arta Căpcăunului</string>
     <string name="active_world_boss">Căpcăun Global activ</string>
     <string name="no_party_description">Pleacă în expediții împreună cu prieteni sau singur. Luptă împotriva monștrilor, crează Provocări, și ajută-te să rămâi responsabil cu ajutorul Cetelor. </string>
-    <string name="no_party_title">Joacă Habitica într-o Ceată</string>
+    <string name="no_party_title">Joacă Emberkeep într-o Ceată</string>
     <string name="join_party_title">Vrei să te alături unei cete?</string>
     <string name="id_copied">ID copiat în clipboard</string>
     <string name="insufficientSubscriberGems">Ai cumpărat toate Nestematele pe care le poți cumpăra luna aceasta. Mai multe vor fi puse la dispuziție în primele trei zile ale fiecărei luni. Mulțumim pentru abonare!</string>
@@ -499,7 +499,7 @@
     <string name="world_boss_description_2">Căpcăunul nu îți va afecta viața pentru sarcini ratate, dar Furia lui va crește. Dacă instrumentul de măsură se umple, Căpcăunul îl va ataca pe unul din negustori!</string>
     <string name="world_boss_description_3">Poți continua cu Expediții normale împotriva Căpcăunilor, deteriorarea se va aplica ambelor</string>
     <string name="world_boss_description_4">Mergi în Tavernă să vezi progresul Căpcăunului și atacurile Furioase</string>
-    <string name="world_boss_action_prompt" formatted="false">Răpune Căpcăunul pentru a primi recompense speciale și pentru a salva Habitica de Teroarea lui %s!</string>
+    <string name="world_boss_action_prompt" formatted="false">Răpune Căpcăunul pentru a primi recompense speciale și pentru a salva Emberkeep de Teroarea lui %s!</string>
     <string name="questShop_owner_long">Ian Ghidul Expedițiilor</string>
     <string name="seasonalShop_owner_long">Vrăjitoarea Sezonului</string>
     <string name="rage_attack">Atac furios:</string>
@@ -529,7 +529,7 @@
         <item quantity="few">%d Obiecte în așteptare</item>
         <item quantity="other">%d de Obiecte în așteptare</item>
     </plurals>
-    <string name="about_habitica_open_source">Habitica este disponibil ca software open source pe Github</string>
+    <string name="about_habitica_open_source">Emberkeep este disponibil ca software open source pe Github</string>
     <string name="exact_alarm_system_settings_reminders">Mementourile pot fi întârziate deoarece permisiunile nu sunt activate. Atingeți pentru a vizualiza și actualiza permisiunile.</string>
     <string name="exact_alarm_system_settings_title">`Alarm &amp; Reminders` sunt dezactivate`</string>
     <string name="exact_alarm_system_settings_description">Permite „Alarme și mementouri” din Setări pentru a te asigura că mementourile apar exact la ora programată</string>
@@ -546,8 +546,8 @@
     <string name="not_selected">Neselectat</string>
     <string name="about_bugreport">Raportează o eroare</string>
     <string name="enable_notifications">Activează Notificările</string>
-    <string name="push_notification_system_settings_description">Permite notificările Habitica în Setări pentru a primi notificări push</string>
-    <string name="push_notification_system_settings_reminders">Permite notificările Habitica în Setări pentru a primi mementouri</string>
+    <string name="push_notification_system_settings_description">Permite notificările Emberkeep în Setări pentru a primi notificări push</string>
+    <string name="push_notification_system_settings_reminders">Permite notificările Emberkeep în Setări pentru a primi mementouri</string>
     <string name="push_notification_system_settings_title">Notificările sunt dezactivate</string>
     <string name="title">Titlu</string>
     <string name="levelup_header">Ai atins nivelul %1$d!</string>

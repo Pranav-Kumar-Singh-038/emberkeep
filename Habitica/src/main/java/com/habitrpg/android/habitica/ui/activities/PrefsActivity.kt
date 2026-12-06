@@ -5,10 +5,7 @@ import android.view.ViewGroup
 import androidx.preference.PreferenceFragmentCompat
 import androidx.preference.PreferenceScreen
 import com.habitrpg.android.habitica.R
-import com.habitrpg.android.habitica.ui.fragments.preferences.AccountPreferenceFragment
-import com.habitrpg.android.habitica.ui.fragments.preferences.EmailNotificationsPreferencesFragment
 import com.habitrpg.android.habitica.ui.fragments.preferences.PreferencesFragment
-import com.habitrpg.android.habitica.ui.fragments.preferences.PushNotificationsPreferencesFragment
 import com.habitrpg.android.habitica.ui.views.SnackbarActivity
 import dagger.hilt.android.AndroidEntryPoint
 
@@ -40,29 +37,7 @@ class PrefsActivity :
     override fun onPreferenceStartScreen(
         preferenceFragment: PreferenceFragmentCompat,
         preferenceScreen: PreferenceScreen,
-    ): Boolean {
-        val fragment = createNextPage(preferenceScreen)
-        if (fragment != null) {
-            val arguments = Bundle()
-            arguments.putString(PreferenceFragmentCompat.ARG_PREFERENCE_ROOT, preferenceScreen.key)
-            fragment.arguments = arguments
-            supportFragmentManager
-                .beginTransaction()
-                .replace(R.id.fragment_container, fragment)
-                .addToBackStack(null)
-                .commit()
-            return true
-        }
-        return false
-    }
-
-    private fun createNextPage(preferenceScreen: PreferenceScreen): PreferenceFragmentCompat? =
-        when (preferenceScreen.key) {
-            "my_account" -> AccountPreferenceFragment()
-            "pushNotifications" -> PushNotificationsPreferencesFragment()
-            "emailNotifications" -> EmailNotificationsPreferencesFragment()
-            else -> null
-        }
+    ): Boolean = false
 
     override fun snackbarContainer(): ViewGroup = findViewById(R.id.snackbar_container)
 }

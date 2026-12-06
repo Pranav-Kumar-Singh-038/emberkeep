@@ -7,38 +7,38 @@
     {
       "name": "staff",
       "testingLevel": "\"staff\"",
-      "appName": "Habitica Staff",
+      "appName": "Emberkeep Staff",
       "versionCodeIncrement": 8
     },
     {
       "name": "setup",
       "testingLevel": "\"staff\"",
-      "appName": "Habitica Setup",
+      "appName": "Emberkeep Setup",
       "versionCodeIncrement": 9,
-      "applicationId": "com.habitrpg.android.habitica.debug"
+      "applicationId": "com.emberkeep.app.setup"
     },
     {
       "name": "partners",
       "testingLevel": "\"partners\"",
-      "appName": "Habitica",
+      "appName": "Emberkeep",
       "versionCodeIncrement": 6
     },
     {
       "name": "alpha",
       "testingLevel": "\"alpha\"",
-      "appName": "Habitica Alpha",
+      "appName": "Emberkeep Alpha",
       "versionCodeIncrement": 4
     },
     {
       "name": "beta",
       "testingLevel": "\"beta\"",
-      "appName": "Habitica",
+      "appName": "Emberkeep",
       "versionCodeIncrement": 2
     },
     {
       "name": "prod",
       "testingLevel": "\"production\"",
-      "appName": "Habitica",
+      "appName": "Emberkeep",
       "versionCodeIncrement": 0
     }
   ]

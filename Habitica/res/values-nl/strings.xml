@@ -11,7 +11,7 @@
     <string name="SP_APIToken_title">API-token</string>
     <string name="SP_APIToken_summary">Jouw API-token</string>
     <string name="Language_title">Taal</string>
-    <string name="Language_summary">Verander Habitica\'s taal</string>
+    <string name="Language_summary">Verander Emberkeep\'s taal</string>
     <string name="PS_contact_title">Contact</string>
     <string name="pref_account_header">Account</string>
     <string name="pref_first_day_of_the_week_title">Eerste dag van de week</string>
@@ -33,7 +33,7 @@
     <string name="preference_push_invited_to_quest">Uitgenodigd voor queeste</string>
     <!--Adding tasks-->
     <string name="about_libraries">Bibliotheken</string>
-    <string name="about_habitica_open_source">Habitica is beschikbaar als open source software op Github</string>
+    <string name="about_habitica_open_source">Emberkeep is beschikbaar als open source software op Github</string>
     <string name="about_rate_our_app">Beoordeel onze App</string>
     <string name="about_give_us_feedback">Stuur ons feedback!</string>
     <string name="about_bugreport">Fout melden</string>
@@ -209,7 +209,7 @@
     <string name="notification_pet_fed">Je hebt je %s gevoederd!</string>
     <string name="notification_purchase_reward">Je hebt een beloning gekocht</string>
     <string name="world_quest">Wereldqueeste</string>
-    <string name="inn_description">Een pauze nodig\? Check in bij Daniels Herberg om enkele van Habitica\'s moeilijkere spelmechanismen te pauzeren:
+    <string name="inn_description">Een pauze nodig\? Check in bij Daniels Herberg om enkele van Emberkeep\'s moeilijkere spelmechanismen te pauzeren:
 \n
 \n • Gemiste Dagelijkse Taken zullen je niet beschadigen
 \n • Bazen zullen je geen schade doen voor je gemiste Dagelijkse Taken
@@ -239,14 +239,14 @@
     <string name="invite_existing_users">Bestaande spelers uitnodigen</string>
     <string name="send">Versturen</string>
     <string name="invite">Leden vinden</string>
-    <string name="invite_username_description">Als je vrienden hebt die al Habitica spelen, nodig hen dan hier uit met hun gebruikersnaam.</string>
-    <string name="invite_email_description">Als een vriend zich inschrijft op Habitica via jouw email, zullen ze automatisch uitgenodigd worden voor jouw groep!</string>
+    <string name="invite_username_description">Als je vrienden hebt die al Emberkeep spelen, nodig hen dan hier uit met hun gebruikersnaam.</string>
+    <string name="invite_email_description">Als een vriend zich inschrijft op Emberkeep via jouw email, zullen ze automatisch uitgenodigd worden voor jouw groep!</string>
     <string name="add_invites">Uitnodigingen toevoegen</string>
     <string name="email">Email</string>
     <string name="share_using">Deel door</string>
-    <string name="share_levelup">Ik ben in #Habitica tot niveau %d gekomen door mijn gewoontes in het echte leven te verbeteren!</string>
-    <string name="share_hatched">Ik heb net een %1$s %2$s huisdier in #Habitica uitgebroed door taken in het echte leven uit te voeren!</string>
-    <string name="share_raised">Ik heb net een %1$s rijdier gekregen in #Habitica door taken in het echte leven uit te voeren!</string>
+    <string name="share_levelup">Ik ben in #Emberkeep tot niveau %d gekomen door mijn gewoontes in het echte leven te verbeteren!</string>
+    <string name="share_hatched">Ik heb net een %1$s %2$s huisdier in #Emberkeep uitgebroed door taken in het echte leven uit te voeren!</string>
+    <string name="share_raised">Ik heb net een %1$s rijdier gekregen in #Emberkeep door taken in het echte leven uit te voeren!</string>
     <string name="open_in_store">Open in de Play Store</string>
     <string name="change_class_confirmation">Wil je van Klasse veranderen voor 3 edelstenen\?</string>
     <string name="change_class_equipment_warning">Je Attribuutpunten worden terugbetaald, verandert welke Uitrusting ontgrendeld is in de winkel en welke vaardigheden beschikbaar zijn</string>
@@ -256,7 +256,7 @@
     <string name="seasonalShop">Seizoenswinkel</string>
     <string name="empty_inbox">Je hebt geen berichten. Je kunt een speler een nieuw bericht sturen vanuit hun publieke chatberichten!</string>
     <string name="party_invite">Ontgrendel door vrienden uit te nodigen</string>
-    <string name="login_incentive">Speel vrij door regelmatig in te loggen bij Habitica</string>
+    <string name="login_incentive">Speel vrij door regelmatig in te loggen bij Emberkeep</string>
     <string name="create_account">Speel vrij door een account aan te maken</string>
     <string name="successful_purchase">%1$s gekocht</string>
     <string name="chat_message_copied">Bericht gekopieerd naar klembord</string>
@@ -275,30 +275,30 @@
     <string name="add_reward">Voeg Beloning toe</string>
     <string name="all_dailies_completed">Je hebt al je Dagelijkse taken voltooid. Goed gedaan!</string>
     <string name="widget_habit_button">Enkele Gewoonte</string>
-    <string name="widget_dailies">Habitica Dagelijkse taken</string>
+    <string name="widget_dailies">Emberkeep Dagelijkse taken</string>
     <string name="widget_todo_list">To-do Lijst</string>
     <string name="google_services_missing">Google play diensten niet gevonden.</string>
     <string name="gem_purchase_toolbartitle">Kopen</string>
-    <string name="gem_purchase_title">Door het kopen van edelstenen steun je de ontwikkelaars en help je Habitica online te houden</string>
+    <string name="gem_purchase_title">Door het kopen van edelstenen steun je de ontwikkelaars en help je Emberkeep online te houden</string>
     <string name="gem_purchase_subtitle">Met edelstenen kun je leuke extra\'s voor je account kopen</string>
     <string name="gem_purchase_listitem1">Gave kostuums voor je avatar</string>
     <string name="gem_purchase_listitem2">Gave achtergronden</string>
     <string name="gem_purchase_listitem3">Queesten die je belonen met huisdiereieren</string>
     <string name="gem_purchase_listitem4">De mogelijkheid om je klasse te veranderen voor niveau 100</string>
-    <string name="support_habitica">Steun Habitica</string>
+    <string name="support_habitica">Steun Emberkeep</string>
     <string name="skill_transformation_use">Gebruik</string>
     <string name="hatching_market_info">Krijg je niet de goede drops? Neem een kijkje op de Markt!</string>
     <string name="feeding_market_info">Ander voedsel nodig? Koop meer op de markt!</string>
     <string name="open_market">Open Markt</string>
-    <string name="cds_description">Je dagelijkse taken zullen worden gereset wanneer je Habitica voor het eerst gebruikt na %1$s. Zorg er voor dat je jouw dagelijkse taken voor dit tijdstip voltooit!</string>
+    <string name="cds_description">Je dagelijkse taken zullen worden gereset wanneer je Emberkeep voor het eerst gebruikt na %1$s. Zorg er voor dat je jouw dagelijkse taken voor dit tijdstip voltooit!</string>
     <string name="AudioTheme_title">Audiothema</string>
-    <string name="AudioTheme_summary">Verander Habitica\'s audiothema</string>
+    <string name="AudioTheme_summary">Verander Emberkeep\'s audiothema</string>
     <!--Login Incentives-->
     <string name="see_you_tomorrow">Tot morgen!</string>
     <string name="belongs_to_challenge">Hoort bij een Uitdaging</string>
     <string name="has_reminder">Heeft herinnering</string>
     <string name="has_tag">Heeft label</string>
-    <string name="subscribe_title">Met een abonnement steun je de ontwikkelaars en help je Habitica in de lucht te houden</string>
+    <string name="subscribe_title">Met een abonnement steun je de ontwikkelaars en help je Emberkeep in de lucht te houden</string>
     <string name="subscribe_prompt">Blijf gemotiveerd met nog meer voordelen wanneer u zich abonneert</string>
     <string name="subscribe_listitem1">Iedere maand gratis Edelstenen</string>
     <string name="subscribe_listitem2">Iedere maand Mystieke Zandlopers</string>
@@ -324,7 +324,7 @@
     <string name="cancel_subscription">Annuleer abonnement</string>
     <string name="cancel_subscription_google_description">Wil je geen abonnee blijven\? Je kunt je abonnement opzeggen in de Google Play Store onder \"Mijn apps en games\". Als je nog maanden tegoed hebt van je abonnement dan zullen deze na opzegging worden geactiveerd.</string>
     <string name="cancel_subscription_notgoogle_description">Wil je geen abonnee blijven? Vanwege je betaalmethode moet je je abonnement opzeggen via onze website. Klik hiervoor op de knop hieronder, log in op je account, klik op je spelersicoon rechtsboven en ga naar je abonnementsinstellingen. Als je nog maanden tegoed hebt van je abonnement dan zullen deze na opzegging worden geactiveerd. We gaan je missen!</string>
-    <string name="visit_habitica_website">Bezoek Habitica Website</string>
+    <string name="visit_habitica_website">Bezoek Emberkeep Website</string>
     <string name="current_bonuses">Huidige bonussen</string>
     <string name="months_subscribed">Maanden geabonneerd</string>
     <string name="current_hourclasses">Huidige Mystieke Zandlopers</string>
@@ -345,11 +345,11 @@
     <string name="official">Officieel</string>
     <string name="challenge">Uitdaging</string>
     <string name="not_part_of_a_challenge">Je maakt geen deel uit van uitdagingen op dit moment!</string>
-    <string name="join_a_challenge">Doe mee aan een uitdaging om een samengestelde set van taken aan je list toe te voegen en neem het op tegen andere Habiticanen om prestaties en zelfs edelstenen te winnen!</string>
+    <string name="join_a_challenge">Doe mee aan een uitdaging om een samengestelde set van taken aan je list toe te voegen en neem het op tegen andere Emberkeeperen om prestaties en zelfs edelstenen te winnen!</string>
     <string name="check_the_public_challenge_tab">Tik op de \"Publiek\" tab om speler-gemaakte uitdagingen te vinden die het best bij jou passen!</string>
     <string name="inbox">Berichten</string>
     <string name="special">Speciaal</string>
-    <string name="gem_for_gold_description">Omdat je geabonneerd bent op Habitica kan je iedere maand een aantal edelstenen kopen met goud.</string>
+    <string name="gem_for_gold_description">Omdat je geabonneerd bent op Emberkeep kan je iedere maand een aantal edelstenen kopen met goud.</string>
     <string name="gem_shop">Edelsteen</string>
     <string name="mystery_item">Mysterieus voorwerp</string>
     <string name="myster_item_notes">Iedere maand ontvangen abonnees een mysterieus voorwerp. Dit wordt meestal een week voor het einde van de maand uitgebracht.</string>
@@ -394,8 +394,8 @@
     <string name="reload_content">Inhoud herladen</string>
     <string name="dailyDueDefaultView">Standaard de \'Onvoltooid\' tab laten zien in Dagelijkse Taken</string>
     <string name="dailyDueDefaultViewDescription">Als deze optie aan staat, wordt standaard de \'onvoltooid\' tab getoond in plaats van \'alle\'</string>
-    <string name="no_billing_gems">Je apparaat heeft geen van de ondersteunde betaalmethodes. Gebruik alsjeblieft de Habitica-website als je edelstenen wilt kopen.</string>
-    <string name="no_billing_subscriptions">Je apparaat heeft geen van de ondersteunde betaalmethodes. Gebruik alsjeblieft de Habitica-website als je een abonnement wilt kopen.</string>
+    <string name="no_billing_gems">Je apparaat heeft geen van de ondersteunde betaalmethodes. Gebruik alsjeblieft de Emberkeep-website als je edelstenen wilt kopen.</string>
+    <string name="no_billing_subscriptions">Je apparaat heeft geen van de ondersteunde betaalmethodes. Gebruik alsjeblieft de Emberkeep-website als je een abonnement wilt kopen.</string>
     <string name="save">Opslaan</string>
     <string name="location">Locatie</string>
     <string name="gem_reward">Edelsteen beloning</string>
@@ -470,7 +470,7 @@
     <string name="fix_character_values">Personagewaarden herstellen</string>
     <string name="saving">Aan het opslaan</string>
     <string name="forgot_password_title">E-mail een link om je wachtwoord te resetten</string>
-    <string name="forgot_password_description">Voer je gebruikersnaam of e-mailadres in waarmee je je bij Habitica hebt geregistreerd.</string>
+    <string name="forgot_password_description">Voer je gebruikersnaam of e-mailadres in waarmee je je bij Emberkeep hebt geregistreerd.</string>
     <string name="forgot_password_confirmation">Als je we e-mail adres in ons bestand hebben zijn de instructies om een nieuw wachtwoord in te stellen naar je e-mail gestuurd.</string>
     <string name="ok">Oké</string>
     <string name="profile">Profiel</string>
@@ -518,13 +518,13 @@
     <string name="check_into_inn">Check in bij de Herberg</string>
     <string name="community_guidelines">gemeenschapsrichtlijnen</string>
     <string name="view_community_guidelines">Bekijk de gemeenschapsrichtlijnen</string>
-    <string name="guidelines_description">Habitica streeft ernaar een gastvrije omgeving te creëren voor spelers van alle leeftijden en achtergronden. Als je vragen hebt, bekijk dan onze Gemeenschapsrichtlijnen.</string>
+    <string name="guidelines_description">Emberkeep streeft ernaar een gastvrije omgeving te creëren voor spelers van alle leeftijden en achtergronden. Als je vragen hebt, bekijk dan onze Gemeenschapsrichtlijnen.</string>
     <string name="helpful_links">Handige links</string>
     <string name="view_faq">Bekijk de FAQ</string>
     <string name="report_bug">Meld een bug</string>
     <string name="player_tiers">Rangen spelers</string>
     <string name="staff_moderators">Staf en Moderatoren</string>
-    <string name="tiers_descriptions">De gekleurde gebruikersnamen die je in de chat ziet stellen iemands rang van bijdrage voor. Hoe hoger de rang, hoe meer die persoon heeft bijgedragen aan Habitica aan de hand van kunst, code, de gemeenschap of meer!</string>
+    <string name="tiers_descriptions">De gekleurde gebruikersnamen die je in de chat ziet stellen iemands rang van bijdrage voor. Hoe hoger de rang, hoe meer die persoon heeft bijgedragen aan Emberkeep aan de hand van kunst, code, de gemeenschap of meer!</string>
     <string name="navigation_drawer_open">Open navigatie lade</string>
     <string name="navigation_drawer_close">Sluit navigatie lade</string>
     <string name="world_boss">Wereldbaas</string>
@@ -542,7 +542,7 @@
     <string name="hide_boss_art">Verberg Baas-illustratie</string>
     <string name="active_world_boss">Actieve Wereldbaas</string>
     <string name="no_party_description">Ga op queesten met vrienden of met jezelf. Vecht met monsters, creëer Uitdagingen en help jezelf om verantwoordelijk te blijven met behulp van Gezelschappen.   </string>
-    <string name="no_party_title">Speel Habitica in een groep</string>
+    <string name="no_party_title">Speel Emberkeep in een groep</string>
     <string name="join_party_description">Geef een groepslid jouw gebruikersnaam die hieronder te vinden is en dan kunnen ze jou uitnodigen</string>
     <string name="join_party_title">Wil je deelnemen aan een gezelschap?</string>
     <string name="insufficientSubscriberGems">Je hebt alle Edelstenen die je deze maand kan kopen al gekocht. Meer Edelstenen worden beschikbaar binnen de eerste drie dagen van elke maand. Bedankt om geabonneerd te zijn!</string>
@@ -552,7 +552,7 @@
     <string name="world_boss_description_2">Deze Baas zal jou niet schaden voor gemiste taken, maar zal zijn Woedemeter Omhoog doen gaan. Als deze vol is, zal de Baas één van onze winkeliers aanvallen!</string>
     <string name="world_boss_description_3">Je kan verdergaan met normale Queeste-Bazen, jouw schade zal voor beiden tellen</string>
     <string name="world_boss_description_4">Check de Herberg om de vooruitgang en Woedeaanvallen van de Baas te zien</string>
-    <string name="world_boss_action_prompt">Versla de Baas om speciale beloningen te ontvangen en red Habitica van %s\'s terreur!</string>
+    <string name="world_boss_action_prompt">Versla de Baas om speciale beloningen te ontvangen en red Emberkeep van %s\'s terreur!</string>
     <string name="questShop_owner_long">Ian de queeste-gids</string>
     <string name="seasonalShop_owner_long">Seizoenstovenares</string>
     <string name="rage_attack">Woedeaanval:</string>
@@ -588,7 +588,7 @@
     <string name="total_checkins">Totaal aantal check-ins</string>
     <string name="two_handed">Tweehandig</string>
     <string name="usernamePromptTitle">Het is tijd om een gebruikersnaam te kiezen!</string>
-    <string name="usernamePromptWiki">Als je meer te weten wil komen over deze verandering, <a href="https://habitica.fandom.com/wiki/Player_Names">bezoek onze wiki.</a></string>
+    <string name="usernamePromptWiki">Als je meer te weten wil komen over deze verandering, <a href="https://emberkeep.fandom.com/wiki/Player_Names">bezoek onze wiki.</a></string>
     <string name="confirm_username_title">Weet je zeker dat je jou huidige gebruikersnaam wilt bevestigen?</string>
     <string name="cancel">Annuleren</string>
     <string name="confirm_username">Bevestig gebruikersnaam</string>
@@ -597,7 +597,7 @@
     <string name="enter_recipient_username">Voer een ontvanger in @gebruikersnaam</string>
     <string name="username_copied">Gebruikersnaam gekopieerd naar het prikbord</string>
     <string name="display_name_length_error">Weergavenamen moeten tussen 1 en 30 karakters lang zijn</string>
-    <string name="setup_task_join_habitica">Sluit je aan bij Habitica (Aanvinken)</string>
+    <string name="setup_task_join_habitica">Sluit je aan bij Emberkeep (Aanvinken)</string>
     <string name="setup_task_join_habitica_notes">Je kan deze To Do voltooien, bewerken of verwijderen.</string>
     <string name="setup_task_reward">Beloon jezelf</string>
     <string name="setup_task_reward_notes">Kijk TV, speel een spel, eet een belonging, aan jou de keuze!</string>
@@ -628,7 +628,7 @@
     <string name="empty_title_dailies_filtered">Geen dagelijkse taken</string>
     <string name="empty_description_habits_filtered">Er zijn geen Gewoontes zichtbaar met de huidige filters.</string>
     <string name="empty_title_habits_filtered">Geen Gewoontes</string>
-    <string name="welcome_text">Oh, jij bent vast nieuw hier. Ik ben Justin, en ik ben jouw gids in Habitica.
+    <string name="welcome_text">Oh, jij bent vast nieuw hier. Ik ben Justin, en ik ben jouw gids in Emberkeep.
 \n
 \nAls eerst, hoe moeten we je noemen\? Voel je vrij om de naam te veranderen die ik heb gekozen. Als je klaar bent, laten we dan je personage maken!</string>
     <string name="register_btn_google">Meld je aan met Google</string>
@@ -640,9 +640,9 @@
     <string name="subscribe_listitem5">Speciale Huisdieren en meer items</string>
     <string name="login_incentive_short_count">%d Check-ins</string>
     <string name="create_account_short">Maak een account aan</string>
-    <string name="login_incentive_short">Log regelmatig in op Habitica</string>
+    <string name="login_incentive_short">Log regelmatig in op Emberkeep</string>
     <string name="party_invite_short">Zoek leden</string>
-    <string name="login_incentive_count">Ontgrendel door Habitica %d dagen te openen.</string>
+    <string name="login_incentive_count">Ontgrendel door Emberkeep %d dagen te openen.</string>
     <string name="opting_out_progress">Uitschrijven</string>
     <string name="remaining_1hour">1h resterend</string>
     <string name="remaining_hours">%dh resterend</string>
@@ -673,7 +673,7 @@
     <string name="from_balance">Van Saldo</string>
     <string name="purchase">Aanschaffen</string>
     <string name="preference_push_party_mention">\@Mentions in het Gezelschap</string>
-    <string name="more_out_of_habitica">Haal meer uit Habitica</string>
+    <string name="more_out_of_habitica">Haal meer uit Emberkeep</string>
     <string name="gems_gift_description">Wil je iemand anders een glimmende hoeveelheid edelstenen schenken\?</string>
     <string name="profile_gift_subscription">Geef
 \nAbonnement</string>
@@ -728,7 +728,7 @@
     <string name="subscription_credit">Abonnementskrediet</string>
     <string name="save_20">Bespaar 20%</string>
     <string name="skill_unlocks_at">Vaardigheid wordt ontgrendeld op niveau %d</string>
-    <string name="preference_email_onboarding">Begeleiding bij het instellen van je Habitica Account</string>
+    <string name="preference_email_onboarding">Begeleiding bij het instellen van je Emberkeep Account</string>
     <string name="preference_email_kicked_group">Uit de groep gezet</string>
     <string name="preference_email_subscription_reminder">Abonnementsherinneringen</string>
     <string name="pref_emails_checkbox">Gebruik E-mail Notificaties</string>
@@ -748,7 +748,7 @@
     <string name="transfer_ownership_confirm_message">Hierdoor wordt %s de nieuwe Gezelschapsleider</string>
     <string name="joinedChallengeDescription">Je test ze door mee te doen aan een uitdaging!</string>
     <string name="joinedChallengeTitle">Deelgenomen aan een uitdaging</string>
-    <string name="joinedGuildDescription">Waagde in de sociale kant van Habitica door lid te worden van een Gilde!</string>
+    <string name="joinedGuildDescription">Waagde in de sociale kant van Emberkeep door lid te worden van een Gilde!</string>
     <string name="joinedGuildTitle">Lid geworden van een Gilde</string>
     <string name="triadBingoDescription">Je hebt de \"Triade Bingo\" prestatie verdiend voor het vinden van alle huisdieren, het temmen van alle rijdieren en het opnieuw vinden van alle huisdieren!</string>
     <string name="triadBingoTitle">Triade Bingo</string>
@@ -805,7 +805,7 @@
     <string name="setup_task_habit_2_notes">Of verwijder het uit het bewerkingsscherm</string>
     <string name="setup_task_habit_2">Tik hier om dit wijzigen in een slechte gewoonte waarmee je wilt stoppen</string>
     <string name="setup_task_habit_1_notes">Ofwel een gewoonte, een dagelijkse taak of een To-Do</string>
-    <string name="setup_task_habit_1">Voeg een taak toe aan Habitica</string>
+    <string name="setup_task_habit_1">Voeg een taak toe aan Emberkeep</string>
     <string name="cost">Kosten</string>
     <string name="joined_guild">Je bent lid geworden van de gilde</string>
     <string name="left_guild">Je bent de gilde verlaten</string>
@@ -815,7 +815,7 @@
     <string name="preference_push_important_announcements">Belangrijke mededelingen</string>
     <string name="damage_paused">Schade is onderbroken</string>
     <string name="discover">Ontdekken</string>
-    <string name="gift_confirmation_text_sub">Je hebt %1$s een %2$s-maand Habitica abonnement gestuurd.</string>
+    <string name="gift_confirmation_text_sub">Je hebt %1$s een %2$s-maand Emberkeep abonnement gestuurd.</string>
     <string name="task_title">Taaktitel</string>
     <string name="create_party">Een nieuwe groep aanmaken</string>
     <string name="only_leader_create_challenge">Alleen de leider kan uitdagingen creëren</string>
@@ -831,14 +831,14 @@
     <string name="scheduling">Het roosteren</string>
     <string name="every">Iedere</string>
     <string name="repeats">Herhalingen</string>
-    <string name="g1g1_info_3_text">Deze promotie is alleen van toepassing als je het cadeau doet aan een andere Habitican. Als u of uw geschenkontvanger al een abonnement heeft, voegt het gegeven abonnement maanden krediet toe dat pas wordt gebruikt nadat het huidige abonnement is opgezegd of verloopt.</string>
+    <string name="g1g1_info_3_text">Deze promotie is alleen van toepassing als je het cadeau doet aan een andere Emberkeeper. Als u of uw geschenkontvanger al een abonnement heeft, voegt het gegeven abonnement maanden krediet toe dat pas wordt gebruikt nadat het huidige abonnement is opgezegd of verloopt.</string>
     <string name="g1g1_info_2_text">Tik op \'Een abonnement cadeau doen\' en typ de gebruikersnaam van het account waaraan je een cadeau wilt doen. Kies vanaf daar de abonnementslengte die je cadeau wilt doen en check uit. Uw account wordt automatisch beloond met hetzelfde abonnementsniveau dat u zojuist heeft geschonken.</string>
     <string name="g1g1_info_1">Ter ere van het seizoen van geven brengen we een heel speciale promotie terug. Als je nu iemand een abonnement cadeau doet, krijg je hetzelfde abonnement gratis voor jezelf!</string>
-    <string name="cancel_subscription_group_plan_owner">Je hebt een gratis abonnement omdat je eigenaar bent van een Party of Guild met een Groepsplan. Dit eindigt als u het plan annuleert. Alle maanden extra abonnementskrediet die u heeft, worden aan het einde van het groepsplan toegepast. U kunt annuleren vanaf de Habitica-website.</string>
+    <string name="cancel_subscription_group_plan_owner">Je hebt een gratis abonnement omdat je eigenaar bent van een Party of Guild met een Groepsplan. Dit eindigt als u het plan annuleert. Alle maanden extra abonnementskrediet die u heeft, worden aan het einde van het groepsplan toegepast. U kunt annuleren vanaf de Emberkeep-website.</string>
     <string name="cancel_subscription_group_plan">Je hebt een gratis abonnement omdat je lid bent van een partij of gilde met een groepsplan. Dit eindigt als u vertrekt of als het groepsplan door de eigenaar wordt opgezegd. Alle maanden extra abonnementskrediet die u heeft, worden aan het einde van het groepsplan toegepast.</string>
     <string name="gifted">Gekregen</string>
     <string name="resubscribe_description">Wilt u uw voordelen voortzetten\? U kunt een nieuw abonnement starten voordat dit op is om uw voordelen actief te houden.</string>
-    <string name="gift_gems_disclaimer">Habitica vereist nooit dat je edelstenen schenkt aan andere spelers. Mensen die smeken om edelstenen schenden de communityrichtlijnen en moet worden gemeld aan admin@habitica.com.</string>
+    <string name="gift_gems_disclaimer">Emberkeep vereist nooit dat je edelstenen schenkt aan andere spelers. Mensen die smeken om edelstenen schenden de communityrichtlijnen en moet worden gemeld aan admin@emberkeep.com.</string>
     <string name="promo_subscription_buy_gems_description">Word abonnee om edelstenen met goud te kopen, ontvang maandelijkse mysterie-voorwerpen, verhoogde vondstenlimieten en meer!</string>
     <string name="levelup_detail_10">Kies een klasse die bij je speelstijl past en ontgrendel speciale vaardigheden en bepantsering om je op je reis te helpen</string>
     <string name="leave_guild_confirmation">Wil je het gilde verlaten en de uitdagingen behouden of verlaten\?</string>
@@ -852,8 +852,8 @@
     <string name="mystery_sets">Mysteriesets</string>
     <string name="report_message_hint">Reden voor melding (optioneel)</string>
     <string name="report_message_title">%s melden wegens overtreding:</string>
-    <string name="report_explanation">Meld **alleen** een bericht dat de [Communityrichtlijnen](https://habitica.com/static/community-guidelines) en/of [Servicevoorwaarden](https://habitica.com/static/terms) schendt. Het ongepast melden van een bericht kan een overtreding opleveren.</string>
-    <string name="gift_confirmation_text_sub_g1g1">Je hebt %1$s een %2$s-maand Habitica-abonnement gestuurd en hetzelfde abonnement is toegepast op je account voor onze Gift One Get One-promotie!</string>
+    <string name="report_explanation">Meld **alleen** een bericht dat de [Communityrichtlijnen](https://emberkeep.com/static/community-guidelines) en/of [Servicevoorwaarden](https://emberkeep.com/static/terms) schendt. Het ongepast melden van een bericht kan een overtreding opleveren.</string>
+    <string name="gift_confirmation_text_sub_g1g1">Je hebt %1$s een %2$s-maand Emberkeep-abonnement gestuurd en hetzelfde abonnement is toegepast op je account voor onze Gift One Get One-promotie!</string>
     <string name="gift_gems_subtitle">Kies hieronder het edelsteenpakket dat je cadeau wilt doen!</string>
     <string name="gift_subscription_subtitle">Selecteer het abonnement dat je cadeau wilt doen! Dit abonnement wordt niet automatisch verlengd.</string>
     <string name="gift_one_get_one_detailed_description">Terwijl deze promotie actief is, ontvang je zelf, automatisch hetzelfde abonnement nadat je jouw cadeau hebt verzonden.</string>
@@ -862,7 +862,7 @@
     <string name="welcomeNameTitle">Hoe moeten we je noemen\?</string>
     <string name="verification_pet">Een van deze Veteraan Huisdieren wacht op je nadat je klaar bent met bevestigen!</string>
     <string name="confirm_username_description">Als u uw gebruikersnaam bevestigt, wordt deze openbaar voor uitnodigingen, @vermeldingen en berichten. U kunt uw gebruikersnaam op elk moment wijzigen vanuit de instellingen.</string>
-    <string name="usernamePromptDisclaimer">Gebruikersnamen moeten voldoen aan onze <a href="https://habitica.com/static/terms">Servicevoorwaarden</a> en <a href="https://habitica.com/static/community-guidelines">Community Richtlijnen</a>. Als u niet eerder een inlognaam heeft ingesteld, is uw gebruikersnaam automatisch gegenereerd.</string>
+    <string name="usernamePromptDisclaimer">Gebruikersnamen moeten voldoen aan onze <a href="https://emberkeep.com/static/terms">Servicevoorwaarden</a> en <a href="https://emberkeep.com/static/community-guidelines">Community Richtlijnen</a>. Als u niet eerder een inlognaam heeft ingesteld, is uw gebruikersnaam automatisch gegenereerd.</string>
     <string name="usernamePromptBody">Inlognamen zijn nu unieke gebruikersnamen die zichtbaar zijn naast uw weergavenaam en worden gebruikt voor uitnodigingen, chatvermeldingen en berichten.</string>
     <string name="daily_tip_9">Als je het moeilijk hebt, probeer dan je taken in kleinere delen op te splitsen.</string>
     <string name="daily_tip_8">Je kunt de moeilijkheidsgraad van je taak veranderen om jezelf meer te belonen voor zware taken!</string>
@@ -870,7 +870,7 @@
     <string name="insufficientGoldTitle">Niet genoeg Goud</string>
     <string name="clear_cache">Cache legen</string>
     <string name="standard">Standaard</string>
-    <string name="how_best_habitica">Niet zeker hoe je Habitica het best kunt gebruiken\?</string>
+    <string name="how_best_habitica">Niet zeker hoe je Emberkeep het best kunt gebruiken\?</string>
     <string name="overview">Overzicht</string>
     <string name="bugs_fixes_description">Ging er iets verkeerd\? Kijk hier voor antwoorden of vraag ons om hulp.</string>
     <string name="contact_us">Neem contact met ons op</string>
@@ -902,7 +902,7 @@
     <string name="bugs_fixes">Bugs &amp; Fixes</string>
     <string name="get_help">Krijg Hulp</string>
     <string name="suggestions_feedback_description">Heb je voorstellen over hoe de functies beter kunnen, of een idee voor iets nieuws\? Vertel het ons!</string>
-    <string name="using_habitica">Habitica gebruiken</string>
+    <string name="using_habitica">Emberkeep gebruiken</string>
     <string name="health_points">Levenspunten</string>
     <string name="using_habitica_description">We leggen de basis uit en beantwoorden veelgestelde vragen om je op weg te helpen</string>
     <string name="special_items">Speciale voorwerpen</string>
@@ -944,7 +944,7 @@
     <string name="view_onboarding_tasks">Bekijk Onboarding Taken</string>
     <string name="equip">Aantrekken</string>
     <string name="unequip">Niet uitrusten</string>
-    <string name="stat_description">Alle Habitica karakters hebben vier statistieken die ieder invloed hebben op aspecten van de gameplay van Habitica.
+    <string name="stat_description">Alle Emberkeep karakters hebben vier statistieken die ieder invloed hebben op aspecten van de gameplay van Emberkeep.
 \n
 \n**Kracht (KRA)** beïnvloedt voltreffers en verhoogt de schade toegebracht aan Quest Eindbazen. Krijgers en Dieven krijgen extra KRA van hun klasse-specifieke uitrusting.
 \n
@@ -963,11 +963,11 @@
     <string name="mana_description">Mana punten worden vrijgespeeld in het klasse systeem op level 10, en stellen je in staat om **Vaardigheden te gebruiken** zodra je ze begint te leren op level 11.
 \n
 \nEen gedeelte van je **MP worden aangevuld** bij de dagelijkse reset, maar je krijgt er meer terug door taken af te ronden of de Magiër klassevaardigheid te gebruiken.</string>
-    <string name="gold_description">Goud is de **voornaamste valuta** in Habitica en stelt je in staat om bepaalde uitrustingen, kweestes, voorwerpen of zelfs op maat ingestelde beloningen voor jezelf te kopen.
+    <string name="gold_description">Goud is de **voornaamste valuta** in Emberkeep en stelt je in staat om bepaalde uitrustingen, kweestes, voorwerpen of zelfs op maat ingestelde beloningen voor jezelf te kopen.
 \n
 \n**Verdien Goud** door taken en kweestes af te ronden, en met sommige klassevaardigheden. Een hogere **Perceptie stat** zorgt voor een hogere goudopbrengst.
 \n
-\nAls je een abonnement neemt op Habitica, kun je Goud zelfs gebruiken om een aantal Edelstenen te kopen, gebaseerd op de tijdsduur van je abonnement.</string>
+\nAls je een abonnement neemt op Emberkeep, kun je Goud zelfs gebruiken om een aantal Edelstenen te kopen, gebaseerd op de tijdsduur van je abonnement.</string>
     <string name="is_open">Openen</string>
     <string name="discard">Gooi weg</string>
     <string name="rejoin_party">Je kan deze groep niet weer inkomen zonder uitnodiging.</string>
@@ -980,13 +980,13 @@
     <string name="unsaved_changes">Niet-opgeslagen veranderingen</string>
     <string name="reset_counter">Teller resetten</string>
     <string name="leave_challenges_delete_tasks">Verlaat uitdagingen &amp; verwijder taken</string>
-    <string name="hourglasses_description">Mystieke Zandlopers zijn een extreem zeldzaam betaalmiddel die je alleen kunt ontvangen wanneer je je abonneert op Habitica. Je kunt ze in de Tijdreizigerswinkel gebruiken om oude Uitrustingssets, exclusieve Huisdieren, Rijdieren, geanimeerde Achtergronden of zelfs speciale Missies te kopen! Deze extraatjes zijn een geweldige manier om het hele jaar gemotiveerd te blijven en jezelf te belonen voor goed werk.
+    <string name="hourglasses_description">Mystieke Zandlopers zijn een extreem zeldzaam betaalmiddel die je alleen kunt ontvangen wanneer je je abonneert op Emberkeep. Je kunt ze in de Tijdreizigerswinkel gebruiken om oude Uitrustingssets, exclusieve Huisdieren, Rijdieren, geanimeerde Achtergronden of zelfs speciale Missies te kopen! Deze extraatjes zijn een geweldige manier om het hele jaar gemotiveerd te blijven en jezelf te belonen voor goed werk.
 \n
 \nAbonnees ontvangen aan het begin van elke maand dat ze abonnementsvoordelen hebben een Mystieke Zandloper, samen met een heleboel andere voordelen. Bekijk zeker onze abonnementsopties als je geïnteresseerd bent in wat de Tijdreizigers te bieden hebben!</string>
     <string name="level_abbreviated">Niv. %d</string>
     <string name="enable_notifications">Notificaties inschakelen</string>
-    <string name="push_notification_system_settings_description">Sta Habitica meldingen toe in Instellingen om pushnotificaties te ontvangen</string>
-    <string name="push_notification_system_settings_reminders">Sta Habitica meldingen toe in de Instellingen om herinneringen te ontvangen</string>
+    <string name="push_notification_system_settings_description">Sta Emberkeep meldingen toe in Instellingen om pushnotificaties te ontvangen</string>
+    <string name="push_notification_system_settings_reminders">Sta Emberkeep meldingen toe in de Instellingen om herinneringen te ontvangen</string>
     <string name="push_notification_system_settings_title">Pushnotificaties uitgeschakeld</string>
     <string name="title">Titel</string>
     <string name="positive_sentence">positief</string>
@@ -1047,9 +1047,9 @@
     <string name="reloaded_content">Content is opnieuw geladen</string>
     <string name="next_hourglass">Volgende Zandloper</string>
     <string name="available_for">Beschikbaar voor %s</string>
-    <string name="photo_url_description">Je kunt een afbeelding op je Habitica-profiel plaatsen zodat anderen deze kunnen zien. Voeg hier een link naar de afbeelding toe.</string>
+    <string name="photo_url_description">Je kunt een afbeelding op je Emberkeep-profiel plaatsen zodat anderen deze kunnen zien. Voeg hier een link naar de afbeelding toe.</string>
     <string name="save_photo_url">Foto URL opslaan</string>
-    <string name="change_email_description">Dit is het e-mailadres waarmee je inlogt op Habitica en waarop je meldingen ontvangt.</string>
+    <string name="change_email_description">Dit is het e-mailadres waarmee je inlogt op Emberkeep en waarop je meldingen ontvangt.</string>
     <string name="class_equipment_shop_dialog_new">Dit item is alleen beschikbaar voor %s. Open Instellingen om je Klasse te wijzigen.</string>
     <string name="insufficient_level_equipment_dialog">Dit item is alleen beschikbaar voor een specifieke Klasse. Je kunt een Klasse kiezen vanaf Niveau 10.</string>
     <string name="insufficient_level_equipment_dialog_new">Dit item is alleen beschikbaar voor %s. Je kunt een Klasse kiezen vanaf Niveau 10.</string>
@@ -1058,10 +1058,10 @@
     <string name="forgot_password_hint_example">Bijv. habitrabbit of griffioen@example.com</string>
     <string name="month_reminder_title">Heb je behoefte aan verandering in je routine\?</string>
     <string name="x_checkins">%d check-ins</string>
-    <string name="month_reminder_text">Soms is een nieuwe start de beste optie, Habitica kan helpen!</string>
+    <string name="month_reminder_text">Soms is een nieuwe start de beste optie, Emberkeep kan helpen!</string>
     <string name="change_display_name">Weergavenaam aanpassen</string>
-    <string name="display_name_description">Dit is de naam die wordt weergegeven bij je Personage in Habitica. In tegenstelling tot je gebruikersnaam hoeft deze niet uniek te zijn.</string>
-    <string name="register_tos_confirm">Je gaat akkoord met onze <a href="https://habitica.com/static/terms">Algemene Voorwaarden</a> en ons <a href="https://habitica.com/static/privacy">Privacybeleid</a> en hebt deze gelezen.</string>
+    <string name="display_name_description">Dit is de naam die wordt weergegeven bij je Personage in Emberkeep. In tegenstelling tot je gebruikersnaam hoeft deze niet uniek te zijn.</string>
+    <string name="register_tos_confirm">Je gaat akkoord met onze <a href="https://emberkeep.com/static/terms">Algemene Voorwaarden</a> en ons <a href="https://emberkeep.com/static/privacy">Privacybeleid</a> en hebt deze gelezen.</string>
     <string name="gift_confirmation_text_gems_new">Je hebt @%1$s %2$s Edelstenen gestuurd.</string>
     <string name="password_change_info">Een wachtwoord moet minimaal 8 tekens lang zijn. Als je je wachtwoord wijzigt, wordt je afgemeld bij alle andere apparaten en tools van derden waar je gebruik van maakt.</string>
     <string name="confirm_new_password">Wachtwoord bevestigen</string>
@@ -1082,25 +1082,25 @@
     <string name="report_failure">Rapporteren mislukt, probeer het later opnieuw</string>
     <string name="report_player">Speler rapporteren</string>
     <string name="invited_to_guild_notification">&lt;font color=#925CF3&gt;%2$s&lt;/font&gt; heeft je uitgenodigd om lid te worden van de Groep &lt;b&gt;%1$s&lt;/b&gt;</string>
-    <string name="report_user_explanation">Rapporteer alleen spelers die in strijd zijn met de [Gemeenschapsrichtlijnen](https://habitica.com/static/community-guidelines) en/of de [Algemene Voorwaarden](https://habitica.com/static/terms). Een valse melding is een schending van de Gemeenschapsrichtlijnen van Habitica.</string>
-    <string name="report_message_explanation">Rapporteer alleen berichten die in strijd zijn met de [Gemeenschapsrichtlijnen](https://habitica.com/static/community-guidelines) en/of de [Algemene Voorwaarden](https://habitica.com/static/terms). Een valse melding is een schending van de Gemeenschapsrichtlijnen van Habitica.</string>
-    <string name="report_challenge_explanation">Rapporteer alleen Uitdagingen die in strijd zijn met de [Gemeenschapsrichtlijnen](https://habitica.com/static/community-guidelines) en/of de [Algemene Voorwaarden](https://habitica.com/static/terms). Een valse melding is een schending van de Gemeenschapsrichtlijnen van Habitica.</string>
+    <string name="report_user_explanation">Rapporteer alleen spelers die in strijd zijn met de [Gemeenschapsrichtlijnen](https://emberkeep.com/static/community-guidelines) en/of de [Algemene Voorwaarden](https://emberkeep.com/static/terms). Een valse melding is een schending van de Gemeenschapsrichtlijnen van Emberkeep.</string>
+    <string name="report_message_explanation">Rapporteer alleen berichten die in strijd zijn met de [Gemeenschapsrichtlijnen](https://emberkeep.com/static/community-guidelines) en/of de [Algemene Voorwaarden](https://emberkeep.com/static/terms). Een valse melding is een schending van de Gemeenschapsrichtlijnen van Emberkeep.</string>
+    <string name="report_challenge_explanation">Rapporteer alleen Uitdagingen die in strijd zijn met de [Gemeenschapsrichtlijnen](https://emberkeep.com/static/community-guidelines) en/of de [Algemene Voorwaarden](https://emberkeep.com/static/terms). Een valse melding is een schending van de Gemeenschapsrichtlijnen van Emberkeep.</string>
     <string name="use_skill">Gebruik skill</string>
-    <string name="subscription_confirmation">Je bent voor 1 maand geabonneerd op Habitica</string>
+    <string name="subscription_confirmation">Je bent voor 1 maand geabonneerd op Emberkeep</string>
     <string name="leave_guild_challenges_confirmation">Wil je blijven deelnemen aan de Uitdaging als je het Gilde verlaat\?</string>
     <string name="send_invite">Uitnodiging versturen</string>
     <string name="subscribers_mythic_hourglasses"><i>Abonnees ontvangen Mystieke Zandlopers in de eerste drie dagen van de maand.</i></string>
     <string name="adjust_counter">Pas teller aan</string>
     <string name="rejoin_guild">Je kan deze Gilde opnieuw betreden vanaf de Gilden: Ontdek pagina</string>
     <string name="subscriber_currency">Betaalmethode abonnement</string>
-    <string name="subscription_confirmation_multiple">Je bent voor %s maanden geabonneerd op Habitica</string>
+    <string name="subscription_confirmation_multiple">Je bent voor %s maanden geabonneerd op Emberkeep</string>
     <string name="gem_purchase_confirmation">Je hebt %s Edelstenen ontvangen.</string>
-    <string name="gems_description">Edelstenen zijn een betaalmiddel dat je koopt met echt geld. Ze laten je extra inhoud kopen binnen in Habitica en zijn - naast abonnementen - één van de grootste inkomstenbronnen voor het Habitica-team.
+    <string name="gems_description">Edelstenen zijn een betaalmiddel dat je koopt met echt geld. Ze laten je extra inhoud kopen binnen in Emberkeep en zijn - naast abonnementen - één van de grootste inkomstenbronnen voor het Emberkeep-team.
 \n
 \nAlle inhoud die je koopt met Edelstenen zijn puur en alleen voor de sier of kun je met de tijd ook gratis krijgen.
 \n
-\nJe kunt ook Edelstenen ontvangen als cadeaus van andere spelers en Uitdagingsprijzen, door mee te werken aan Habitica, of je te abonneren.</string>
-    <string name="clear_cache_description">Om het cachegeheugen te wissen open je de instellingen van je telefoon en ga je naar opslag &gt; apps &gt; Habitica. Klik dan op cachegeheugen legen.</string>
+\nJe kunt ook Edelstenen ontvangen als cadeaus van andere spelers en Uitdagingsprijzen, door mee te werken aan Emberkeep, of je te abonneren.</string>
+    <string name="clear_cache_description">Om het cachegeheugen te wissen open je de instellingen van je telefoon en ga je naar opslag &gt; apps &gt; Emberkeep. Klik dan op cachegeheugen legen.</string>
     <string name="inbox_messages_title_single">Nieuw bericht van %1$s</string>
     <string name="animal_tail">Dierenstaart</string>
     <string name="avatar_accent">Accent</string>
@@ -1133,7 +1133,7 @@
     <string name="could_not_find_user">Speler kon niet worden gevonden</string>
     <string name="manual_sync_restart">Handmatig synchroniseren of herstarten</string>
     <string name="purchasedEquipmentDescription">Uitrusting kan praktisch of gewoon modieus zijn. Verhoog je Statistieken om allerlei voordelen voor je Personage te krijgen</string>
-    <string name="habitica_questions">Vragen over Habitica</string>
+    <string name="habitica_questions">Vragen over Emberkeep</string>
     <string name="hatch_pet">Huisdier uitbroeden</string>
     <string name="manual_sync_restart_description">Soms werkt de app de inhoud niet automatisch bij. Probeer naar beneden te swipen om de app te verversen of sluit de app en start hem opnieuw op.</string>
     <string name="update_app">Update de app</string>
@@ -1203,7 +1203,7 @@
     <string name="visit_the_market">Marktplaats bezoeken</string>
     <string name="participating">Deelnemer</string>
     <string name="category">Categorie</string>
-    <string name="server_custom_address_hint">bijv. customserver.habitica.com</string>
+    <string name="server_custom_address_hint">bijv. customserver.emberkeep.com</string>
     <string name="theme_color">Themakleur</string>
     <string name="free">GRATIS</string>
     <string name="action_end_challenge">Uitdaging beëindigen</string>
@@ -1290,8 +1290,8 @@
         <item quantity="one">elke week</item>
         <item quantity="other">elke %d weken</item>
     </plurals>
-    <string name="create_guild_description">Om een gilde aan te maken, log je in op de Habitica-website en tik je vervolgens op de knop \"Aanmaken\" op het scherm \"Mijn gilden\".</string>
-    <string name="end_challenge_description">Om een uitdaging te beëindigen, log je in op de Habitica-website en tik je op de knop \'Uitdaging beëindigen\' aan de rechterkant van het scherm van de uitdaging.</string>
+    <string name="create_guild_description">Om een gilde aan te maken, log je in op de Emberkeep-website en tik je vervolgens op de knop \"Aanmaken\" op het scherm \"Mijn gilden\".</string>
+    <string name="end_challenge_description">Om een uitdaging te beëindigen, log je in op de Emberkeep-website en tik je op de knop \'Uitdaging beëindigen\' aan de rechterkant van het scherm van de uitdaging.</string>
     <string name="won_achievement_description"><b>%s</b> heeft jou uitgeroepen tot winnaar! Je overwinning is opgenomen in je Prestaties.</string>
     <string name="won_achievement_description_noname">Je bent uitgeroepen tot winnaar! Je overwinning is opgenomen in je Prestaties.</string>
     <string name="claim_x_gems">Claim %d edelstenen</string>
@@ -1314,7 +1314,7 @@
     <string name="my_account">Mijn Account</string>
     <string name="login_methods">Manieren om in te loggen</string>
     <string name="user_is_blocked_explanation">Een geblokkeerde gebruiker kan je geen privé berichten meer sturen maar je kunt diens berichten nog wel in de herberg of gilde zien</string>
-    <string name="login_disclaimer">Door u aan te melden, geeft u aan dat u de <a href="https://habitica.com/static/terms">Algemene Voorwaarden</a> en <a href="https://habitica.com/static/privacy">Privacybeleid</a> hebt gelezen en hiermee akkoord gaat.</string>
+    <string name="login_disclaimer">Door u aan te melden, geeft u aan dat u de <a href="https://emberkeep.com/static/terms">Algemene Voorwaarden</a> en <a href="https://emberkeep.com/static/privacy">Privacybeleid</a> hebt gelezen en hiermee akkoord gaat.</string>
     <string name="sidebar_teams">Teams</string>
     <string name="no_longer_available">Niet meer beschikbaar</string>
     <string name="background_filters">Achtergrond Filters</string>
@@ -1355,7 +1355,7 @@
     <string name="open_profile">Profiel Openen</string>
     <string name="preference_push_joined_group_plan_mention">\@Mentions in groepsabonnementen</string>
     <string name="widget_add_task">Taak Toevoegen (1)</string>
-    <string name="widget_add_task_multi">Habitica Taken Toevoegen</string>
+    <string name="widget_add_task_multi">Emberkeep Taken Toevoegen</string>
     <string name="popular">Populair</string>
     <string name="mute_user">Speler Dempen</string>
     <string name="thanks_for_subscribing">Bedankt voor abonneren</string>
@@ -1370,7 +1370,7 @@
     <string name="unlock_gear_and_skills">Ontgrendel %s uitrusting en vaardigheden</string>
     <string name="rogues">Schurken</string>
     <string name="auth_unknown_error">Onbekende fout tijdens authenticatie.</string>
-    <string name="open_habitica_website">Habitica Website Openen</string>
+    <string name="open_habitica_website">Emberkeep Website Openen</string>
     <string name="gem_cap">Limiet Edelstenen</string>
     <string name="show_me">Laat het me zien</string>
     <string name="armoire_rate_experience_title">20% Ervaringspunten</string>
@@ -1383,7 +1383,7 @@
     <string name="exclusive_items_await">Er staan wachten exclusief voorwerpen en cadeau\'s voor je</string>
     <string name="sub_perk">ABONNEMENTSVOORDEEL</string>
     <string name="widget_dailies_count">Dagelijkse samenvatting</string>
-    <string name="rebirth_enabled_description">Gebruik de Bol der Hergeboorte om je Habitica avontuur nieuw leven in te blazen als je het gevoel hebt dat je alles bereikt hebt! Begin opnieuw bij level 1 met je huidige taken, Prestaties, and Huisdieren, door dit speciale voorwerp van de Marktplaats te gebruiken.</string>
+    <string name="rebirth_enabled_description">Gebruik de Bol der Hergeboorte om je Emberkeep avontuur nieuw leven in te blazen als je het gevoel hebt dat je alles bereikt hebt! Begin opnieuw bij level 1 met je huidige taken, Prestaties, and Huisdieren, door dit speciale voorwerp van de Marktplaats te gebruiken.</string>
     <string name="rebirth_achievement_title">Je bent Herboren!</string>
     <string name="rebirth_achievement_description">Je bent een nieuw avontuur begonnen! Dit is Wedergeboorte nummer %1$d voor jouw, en het hoogste level dat je hebt behaald is %2$d.</string>
     <string name="rebirth_achievement_description_max">Je bent een nieuw avontuur begonnen! Dit is Wedergeboorte nummer %1$d voor jouw, en het hoogste level dat je hebt behaald is %2$d of hoger.</string>

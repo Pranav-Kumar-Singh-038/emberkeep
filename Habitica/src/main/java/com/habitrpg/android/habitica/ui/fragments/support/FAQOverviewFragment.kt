@@ -400,7 +400,7 @@ class FAQOverviewFragment : BaseMainFragment<FragmentFaqOverviewBinding>() {
             collapsibleItems.add(
                 SearchableFAQItem.CollapsibleItem(
                     title = getString(R.string.contributor_tiers),
-                    subtitle = "Habitica helpers",
+                    subtitle = "Emberkeep helpers",
                     description = getString(R.string.contrib_tier_description),
                     collapsibleSection = section,
                 ),

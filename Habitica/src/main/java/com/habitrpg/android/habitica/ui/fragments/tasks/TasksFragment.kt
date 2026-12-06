@@ -55,7 +55,7 @@ class TasksFragment :
     ): FragmentViewpagerBinding = FragmentViewpagerBinding.inflate(inflater, container, false)
 
     private var refreshItem: MenuItem? = null
-    internal var viewFragmentsDictionary: MutableMap<Int, TaskRecyclerViewFragment>? = WeakHashMap()
+    internal var viewFragmentsDictionary: MutableMap<Int, Fragment>? = WeakHashMap()
 
     private var filterMenuItem: MenuItem? = null
     private var searchView: SearchView? = null
@@ -63,7 +63,7 @@ class TasksFragment :
 
     private val activeFragment: TaskRecyclerViewFragment?
         get() {
-            var fragment = viewFragmentsDictionary?.get(binding?.viewPager?.currentItem)
+            var fragment = viewFragmentsDictionary?.get(binding?.viewPager?.currentItem) as? TaskRecyclerViewFragment
             if (fragment == null) {
                 if (isAdded) {
                     fragment =
@@ -126,7 +126,7 @@ class TasksFragment :
 
     override fun onResume() {
         super.onResume()
-        bottomNavigation?.activeTaskType = getActiveTaskType()
+        bottomNavigation?.selectedPosition = binding?.viewPager?.currentItem ?: 0
         binding?.viewPager?.currentItem = binding?.viewPager?.currentItem ?: 0
         bottomNavigation?.listener = this
         lifecycleScope.launchCatching {
@@ -244,18 +244,19 @@ class TasksFragment :
         binding?.viewPager?.adapter =
             object : FragmentStateAdapter(fragmentManager, lifecycle) {
                 override fun createFragment(position: Int): Fragment {
-                    val fragment: TaskRecyclerViewFragment =
+                    val fragment: Fragment =
                         when (position) {
                             0 -> TaskRecyclerViewFragment.newInstance(context, TaskType.HABIT)
                             1 -> TaskRecyclerViewFragment.newInstance(context, TaskType.DAILY)
+                            2 -> TaskRecyclerViewFragment.newInstance(context, TaskType.TODO)
                             3 -> RewardsRecyclerviewFragment.newInstance(context, TaskType.REWARD, true)
-                            else -> TaskRecyclerViewFragment.newInstance(context, TaskType.TODO)
+                            else -> CalendarFragment.newInstance()
                         }
                     viewFragmentsDictionary?.put(position, fragment)
                     return fragment
                 }
 
-                override fun getItemCount(): Int = 4
+                override fun getItemCount(): Int = 5
             }
 
         binding?.viewPager?.registerOnPageChangeCallback(
@@ -276,7 +277,8 @@ class TasksFragment :
     private fun updateFilterIcon(taskType: TaskType?) {
         val filterCount = viewModel.filterCount(taskType)
 
-        filterMenuItem?.isVisible = taskType != TaskType.REWARD
+        filterMenuItem?.isVisible = taskType != null && taskType != TaskType.REWARD
+        searchMenuItem?.isVisible = taskType != null
         if (filterCount == 0) {
             filterMenuItem?.setIcon(R.drawable.ic_action_filter_list)
             context?.let {
@@ -346,7 +348,7 @@ class TasksFragment :
                     }
                     if (activeTutorialFragments.size == 1) {
                         val fragment =
-                            viewFragmentsDictionary?.get(indexForTaskType(activeTutorialFragments[0]))
+                            viewFragmentsDictionary?.get(indexForTaskType(activeTutorialFragments[0])) as? TaskRecyclerViewFragment
                         if (fragment?.tutorialTexts != null && context != null) {
                             val finalText = context?.getString(R.string.tutorial_tasks_complete)
                             if (!fragment.tutorialTexts.contains(finalText) && finalText != null) {
@@ -415,7 +417,7 @@ class TasksFragment :
 
                 val index = indexForTaskType(taskType)
                 if (index != -1) {
-                    val fragment = viewFragmentsDictionary?.get(index)
+                    val fragment = viewFragmentsDictionary?.get(index) as? TaskRecyclerViewFragment
                     fragment?.binding?.recyclerView?.scrollToPosition(0)
                 }
             }
@@ -445,7 +447,7 @@ class TasksFragment :
     private fun indexForTaskType(taskType: TaskType?): Int {
         if (taskType != null) {
             for (index in 0 until (viewFragmentsDictionary?.size ?: 0)) {
-                val fragment = viewFragmentsDictionary?.get(index)
+                val fragment = viewFragmentsDictionary?.get(index) as? TaskRecyclerViewFragment
                 if (fragment != null && taskType == fragment.className) {
                     return index
                 }
@@ -488,6 +490,12 @@ class TasksFragment :
 
     override fun onAdd(taskType: TaskType) {
         openNewTaskActivity(taskType)
+    }
+
+    override fun onCalendarSelected() {
+        binding?.viewPager?.currentItem = 4
+        searchMenuItem?.collapseActionView()
+        updateFilterIcon(null)
     }
 
     private fun updateBoardDisplay() {

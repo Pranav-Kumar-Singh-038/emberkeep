@@ -33,7 +33,7 @@
     <string name="preference_push_invited_to_quest">Pozvani na Pustolovinu</string>
     <!--Adding tasks-->
     <string name="about_libraries">Knjižnice</string>
-    <string name="about_habitica_open_source">Habitica je dostupna u obliku otvorenog izvora na Githubu</string>
+    <string name="about_habitica_open_source">Emberkeep je dostupna u obliku otvorenog izvora na Githubu</string>
     <string name="about_rate_our_app">Ocijeni našu Aplikaciju</string>
     <string name="about_give_us_feedback">Pošalji nam povratnu informaciju!</string>
     <string name="about_bugreport">Prijavi Grešku</string>
@@ -244,9 +244,9 @@
     <string name="add_invites">Dodaj Pozivnice</string>
     <string name="email">Email</string>
     <string name="share_using">Podijeli koristeći</string>
-    <string name="share_levelup">Došao/la sam do razine %d u aplikaciji #Habitica poboljšavajući svoje navike u stvarnom životu!</string>
-    <string name="share_hatched">Upravo sam izlegao/la %1$s %2$s ljubimca u aplikaciji #Habitica izvršavajući svoje zadatke u stvarnom životu!</string>
-    <string name="share_raised">Upravo sam dobio/la %1$s životinju za jahanje u aplikaciji #Habitica izvršavanjem svojih zadataka u stvarnom životu!</string>
+    <string name="share_levelup">Došao/la sam do razine %d u aplikaciji #Emberkeep poboljšavajući svoje navike u stvarnom životu!</string>
+    <string name="share_hatched">Upravo sam izlegao/la %1$s %2$s ljubimca u aplikaciji #Emberkeep izvršavajući svoje zadatke u stvarnom životu!</string>
+    <string name="share_raised">Upravo sam dobio/la %1$s životinju za jahanje u aplikaciji #Emberkeep izvršavanjem svojih zadataka u stvarnom životu!</string>
     <string name="open_in_store">Otvori Trgovinu Play</string>
     <string name="change_class_confirmation">Želite li promijeniti klasu za 3 Dragulja\?</string>
     <string name="change_class_equipment_warning">Ovo će vam vratiti sve bodove statistike, zamijeniti otključanu opremu u dućanima i promijeniti vaše dostupne vještine.</string>
@@ -274,9 +274,9 @@
     <string name="add_todo">Dodaj Obavezu</string>
     <string name="add_reward">Dodaj Nagradu</string>
     <string name="all_dailies_completed">Izvršili ste sve svoje dnevne zadatke. Bravo!</string>
-    <string name="widget_habit_button">Habitica Radi Naviku</string>
-    <string name="widget_dailies">Habitica Dnevni zadaci</string>
-    <string name="widget_todo_list">Habitica Spisak Obaveza</string>
+    <string name="widget_habit_button">Emberkeep Radi Naviku</string>
+    <string name="widget_dailies">Emberkeep Dnevni zadaci</string>
+    <string name="widget_todo_list">Emberkeep Spisak Obaveza</string>
     <string name="google_services_missing">Nije bilo moguće pronaći usluge Google Playa.</string>
     <string name="gem_purchase_toolbartitle">Kupi</string>
     <string name="gem_purchase_title">Kupovina Dragulja podržava razvojne programere i pomaže u održavanju Habitice</string>
@@ -296,7 +296,7 @@
     <string name="belongs_to_challenge">Pripada Izazovu</string>
     <string name="has_reminder">Ima Podsjetnik</string>
     <string name="has_tag">Ima Oznaku</string>
-    <string name="subscribe_title">Pretplatom podržavate naš mali tim i pomažete da Habitica nastavi raditi</string>
+    <string name="subscribe_title">Pretplatom podržavate naš mali tim i pomažete da Emberkeep nastavi raditi</string>
     <string name="subscribe_prompt">Pretplatom ostanite motivirani uz još više nagrada</string>
     <string name="subscribe_listitem1">Besplatni Mjesečni Dragulji</string>
     <string name="subscribe_listitem2">Mjesečni Mistični Pješčani sat</string>
@@ -465,7 +465,7 @@
     <string name="fix_character_values">Popravi Vrijednosti Lika</string>
     <string name="saving">Spremanje</string>
     <string name="forgot_password_title">Pošalji Poveznicu za Resetiranje Lozinke putem email-a</string>
-    <string name="forgot_password_description">Unesite svoje korisničko ime ili email adresu koju ste koristili pri registraciji svog Habitica računa.</string>
+    <string name="forgot_password_description">Unesite svoje korisničko ime ili email adresu koju ste koristili pri registraciji svog Emberkeep računa.</string>
     <string name="forgot_password_confirmation">Ako imamo spremljen vaš email, upute za postavljanje nove zaporke su vam poslane na email adresu.</string>
     <string name="ok">OK</string>
     <string name="profile">Profil</string>
@@ -513,7 +513,7 @@
     <string name="check_into_inn">Prijavi se u Krčmu</string>
     <string name="community_guidelines">Smjernice Zajednice</string>
     <string name="view_community_guidelines">Pogledaj Smjernice Zajednice</string>
-    <string name="guidelines_description">Habitica pokušava stvoriti ugodno okruženje za igrače svih dobi i pozadina. Ako imate bilo kakvih pitanja, slobodno pogledajte naše smjernice.</string>
+    <string name="guidelines_description">Emberkeep pokušava stvoriti ugodno okruženje za igrače svih dobi i pozadina. Ako imate bilo kakvih pitanja, slobodno pogledajte naše smjernice.</string>
     <string name="helpful_links">Korisne Poveznice</string>
     <string name="view_faq">Pogledaj FAQ</string>
     <string name="report_bug">Prijavi Grešku</string>
@@ -586,8 +586,8 @@
     <string name="two_handed">Dvoručni</string>
     <string name="usernamePromptTitle">Vrijeme je za postaviti vaše korisničko ime!</string>
     <string name="usernamePromptBody">Imena za prijavljivanje su sada jedinstvena korisnička imena koja će biti vidljiva pokraj vašeg imena za prikazivanje i koja će biti korištena u pozivnicama, @spomenima u razgovorima i porukama.</string>
-    <string name="usernamePromptWiki">Ako želite naučiti više o ovoj promjeni, <a href="https://habitica.wikia.com/wiki/Player_Names">posjetite našu wiki stranicu.</a></string>
-    <string name="usernamePromptDisclaimer">Korisnička imena se trebaju pridržavati naših <a href="https://habitica.com/static/terms">Uvjeta pružanja usluga</a> i <a href="https://habitica.com/static/community-guidelines">Smjernica za zajednicu</a>. Ako prethodno niste postavili svoje korisničko ime, ono je automatski generirano.</string>
+    <string name="usernamePromptWiki">Ako želite naučiti više o ovoj promjeni, <a href="https://emberkeep.wikia.com/wiki/Player_Names">posjetite našu wiki stranicu.</a></string>
+    <string name="usernamePromptDisclaimer">Korisnička imena se trebaju pridržavati naših <a href="https://emberkeep.com/static/terms">Uvjeta pružanja usluga</a> i <a href="https://emberkeep.com/static/community-guidelines">Smjernica za zajednicu</a>. Ako prethodno niste postavili svoje korisničko ime, ono je automatski generirano.</string>
     <string name="confirm_username_title">Jeste li sigurni da želite potvrditi svoje trenutno korisničko ime\?</string>
     <string name="confirm_username_description">Potvrđivanje vašeg korisničkog imena će ga učiniti javnim za pozivnice, @spomene i poruke. Možete promijeniti svoje korisničko ime u postavkama bilo kada.</string>
     <string name="cancel">Otkaži</string>
@@ -700,7 +700,7 @@
     <string name="assigned_stat">Dodijeljena Statistika</string>
     <string name="preference_push_important_announcements">Važne Objave</string>
     <string name="register_btn_fb">Registrirajte se uz Facebook</string>
-    <string name="month_reminder_text">Ponekad je svježi počinak najbolja opcija, Habitica može pomoći!</string>
+    <string name="month_reminder_text">Ponekad je svježi počinak najbolja opcija, Emberkeep može pomoći!</string>
     <string name="empty_description_todos_filtered">Nema Obaveza vidljivih uz vaše trenutne filtere.</string>
     <string name="empty_title_todos_filtered">Nema Obaveza</string>
     <string name="no_notifications_title">Nema novih poruka!</string>
@@ -709,7 +709,7 @@
     <string name="reloaded_content">Ponovno Učitan Sadržaj</string>
     <string name="insufficientGoldTitle">Nemate dovoljno Zlata</string>
     <string name="join_party_description_guild">Dajte korisničko ime prijatelju ili odi u %s da upoznate potencijalne prijatelje!</string>
-    <string name="gift_confirmation_text_sub_g1g1">Poslali ste %1$s Habitica pretplatu na %2$s mjeseca/i i ista pretplata je primijenjena na vašem računu u našoj \"Pokloni jednu - Dobij jednu\" promociji!</string>
+    <string name="gift_confirmation_text_sub_g1g1">Poslali ste %1$s Emberkeep pretplatu na %2$s mjeseca/i i ista pretplata je primijenjena na vašem računu u našoj \"Pokloni jednu - Dobij jednu\" promociji!</string>
     <string name="gift_confirmation_text_sub">Poslali ste @%1$s %2$s-mjesečnu pretplatu na Habiticu.</string>
     <string name="unallocated_stats_points">Imate <b>%1$s neraspodjeljenih bodova statistike</b></string>
     <string name="new_subscriber_item">Imate nove <b>Mistične Predmete</b></string>
@@ -731,7 +731,7 @@
     <string name="update_available">Dostupno ažuriranje: %1$s (%2$d)</string>
     <string name="need_help_header_description">Objavite poruku u %s da drugi igrači mogu odgovoriti na vaša pitanja.</string>
     <string name="need_more_help">Trebate još pomoći\?</string>
-    <string name="report_explanation">**Samo** prijavite objave koje krše [Smjernice zajednice] (https://habitica.com/static/community-guidelines) i/ili [Pravila o korištenju] (https://habitica.com/static/terms). Neprikladne prijave objava ti mogu dati prekršaj.</string>
+    <string name="report_explanation">**Samo** prijavite objave koje krše [Smjernice zajednice] (https://emberkeep.com/static/community-guidelines) i/ili [Pravila o korištenju] (https://emberkeep.com/static/terms). Neprikladne prijave objava ti mogu dati prekršaj.</string>
     <string name="special_items">Posebni predmeti</string>
     <string name="party_challenges">Sudjelujete u Izazovu Grupe</string>
     <string name="reset_counter">Resetiraj Brojač</string>
@@ -853,7 +853,7 @@
     <string name="reject">Odbij</string>
     <string name="see_other_options">Pogledajte Ostale opcije</string>
     <string name="gems_gift_description">Želite li darovati sjajnu lovinu Dragulja nekom drugom\?</string>
-    <string name="gift_gems_disclaimer">Habitica nikad neće insistirati da poklonite dragulje drugim igračima. Moljenje ljudi za dragulje je prekršaj Smjernica Zajednice i treba biti prijavljeno na admin@habitica.com.</string>
+    <string name="gift_gems_disclaimer">Emberkeep nikad neće insistirati da poklonite dragulje drugim igračima. Moljenje ljudi za dragulje je prekršaj Smjernica Zajednice i treba biti prijavljeno na admin@emberkeep.com.</string>
     <string name="joinedChallengeDescription">Testirali ste se pridružujući se Izazovu!</string>
     <string name="profile_send_message">Pošalji
 \nPoruku</string>
@@ -881,7 +881,7 @@
     <string name="resubscribe_description">Želite li nastaviti sa svojim prednostima\? Možete započeti novu pretplatu prije nego ova istekne kako bi vaše prednosti ostale aktivne.</string>
     <string name="subscription_credit">Pretplatnički Kredit</string>
     <string name="cancel_subscription_group_plan">Imate besplatnu pretplatu jer ste član Grupe ili Klana koji ima Grupni Plan. Ovo će isteći ako ih napustite ili ako je Grupni plan ukinut od vlasnika. Bilo koji mjeseci dodatnog kredita pretplate će se primijeniti na kraju Grupnog Plana.</string>
-    <string name="cancel_subscription_group_plan_owner">Imate besplatnu pretplatu jer ste vlasnik Grupe ili Klana koji ima Grupni Plan. Ovo će isteći ako otkažete plan. Bilo koji mjeseci dodatnog kredita pretplate će biti primijenjeni na kraju Grupnog Plana. Možete otkazati sa Habitica web stranice.</string>
+    <string name="cancel_subscription_group_plan_owner">Imate besplatnu pretplatu jer ste vlasnik Grupe ili Klana koji ima Grupni Plan. Ovo će isteći ako otkažete plan. Bilo koji mjeseci dodatnog kredita pretplate će biti primijenjeni na kraju Grupnog Plana. Možete otkazati sa Emberkeep web stranice.</string>
     <string name="member">Član</string>
     <string name="promo_g1g1_description">Poklonite pretplatu sad i dobit ćete istu pretplatu za sebe besplatno!</string>
     <string name="sale">Rasprodaja</string>
@@ -908,7 +908,7 @@
     <string name="learn_more">Saznaj više</string>
     <string name="purchase_from_timetravel_shop">Možete kupiti ovaj ukras iz Dućana Putnika kroz Vrijeme</string>
     <string name="preference_email_subscription_reminder">Podsjetnici Pretplate</string>
-    <string name="preference_email_onboarding">Pomoć s postavljanjem vašeg Habitica Računa</string>
+    <string name="preference_email_onboarding">Pomoć s postavljanjem vašeg Emberkeep Računa</string>
     <string name="skill_unlocks_at">Vještina se otključava pri razini %d</string>
     <string name="locked">Zaključano</string>
     <string name="unlock_previous">Otključaj završavanjem Pustolovine %d</string>
@@ -951,7 +951,7 @@
     <string name="hourglasses_description">Mistični Pješčani satovi iznimno su rijetka valuta koju možete dobiti samo pretplatom na Habiticu. Možete ih iskoristiti u Dućanu Vremenskih Putnika za kupnju starih setova Opreme za Pretplatnike, ekskluzivnih Ljubimaca, Jahaćih životinja, animiranih Pozadina ili čak posebnih Pustolovina! Ove dodatne pogodnosti sjajan su način da ostanete motivirani tijekom cijele godine i nagradite se za dobro obavljen posao.
 \n
 \nPretplatnici dobivaju Mistični pješčani sat na početku svakog mjeseca u kojem imaju pogodnosti pretplate, zajedno s hrpom drugih pogodnosti. Obavezno provjerite naše opcije pretplate ako vas zanima što Vremenski Putnici nude!</string>
-    <string name="gems_description">Dragulji su valuta kupljena pravim novcem koji vam daju da kupujete dodatni sadržaj u Habitici, te su jedan od glavnih izvora financijske podrške za Habitica tim odmah kraj pretplata.
+    <string name="gems_description">Dragulji su valuta kupljena pravim novcem koji vam daju da kupujete dodatni sadržaj u Habitici, te su jedan od glavnih izvora financijske podrške za Emberkeep tim odmah kraj pretplata.
 \n
 \nSav sadržaj kupljen kroz Dragulje je samo kozmetički ili se može dobiti besplatno vremenom.
 \n
@@ -1015,7 +1015,7 @@
     <string name="feedPet_title">Nahrani ljubimca</string>
     <string name="purchase_equipment_title">Kupi Opremu</string>
     <string name="wacky">Ćaknuti</string>
-    <string name="habitica_questions">Habitica Pitanja</string>
+    <string name="habitica_questions">Emberkeep Pitanja</string>
     <string name="feedPet_description">Dovršite zadatke kako biste dobili hranu! Možete njome hraniti svog ljubimca u Ljubimci i Jahaće Životinje</string>
     <string name="adventure_guide_description_new">Ispunite ove ciljeve i zaradit ćete &lt;b&gt;5 Postignuća&lt;/b&gt; i &lt;font color=#EE9109&gt;&lt;b&gt;100 Zlata&lt;/b&gt;&lt;/font&gt; kada završite!</string>
     <string name="fedPetTitle">Nahranili Ljubimca</string>
@@ -1031,11 +1031,11 @@
     <string name="hurray">Hura!</string>
     <string name="theme_color">Boja Teme</string>
     <string name="block_user">Blokiraj Igrača</string>
-    <string name="survey_title">Upitnik Habitica igračima</string>
+    <string name="survey_title">Upitnik Emberkeep igračima</string>
     <string name="block">Blokiraj</string>
     <string name="something_new">Novo</string>
     <string name="leave_delete_task">Napusti i Izbriši Zadatak</string>
-    <string name="login_disclaimer">Prijavljivanjem, ukazujete da ste pročitali i slažete se s <a href="https://habitica.com/static/terms">Uvjetima pružanja usluge</a> i <a href="https://habitica.com/static/privacy">Pravilima o privatnosti.</a></string>
+    <string name="login_disclaimer">Prijavljivanjem, ukazujete da ste pročitali i slažete se s <a href="https://emberkeep.com/static/terms">Uvjetima pružanja usluge</a> i <a href="https://emberkeep.com/static/privacy">Pravilima o privatnosti.</a></string>
     <string name="leave_delete_x_tasks">Napusti i Izbriši %d Zadataka</string>
     <string name="empty_discover_description">Krenite do Otkrij kartice da pronađete neke kojima se možete pridružiti!</string>
     <string name="six_months_one_time">6 Mjeseci</string>
@@ -1070,10 +1070,10 @@
     <string name="create_guild">Stvori Klan</string>
     <string name="won_achievement_description_noname">Odabrani ste za pobjednika! Vaša pobjeda je zapisana u vašim Postignućima.</string>
     <string name="action_end_challenge">Završi Izazov</string>
-    <string name="create_guild_description">Da stvorite Klan, prijavi se na Habitica stranicu te stisnite “Stvori” gumb na ekranu “Moji Klanovi” .</string>
+    <string name="create_guild_description">Da stvorite Klan, prijavi se na Emberkeep stranicu te stisnite “Stvori” gumb na ekranu “Moji Klanovi” .</string>
     <string name="claim_x_gems">Primi %d Dragulja</string>
     <string name="g1g1_promo_info_prompt">U čast sezone darovanja vraćamo vrlo posebnu promociju. Sad kada nekome poklonite pretplatu, dobit ćete istu pretplatu sami besplatno!</string>
-    <string name="end_challenge_description">Da završite Izazov, prijavite se na Habitica stranicu te pritisnite “Završi Izazov” gumb desno od ekrana Izazov.</string>
+    <string name="end_challenge_description">Da završite Izazov, prijavite se na Emberkeep stranicu te pritisnite “Završi Izazov” gumb desno od ekrana Izazov.</string>
     <string name="you_won_challenge">Pobijedili ste u Izazovu</string>
     <string name="congratulations">Svaka čast!</string>
     <string name="g1g1_promo_info_instructions">Dotaknite ‘Pokloni Pretplatu’ i upišite korisničko ime računa kojemu želite pokloniti. Tada, odaberite grupu pretplate koju želite pokloniti i naplatite. Vaš račun će automatski biti nagrađen istom razinom pretplate koji ste upravo poklonili.</string>
@@ -1131,10 +1131,10 @@
     <string name="compact">Kompaktno</string>
     <string name="minimal">Minimalno</string>
     <string name="trillion_abbrev">bln.</string>
-    <string name="push_notification_system_settings_reminders">Dopusti Habitica obavijesti u aplikaciji Postavke za primanje podsjetnika</string>
+    <string name="push_notification_system_settings_reminders">Dopusti Emberkeep obavijesti u aplikaciji Postavke za primanje podsjetnika</string>
     <string name="push_notification_system_settings_title">Obavijesti Onemogućene</string>
     <string name="enable_notifications">Omogući Obavijesti</string>
-    <string name="push_notification_system_settings_description">Dopusti Habitica obavijesti u aplikaciji Postavke za primanje push obavijesti</string>
+    <string name="push_notification_system_settings_description">Dopusti Emberkeep obavijesti u aplikaciji Postavke za primanje push obavijesti</string>
     <string name="title">Naslov</string>
     <string name="positive_sentence">pozitivna</string>
     <string name="negative_sentence">negativna</string>
@@ -1145,7 +1145,7 @@
     <string name="armoireFood_new">Prekopate po Ormaru i pronađete hranu. Što ona radi ovdje\?</string>
     <string name="sell_no_price">Prodaj</string>
     <string name="create_new_party">Stvori novu grupu</string>
-    <string name="habitica_official">Službena Habitica</string>
+    <string name="habitica_official">Službena Emberkeep</string>
     <string name="academics">Obrazovanje</string>
     <string name="creativity">Kreativnost</string>
     <string name="level_abbreviated">Raz. %d</string>
@@ -1260,7 +1260,7 @@
     <string name="class_changed_description">Sada možete koristiti %s vještine i kupovati opremu u dućanima. Stječite razine kako biste zaradili bodove vještina koje možete iskoristiti za jačanje svojih vještina.</string>
     <string name="change_class_selected_confirmation">Želite li promijeniti klasu u %1$s\?</string>
     <string name="subscribers_mythic_hourglasses"><i>Pretplatnici dobivaju Mistični pješčani sat unutar prva tri dana u mjesecu.</i></string>
-    <string name="stat_description">Svi Habitica likovi imaju četiri statistike koje utječu na aspekte igranja Habitice.
+    <string name="stat_description">Svi Emberkeep likovi imaju četiri statistike koje utječu na aspekte igranja Habitice.
 \n
 \n**Snaga (SNG)** utječe na kritične pogotke i povećava štetu nanesenu Bossu Pustolovine. Ratnici i Lupeži dobivaju SNG od opreme svoje klase.
 \n
@@ -1273,7 +1273,7 @@
 \nNakon razine 10, zarađujete 1 Bod Statistike na svakoj razini koju osvojite i koji možete staviti u bilo koju statistiku koju želite. Također možete opremiti opremu koja ima različite kombinacije poboljšanja statistike.</string>
     <string name="subscription_credit_canceling">Vaš kredit za pretplatu od <b>+%s</b> mjeseci aktivirat će se nakon otkazivanja</string>
     <string name="fall_promo_info_prompt">Jesenska gala je u punom jeku pa smo mislili da je savršeno vrijeme za Rasprodaju Dragulja! Sada ćete svakom kupnjom dobiti više Dragulja nego ikada prije.</string>
-    <string name="clear_cache_description">Za brisanje predmemorije, otvorite aplikaciju Postavke na telefonu. Idite na Pohrana &gt; Aplikacije &gt; Habitica, zatim dodirnite Očisti Predmemoriju.</string>
+    <string name="clear_cache_description">Za brisanje predmemorije, otvorite aplikaciju Postavke na telefonu. Idite na Pohrana &gt; Aplikacije &gt; Emberkeep, zatim dodirnite Očisti Predmemoriju.</string>
     <string name="death_description">Ali sve ih možete vratiti napornim radom! Sretno — bit ćete odlični.</string>
     <string name="faint_loss_description">Pasti ćete na razinu <b>%1$d</b>, izgubiti <b>%2$d</b> Zlata i slomiti <b>dio opreme</b>... Možete sve to zaraditi natrag napornim radom!</string>
     <string name="health_fitness">Zdravlje + Fitnes</string>
@@ -1422,7 +1422,7 @@
         <item quantity="few">%d Sati</item>
         <item quantity="other"/>
     </plurals>
-    <string name="photo_url_description">Možete prikazati sliku na vašem Habitica profilu kako bi je drugi vidjeli dodavanjem poveznice na sliku ovdje.</string>
+    <string name="photo_url_description">Možete prikazati sliku na vašem Emberkeep profilu kako bi je drugi vidjeli dodavanjem poveznice na sliku ovdje.</string>
     <string name="save_photo_url">Spremi URL Fotografije</string>
     <string name="change_email_description">Ovo je email adresa koju koristite za prijavu u Habiticu, kao i za primanje obavijesti.</string>
     <string name="change_username_description">Korisnička imena moraju imati od 1 do 20 znakova i sadržavati samo slova od a do z, brojeve od 0 do 9, crtice ili podcrte.</string>
@@ -1437,7 +1437,7 @@
     <string name="report_player_toolbar_title">Prijavite %s</string>
     <string name="see_other_sub_options">Vidi ostale opcije pretplate</string>
     <string name="use_on_party">Koristi na Grupi</string>
-    <string name="about_me_description">Dodajte kratak opis o sebi koji će se prikazati na vašem Habitica profilu kada ga drugi pregledaju.</string>
+    <string name="about_me_description">Dodajte kratak opis o sebi koji će se prikazati na vašem Emberkeep profilu kada ga drugi pregledaju.</string>
     <string name="save_about_me">Spremi O Meni</string>
     <string name="item_footer_description">Pogledajte [Dućan](/shops/market) da kupite upravo one stvari koje vam trebaju!</string>
     <string name="exact_alarm_system_settings_reminders">Podsjetnici mogu kasniti jer dozvole nisu omogućene. Dodirnite za pregled i ažuriranje dozvola.</string>
@@ -1475,7 +1475,7 @@
     <string name="food_footer_description">Pogledajte [Dućan](/shops/market) da kupite hranu ili sedlo i trenutačno podignete svog Ljubimca!</string>
     <string name="quest_mechanics_boss_title">Oštećivanje Bossa</string>
     <string name="report_reason_title_challenge">Zašto prijavljujete ovaj izazov\?</string>
-    <string name="report_challenge_explanation">Trebate prijaviti samo izazov koji krši [Smjernice zajednice](https://habitica.com/static/community-guidelines) i/ili [Uvjete korištenja](https://habitica.com/static/terms). Podnošenje lažne prijave kršenje je Habitica Smjernica zajednice.</string>
+    <string name="report_challenge_explanation">Trebate prijaviti samo izazov koji krši [Smjernice zajednice](https://emberkeep.com/static/community-guidelines) i/ili [Uvjete korištenja](https://emberkeep.com/static/terms). Podnošenje lažne prijave kršenje je Emberkeep Smjernica zajednice.</string>
     <string name="report_player_title">Prijavi %s\?</string>
     <string name="report_player">Prijavi Igrača</string>
     <string name="watch_ad_to_hang_on">Pogledajte oglas da izdržite s 1 HP-om!</string>
@@ -1501,7 +1501,7 @@
     <string name="empty_eggs_description">Završi zadatke, Pustolovine s jajima ili krenite do [Dućana](/shops/market) za opskrbu!</string>
     <string name="visit_market">Posjetite Dućan</string>
     <string name="enable_class_description">Odaberite klasu kako biste omogućili vještine, statistike i manu</string>
-    <string name="report_user_explanation">Trebate prijaviti samo igrača koji krši [Smjernice zajednice](https://habitica.com/static/community-guidelines) i/ili [Uvjete korištenja](https://habitica.com/static/terms). Podnošenje lažne prijave kršenje je Habitica Smjernica zajednice.</string>
+    <string name="report_user_explanation">Trebate prijaviti samo igrača koji krši [Smjernice zajednice](https://emberkeep.com/static/community-guidelines) i/ili [Uvjete korištenja](https://emberkeep.com/static/terms). Podnošenje lažne prijave kršenje je Emberkeep Smjernica zajednice.</string>
     <string name="no_x">Bez %s</string>
     <string name="empty_special_description_subscribed">Pristup transformacijskim predmetima dobivate tijekom Sezonskih Gala, a misteriozne kutije s pretplatničkom opremom isporučuju se na početku svakog mjeseca!</string>
     <string name="quests_footer_title">Želite više Pustolovina\?</string>
@@ -1523,8 +1523,8 @@
 \nNapuštanjem grupe također ćete napustiti pustolovinu na kojoj se trenutno nalazite.</string>
     <string name="reset_account_description_new">Izgubit ćete sve svoje razine, zlato i iskustvo. Svi vaši zadaci i njihovi povijesni podaci bit će izbrisani (zadaci iz Izazova će ostati). Izgubit ćete svu opremu, osim predmeta za pretplatnike i besplatnih prigodnih predmeta, ali moći ćete ponovno kupiti. Morat ćete biti odgovarajuće klase da ponovno kupite opremu specifičnu za tu klasu. Zadržat ćete svoju trenutnu klasu, postignuća te ljubimce i jahaće životinje. Za potvrdu resetiranja, upišite svoju zaporku ispod.</string>
     <string name="reset_account_description_no_pw">Izgubit ćete sve svoje razine, zlato i iskustvo. Svi vaši zadaci i njihovi povijesni podaci bit će izbrisani (zadaci iz Izazova će ostati). Izgubit ćete svu opremu, osim predmeta za pretplatnike i besplatnih prigodnih predmeta, ali moći ćete ponovno kupiti. Morat ćete biti odgovarajuće klase da ponovno kupite opremu specifičnu za tu klasu. Zadržat ćete svoju trenutnu klasu, postignuća te ljubimce i jahaće životinje. Za potvrdu resetiranja, upišite RESET ispod.</string>
-    <string name="register_tos_confirm">Pristajete na naše <a href="https://habitica.com/static/terms">Uvjete korištenja</a> i pročitali ste naša <a href="https://habitica.com/static/privacy">Pravila o privatnosti</a>.</string>
-    <string name="report_message_explanation">Trebate prijaviti samo objavu koja krši [Smjernice zajednice](https://habitica.com/static/community-guidelines) i/ili [Uvjete korištenja](https://habitica.com/static/terms). Podnošenje lažne prijave kršenje je Habitica Smjernica zajednice.</string>
+    <string name="register_tos_confirm">Pristajete na naše <a href="https://emberkeep.com/static/terms">Uvjete korištenja</a> i pročitali ste naša <a href="https://emberkeep.com/static/privacy">Pravila o privatnosti</a>.</string>
+    <string name="report_message_explanation">Trebate prijaviti samo objavu koja krši [Smjernice zajednice](https://emberkeep.com/static/community-guidelines) i/ili [Uvjete korištenja](https://emberkeep.com/static/terms). Podnošenje lažne prijave kršenje je Emberkeep Smjernica zajednice.</string>
     <string name="use_skill">Koristi Vještinu</string>
     <string name="item_footer_title">Ne dobivate pravi %s od zadataka\?</string>
     <string name="quests_footer_description">Pogledajte [Dućan pustolovina](/shops/quests) da vidite što je dostupno!</string>
@@ -1533,7 +1533,7 @@
     <string name="quest_mechanics_pausing_description">"Ako se mučite s izvršavanjem Dnevnih zadataka, možete pauzirati štetu u Postavkama kako biste uzeli predah. Time ćete spriječiti Bossa da povrijedi vas ili druge, ali ćete i pauzirati vlastitu štetu. Drugi članovi koji propuste Dnevne zadatke i dalje će uzrokovati štetu, stoga budite oprezni! "</string>
     <string name="subscribe_incentive_text_faint">Uz pretplatu, svaki dan dobivate drugu priliku da ne ostanete bez HP-a</string>
     <string name="quest_mechanics_damage_description">Šteta Bossa izračunava se svaki put kada se član Grupe prijavi tijekom dana. Ta se šteta primjenjuje sljedeći put kada izvršite akciju koja se sinkronizira s poslužiteljem. Šteta Bossa bilježi se u razgovoru vaše Grupe.</string>
-    <string name="g1g1_promo_info_limitations_noutc">Ovo je događaj s ograničenim trajanjem koji počinje %1$s i završava %2$s. Ova promocija vrijedi samo kada darujete drugom Habiticanu. Ako vi ili vaš primatelj poklona već imate pretplatu, darovana pretplata dodat će mjesece kredita koji će biti iskorišteni tek nakon što trenutna pretplata bude otkazana ili istekne.</string>
+    <string name="g1g1_promo_info_limitations_noutc">Ovo je događaj s ograničenim trajanjem koji počinje %1$s i završava %2$s. Ova promocija vrijedi samo kada darujete drugom Emberkeeperu. Ako vi ili vaš primatelj poklona već imate pretplatu, darovana pretplata dodat će mjesece kredita koji će biti iskorišteni tek nakon što trenutna pretplata bude otkazana ili istekne.</string>
     <string name="winter">Zima</string>
     <string name="animal_tails">Životinjski Repovi</string>
     <string name="buy_gems_with_gold">Kupi Dragulje Zlatom</string>
@@ -1611,7 +1611,7 @@
     <string name="try_on_customize">Možete ih isprobati tako da prilagodite svog avatara.</string>
     <string name="max_gem_cap_text_gift">Oni trenutačno započinju s maksimalnim Ograničenjem Dragulja</string>
     <string name="gem_cap_extra">%1$d/%2$d Ograničenje Dragulja</string>
-    <string name="open_habitica_website">Otvorite Habitica Web Stranicu</string>
+    <string name="open_habitica_website">Otvorite Emberkeep Web Stranicu</string>
     <string name="subscribe_gems_for_gold_incentive_text">Pretplatite se za kupnju Dragulja Zlatom i primajte ove druge ekskluzivne pogodnosti!</string>
     <string name="no_saddles">Nemate nijedno Sedlo</string>
     <string name="gem_cap">Ograničenje Dragulja</string>

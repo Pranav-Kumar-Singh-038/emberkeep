@@ -312,7 +312,7 @@ class FullProfileActivity : BaseActivity() {
                             ShareAvatarUseCase.RequestValues(
                                 this@FullProfileActivity,
                                 it,
-                                "Check out my avatar on Habitica!",
+                                "Check out my avatar on Emberkeep!",
                                 "avatar_profile",
                             ),
                         )

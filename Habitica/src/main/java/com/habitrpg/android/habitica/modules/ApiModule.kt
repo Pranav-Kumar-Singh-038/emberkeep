@@ -12,6 +12,7 @@ import com.habitrpg.android.habitica.helpers.PerformanceMonitor
 import com.habitrpg.android.habitica.helpers.NotificationsManager
 import com.habitrpg.common.habitica.api.HostConfig
 import com.habitrpg.common.habitica.helpers.KeyHelper
+import com.habitrpg.shared.habitica.models.responses.MaintenanceResponse
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn
@@ -63,13 +64,10 @@ open class ApiModule {
     }
 
     @Provides
-    fun providesMaintenanceApiService(gsonConverter: GsonConverterFactory): MaintenanceApiService {
-        val adapter =
-            Retrofit
-                .Builder()
-                .baseUrl("https://habitica-assets.s3.amazonaws.com/mobileApp/endpoint/")
-                .addConverterFactory(gsonConverter)
-                .build()
-        return adapter.create(MaintenanceApiService::class.java)
-    }
+    fun providesMaintenanceApiService(): MaintenanceApiService =
+        object : MaintenanceApiService {
+            override suspend fun getMaintenanceStatus(): MaintenanceResponse? = null
+
+            override suspend fun getDepricationStatus(): MaintenanceResponse? = null
+        }
 }

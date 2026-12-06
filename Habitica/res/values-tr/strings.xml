@@ -11,7 +11,7 @@
     <string name="SP_APIToken_title">API Anahtarı</string>
     <string name="SP_APIToken_summary">Sizin API Anahtarınız</string>
     <string name="Language_title">Dil</string>
-    <string name="Language_summary">Habitica\'nın dilini değiştirin</string>
+    <string name="Language_summary">Emberkeep\'nın dilini değiştirin</string>
     <string name="PS_contact_title">Benimle iletişime geçin</string>
     <string name="pref_account_header">Hesap</string>
     <string name="pref_first_day_of_the_week_title">Haftanın İlk Günü</string>
@@ -33,7 +33,7 @@
     <string name="preference_push_invited_to_quest">Göreve Davet Edildin</string>
     <!--Adding tasks-->
     <string name="about_libraries">Kütüphaneler</string>
-    <string name="about_habitica_open_source">Habitica Github üzerinde açık kaynak olarak mevcuttur</string>
+    <string name="about_habitica_open_source">Emberkeep Github üzerinde açık kaynak olarak mevcuttur</string>
     <string name="about_rate_our_app">Uygulamamızı Değerlendir</string>
     <string name="about_give_us_feedback">Bize Geribildirim gönder!</string>
     <string name="about_bugreport">Hata Bildir</string>
@@ -209,7 +209,7 @@
     <string name="notification_pet_fed">%s besledin!</string>
     <string name="notification_purchase_reward">Bir ödül satın aldın</string>
     <string name="world_quest">Dünya Görevi</string>
-    <string name="inn_description">Bir molaya mı ihtiyacın var\? Daniel\'in hanında dinlenerek Habitica\'nın bazı oyun mekaniklerini durdur:
+    <string name="inn_description">Bir molaya mı ihtiyacın var\? Daniel\'in hanında dinlenerek Emberkeep\'nın bazı oyun mekaniklerini durdur:
 \n
 \n• Tamamlanmamış günlük işlerin sana zarar vermez
 \n• (Canavarlar takım üyelerinin yapmadığı görevlerden kaynaklı hasar verebilir)
@@ -239,14 +239,14 @@
     <string name="invite_existing_users">Mevcut Kullanıcıları Davet Et</string>
     <string name="send">Gönder</string>
     <string name="invite">Üye Bul</string>
-    <string name="invite_username_description">Habitica kullanan arkadaşların var ise kullanıcı adları ile davet edebilirsin.</string>
-    <string name="invite_email_description">Bir arkadaşın gönderdiğin e-posta ile Habitica\'ya katılırsa otomatik olarak takımına davet edilecektir!</string>
+    <string name="invite_username_description">Emberkeep kullanan arkadaşların var ise kullanıcı adları ile davet edebilirsin.</string>
+    <string name="invite_email_description">Bir arkadaşın gönderdiğin e-posta ile Emberkeep\'ya katılırsa otomatik olarak takımına davet edilecektir!</string>
     <string name="add_invites">Davetleri Ekle</string>
     <string name="email">E-posta</string>
     <string name="share_using">Kullanımı paylaş</string>
-    <string name="share_levelup">Gerçek hayatımdaki alışkanlıklarımı geliştirerek Habitica içerisinde %d. seviyeye yükseldim!</string>
-    <string name="share_hatched">Gerçek hayatımdaki alışkanlıklarımı geliştirerek #Habitica içerisinde %1$s %2$s evcil hayvan ürettim!</string>
-    <string name="share_raised">Gerçek hayatımdaki alışkanlıklarımı geliştirerek #Habitica içerisinde %1$s binek kazandım!</string>
+    <string name="share_levelup">Gerçek hayatımdaki alışkanlıklarımı geliştirerek Emberkeep içerisinde %d. seviyeye yükseldim!</string>
+    <string name="share_hatched">Gerçek hayatımdaki alışkanlıklarımı geliştirerek #Emberkeep içerisinde %1$s %2$s evcil hayvan ürettim!</string>
+    <string name="share_raised">Gerçek hayatımdaki alışkanlıklarımı geliştirerek #Emberkeep içerisinde %1$s binek kazandım!</string>
     <string name="open_in_store">Play Store\'da aç</string>
     <string name="change_class_confirmation">3 Elmasa sınıf değiştirmek istediğine emin misin\?</string>
     <string name="change_class_equipment_warning">Bu nitelik puanlarını geri verecek, mağazadan alınan eşyaları değiştirecek ve elindeki yetenekleri değiştirecek.</string>
@@ -256,7 +256,7 @@
     <string name="seasonalShop">Mevsimsel Dükkan</string>
     <string name="empty_inbox">Hiç iletin yok. Bir kullanıcıya açık sohbet mesajlarından yeni bir ileti gönderebilirsin!</string>
     <string name="party_invite">Arkadaşlarını davet ederek kilidini aç</string>
-    <string name="login_incentive">Habitica\'ya düzenli girerek kilidini aç</string>
+    <string name="login_incentive">Emberkeep\'ya düzenli girerek kilidini aç</string>
     <string name="create_account">Bir hesap oluşturarak kilidi aç</string>
     <string name="successful_purchase">%1$s satın alındı</string>
     <string name="chat_message_copied">Mesaj Panoya kopyalandı</string>
@@ -267,38 +267,38 @@
     <string name="choose_recipient_title">Mesaj Alıcısını Seç</string>
     <string name="action_continue">Devam Et</string>
     <string name="invited_to_party">Bir takıma davet edildin!</string>
-    <string name="stats_widget_label">Habitica İstatistikleri</string>
+    <string name="stats_widget_label">Emberkeep İstatistikleri</string>
     <string name="add_task">Görev Ekle</string>
     <string name="add_habit">Alışkanlık Ekle</string>
     <string name="add_daily">Günlük İş Ekle</string>
     <string name="add_todo">Yapılacak İş Ekle</string>
     <string name="add_reward">Ödül Ekle</string>
     <string name="all_dailies_completed">Tüm günlük işlerini tamamladın. Tebrikler!</string>
-    <string name="widget_habit_button">Habitica Alışkanlığı Yap</string>
-    <string name="widget_dailies">Habitica Günlük İşler</string>
-    <string name="widget_todo_list">Habitica Yapılacaklar Listesi</string>
+    <string name="widget_habit_button">Emberkeep Alışkanlığı Yap</string>
+    <string name="widget_dailies">Emberkeep Günlük İşler</string>
+    <string name="widget_todo_list">Emberkeep Yapılacaklar Listesi</string>
     <string name="google_services_missing">Google play services bulunamadı.</string>
     <string name="gem_purchase_toolbartitle">Satın al</string>
-    <string name="gem_purchase_title">Elmas satın almak geliştiricilere destek verir ve Habitica\'nın çalışmaya devam etmesine yardım eder</string>
+    <string name="gem_purchase_title">Elmas satın almak geliştiricilere destek verir ve Emberkeep\'nın çalışmaya devam etmesine yardım eder</string>
     <string name="gem_purchase_subtitle">Elmaslar hesabın için eğlenceli ekstralar satın almanı sağlar</string>
     <string name="gem_purchase_listitem1">Avatarın için havalı kostümler</string>
     <string name="gem_purchase_listitem2">Muhteşem arka planlar</string>
     <string name="gem_purchase_listitem3">Sizi evcil hayvan yumurtası ile ödüllendiren görevler</string>
     <string name="gem_purchase_listitem4">100. seviyeden önce sınıf değiştirme imkânı</string>
-    <string name="support_habitica">Habitica\'ya Destek Ol</string>
+    <string name="support_habitica">Emberkeep\'ya Destek Ol</string>
     <string name="skill_transformation_use">Kullan</string>
     <string name="hatching_market_info">İş tamamlarken doğru eşyalar düşmedi mi? Pazara bir göz at!</string>
     <string name="feeding_market_info">Farklı yiyecek mi lazım? Pazardan satın al!</string>
     <string name="open_market">Pazarı Aç</string>
-    <string name="cds_description">Günlük görevleriniz Habitica\'yı %1$s\'den sonra ilk defa kullanacağınızda sıfırlanacaktır. Bu saatten önce günlük görevlerinizi yaptığınızdan emin olun!</string>
+    <string name="cds_description">Günlük görevleriniz Emberkeep\'yı %1$s\'den sonra ilk defa kullanacağınızda sıfırlanacaktır. Bu saatten önce günlük görevlerinizi yaptığınızdan emin olun!</string>
     <string name="AudioTheme_title">Ses Teması</string>
-    <string name="AudioTheme_summary">Habitica\'nın Ses Temasını Değiştir</string>
+    <string name="AudioTheme_summary">Emberkeep\'nın Ses Temasını Değiştir</string>
     <!--Login Incentives-->
     <string name="see_you_tomorrow">Yarın görüşürüz!</string>
     <string name="belongs_to_challenge">Bir Mücadeleye ait</string>
     <string name="has_reminder">Hatırlatıcı Mevcut</string>
     <string name="has_tag">Etiket Mevcut</string>
-    <string name="subscribe_title">Abone olmak küçük takımımızı destekliyor ve Habitica\'nın çalışmaya devam etmesini sağlıyor</string>
+    <string name="subscribe_title">Abone olmak küçük takımımızı destekliyor ve Emberkeep\'nın çalışmaya devam etmesini sağlıyor</string>
     <string name="subscribe_prompt">Abone olduğunda çok daha fazla ödül kazanarak motive ol</string>
     <string name="subscribe_listitem1">Ücretsiz Aylık Elmaslar</string>
     <string name="subscribe_listitem2">Aylık Mistik Kum Saati</string>
@@ -322,7 +322,7 @@
     <string name="cancel_subscription">Aboneliği İptal Et</string>
     <string name="cancel_subscription_google_description">Artık abone olmak istemiyor musun\? Aboneliğini iptal etme seçeneğini Google Play Store uygulamasındaki Ödemeler ve Abonelikler bölümünde bulabilirsin. İptal işleminden sonra kalan abonelik bakiyen bitiş tarihine eklenecektir.</string>
     <string name="cancel_subscription_notgoogle_description">Artık abone olmak istemiyor musun\? Ödeme yönteminden dolayı, web sitesi üzerinden aboneliğini iptal etmen gerekecek. Bunu yapmak için aşağıdaki tuşa dokun, hesabına giriş yap, sağ üst köşedeki oynatıcı simgesine dokun ve ardından Abonelikler bölümüne git. İptal işleminden sonra kalan abonelik kredin bitiş tarihine eklenecektir. Seni özleyeceğiz!</string>
-    <string name="visit_habitica_website">Habitica Websitesini Ziyaret Et</string>
+    <string name="visit_habitica_website">Emberkeep Websitesini Ziyaret Et</string>
     <string name="current_bonuses">Şu An Sağlanan Faydalar</string>
     <string name="months_subscribed">Abone Olunan Aylar</string>
     <string name="current_hourclasses">Sahip Olunan Mistik Kum Saatleri</string>
@@ -343,11 +343,11 @@
     <string name="official">Resmi</string>
     <string name="challenge">Mücadele</string>
     <string name="not_part_of_a_challenge">Henüz herhangi bir Mücadele katılımcısı değilsin!</string>
-    <string name="join_a_challenge">Listene seçili işler eklemek için bir Mücadeleye katıl, sonra da başarılar ve hatta elmaslar kazanmak için diğer Habiticalılarla yarış!</string>
+    <string name="join_a_challenge">Listene seçili işler eklemek için bir Mücadeleye katıl, sonra da başarılar ve hatta elmaslar kazanmak için diğer Emberkeeplılarla yarış!</string>
     <string name="check_the_public_challenge_tab">\"Herkese Açık\" sekmesine dokunarak kullanıcılar tarafından yaratılmış Mücadelelerden sana en uygun olanını bul!</string>
     <string name="inbox">Mesajların</string>
     <string name="special">Özel</string>
-    <string name="gem_for_gold_description">Habitica\'ya abone olduğun için, her ay Altın karşılığı bir miktar Elmas satın alabilirsin.</string>
+    <string name="gem_for_gold_description">Emberkeep\'ya abone olduğun için, her ay Altın karşılığı bir miktar Elmas satın alabilirsin.</string>
     <string name="gem_shop">Elmas</string>
     <string name="mystery_item">Gizemli Eşya</string>
     <string name="myster_item_notes">Her ay, aboneler gizemli bir eşya alırlar. Bu genelde ayın son haftasından önce açıklanır.</string>
@@ -364,7 +364,7 @@
     <string name="not_owned">Sahip olunmayan</string>
     <string name="login_btn_fb">Facebook ile giriş yap</string>
     <string name="action_back">Geri</string>
-    <string name="welcome_text">Ah, burada yeni olmalısın. Ben Justin, Habitica\'daki rehberin olacağım.
+    <string name="welcome_text">Ah, burada yeni olmalısın. Ben Justin, Emberkeep\'daki rehberin olacağım.
 \n
 \nİlk olarak, seni ne diye çağıralım\? Seçtiğim ismi istediğin gibi değiştirebilirsin. Kararını verdiğinde avatarını yaratacağız!</string>
     <string name="randomize">Rastgele</string>
@@ -395,8 +395,8 @@
     <string name="reload_content">İçeriği Yenile</string>
     <string name="dailyDueDefaultView">Günlük İşleri varsayılan olarak ‘Aktif’ sekmesine ata</string>
     <string name="dailyDueDefaultViewDescription">Bu seçenek seçili ise, Günlük İşlerin varsayılan sekmesi \'tümü\' yerine \'aktif\' olacaktır</string>
-    <string name="no_billing_gems">Cihazında hiçbir desteklenen ödeme yöntemi yok. Elmas satın almak istersen lütfen habitica web sitesini kullan.</string>
-    <string name="no_billing_subscriptions">Cihazında hiçbir desteklenen ödeme yöntemi yok. Abonelik satın almak istersen lütfen habitica web sitesini kullan.</string>
+    <string name="no_billing_gems">Cihazında hiçbir desteklenen ödeme yöntemi yok. Elmas satın almak istersen lütfen emberkeep web sitesini kullan.</string>
+    <string name="no_billing_subscriptions">Cihazında hiçbir desteklenen ödeme yöntemi yok. Abonelik satın almak istersen lütfen emberkeep web sitesini kullan.</string>
     <string name="save">Kaydet</string>
     <string name="location">Konum</string>
     <string name="gem_reward">Elmas Ödülü</string>
@@ -471,7 +471,7 @@
     <string name="fix_character_values">Karakter değerlerini düzelt</string>
     <string name="saving">Kaydediliyor</string>
     <string name="forgot_password_title">Bir Şifre Sıfırlama Bağlantısı E-Postala</string>
-    <string name="forgot_password_description">Habitica hesabına kaydolurken kullandığın e-posta adresini veya kullanıcı adını gir.</string>
+    <string name="forgot_password_description">Emberkeep hesabına kaydolurken kullandığın e-posta adresini veya kullanıcı adını gir.</string>
     <string name="forgot_password_confirmation">Eğer e-postan sistemimizde kayıtlıysa, yeni bir şifre belirlemek için talimatlar e-postana gönderildi.</string>
     <string name="ok">Tamam</string>
     <string name="profile">Profil</string>
@@ -519,13 +519,13 @@
     <string name="check_into_inn">Han\'a Gir</string>
     <string name="community_guidelines">Topluluk Kuralları</string>
     <string name="view_community_guidelines">Topluluk Kuralları\'nı Gör</string>
-    <string name="guidelines_description">Habitica her yaştan ve kökenden kullanıcılar için konuksever bir çevre yaratmayı amaçlar. Eğer herhangi bir sorun varsa, lütfen Topluluk Kuralları\'mıza göz at.</string>
+    <string name="guidelines_description">Emberkeep her yaştan ve kökenden kullanıcılar için konuksever bir çevre yaratmayı amaçlar. Eğer herhangi bir sorun varsa, lütfen Topluluk Kuralları\'mıza göz at.</string>
     <string name="helpful_links">Faydalı Bağlantılar</string>
     <string name="view_faq">SSS\'yi İncele</string>
     <string name="report_bug">Hata Bildir</string>
     <string name="player_tiers">Oyuncu Rütbeleri</string>
     <string name="staff_moderators">Yetkililer ve Moderatörler</string>
-    <string name="tiers_descriptions">Handaki sohbette gördüğün renkli kullanıcı adları o kişinin katkı rütbesini gösterir. Katkı rütbesi olan kullanıcılar habitica\'ya sanat, kod veya iletişim ve başka konularda katkıda bulunmuşlardır!</string>
+    <string name="tiers_descriptions">Handaki sohbette gördüğün renkli kullanıcı adları o kişinin katkı rütbesini gösterir. Katkı rütbesi olan kullanıcılar emberkeep\'ya sanat, kod veya iletişim ve başka konularda katkıda bulunmuşlardır!</string>
     <string name="navigation_drawer_open">Navigasyon çekmecesini aç</string>
     <string name="navigation_drawer_close">Navigasyon çekmecesini kapat</string>
     <string name="world_boss">Dünya Canavarı</string>
@@ -543,17 +543,17 @@
     <string name="hide_boss_art">Canavar Görselini Gizle</string>
     <string name="active_world_boss">Etkin Dünya Canavarı</string>
     <string name="no_party_description">Arkadaşlarınla veya tek başına inanılmaz görevlere çık. Canavarlarla savaş, Mücadeleler yarat ve Takımlar sayesinde sorumluluk sahibi kal.</string>
-    <string name="no_party_title">Habitica\'yı bir Takımla Oyna</string>
+    <string name="no_party_title">Emberkeep\'yı bir Takımla Oyna</string>
     <string name="join_party_description">Bir Takım üyesine aşağıdaki kullanıcı adını verirsen seni takımına davet edebilir</string>
     <string name="join_party_title">Bir takıma katılmak ister misin?</string>
     <string name="insufficientSubscriberGems">Bu ay satın alabileceğin bütün Elmasları satın aldın. Her ayın ilk üç gününde daha fazlası erişimine açılacaktır. Aboneliğin için teşekkür ederiz!</string>
     <string name="world_boss_description_title">Dünya Canavarı nedir?</string>
-    <string name="world_boss_description_intro">Dünya Canavarı, Habitica topluluğunun güçlü bir canavarı haklamak için beraber çalıştığı özel bir etkinliktir!</string>
+    <string name="world_boss_description_intro">Dünya Canavarı, Emberkeep topluluğunun güçlü bir canavarı haklamak için beraber çalıştığı özel bir etkinliktir!</string>
     <string name="world_boss_description_1">Canavara hasar vermek için işlerini tamamla</string>
-    <string name="world_boss_description_2">Dünya Canavarı, aksattığın işlerin yüzünden sana hasar vermez ama Öfke barı yükselir. Eğer bar dolarsa, Canavar Habitica\'nın mağaza sahiplerinden birine saldırır!</string>
+    <string name="world_boss_description_2">Dünya Canavarı, aksattığın işlerin yüzünden sana hasar vermez ama Öfke barı yükselir. Eğer bar dolarsa, Canavar Emberkeep\'nın mağaza sahiplerinden birine saldırır!</string>
     <string name="world_boss_description_3">Normal Görev Canavarlarına devam edebilirsin, vereceğin hasar ikisine de etki eder</string>
     <string name="world_boss_description_4">Dünya Canavarı ilerlemesini ve Öfke saldırılarını görmek için Tavernayı düzenli olarak kontrol et</string>
-    <string name="world_boss_action_prompt">Özel ödüller kazanmak ve Habitica\'yı %s gazabından kurtarmak için Canavarı yen!</string>
+    <string name="world_boss_action_prompt">Özel ödüller kazanmak ve Emberkeep\'yı %s gazabından kurtarmak için Canavarı yen!</string>
     <string name="questShop_owner_long">Görev Rehberi Ian</string>
     <string name="seasonalShop_owner_long">Mevsimsel Büyücü</string>
     <string name="rage_attack">Öfke saldırısı:</string>
@@ -586,14 +586,14 @@
     <string name="collapse_notes">Daha Az</string>
     <string name="reset_streak">Tamamlama serisini sıfırla</string>
     <string name="week_reminder_title">İşler tamamlanıyor mu\?</string>
-    <string name="week_reminder_text">Onları şimdi Habitica\'da işaretle ve DP kazan!</string>
+    <string name="week_reminder_text">Onları şimdi Emberkeep\'da işaretle ve DP kazan!</string>
     <string name="last_login">Son Giriş</string>
     <string name="total_checkins">Toplam Giriş Sayısı</string>
     <string name="two_handed">Çift Elli</string>
     <string name="usernamePromptTitle">Kullanıcı adına karar verme vakti!</string>
     <string name="usernamePromptBody">Giriş isimleri artık görünen adının yanında görünecek ve davetiyelerde, sohbet @bahsetmelerinde ve mesajlaşmalarda kullanılacak eşsiz kullanıcı adlarına dönüştü.</string>
-    <string name="usernamePromptWiki">Eğer bu değişim hakkında daha fazla şey öğrenmek istiyorsan, <a href="https://habitica.wikia.com/wiki/Player_Names">wikimizi ziyaret et.</a></string>
-    <string name="usernamePromptDisclaimer">Kullanıcı Adları <a href="https://habitica.com/static/terms">Hizmet Koşulları\'mıza</a> ve <a href="https://habitica.com/static/community-guidelines">Topluluk İlkelerimiz\'e</a> uygun olmalıdır. Daha önce bir Giriş Adı belirlemediysen, Kullanıcı Adın otomatik olarak oluşturulmuştur.</string>
+    <string name="usernamePromptWiki">Eğer bu değişim hakkında daha fazla şey öğrenmek istiyorsan, <a href="https://emberkeep.wikia.com/wiki/Player_Names">wikimizi ziyaret et.</a></string>
+    <string name="usernamePromptDisclaimer">Kullanıcı Adları <a href="https://emberkeep.com/static/terms">Hizmet Koşulları\'mıza</a> ve <a href="https://emberkeep.com/static/community-guidelines">Topluluk İlkelerimiz\'e</a> uygun olmalıdır. Daha önce bir Giriş Adı belirlemediysen, Kullanıcı Adın otomatik olarak oluşturulmuştur.</string>
     <string name="confirm_username_title">Geçerli kullanıcı adını onaylamak istediğine emin misin?</string>
     <string name="confirm_username_description">Kullanıcı adını onaylayarak onu davetlerde, sohbetlerde ve mesajlaşmalarda aleni hâle getiriyorsun. Kullanıcı adını istediğin her an ayarlardan değiştirebilirsin.</string>
     <string name="cancel">İptal </string>
@@ -605,7 +605,7 @@
     <string name="verification_pet">Onaylamayı tamamladığında Kıdemli Hayvanlardan biri seni bekliyor olacak!</string>
     <string name="welcomeNameTitle">Sana nasıl hitap edelim?</string>
     <string name="display_name_length_error">Görünür isimler 1 ile 30 karakter arası uzunlukta olmalıdır</string>
-    <string name="setup_task_join_habitica">Habitica\'ya Katıl (Beni işaretle!)</string>
+    <string name="setup_task_join_habitica">Emberkeep\'ya Katıl (Beni işaretle!)</string>
     <string name="setup_task_join_habitica_notes">Bu Yapılacak İşi tamamlayabilir, düzenleyebilir ya da kaldırabilirsin.</string>
     <string name="setup_task_reward">Kendini ödüllendir</string>
     <string name="setup_task_reward_notes">Televizyon izle, oyun oyna, şekerleme ye, tamamen sana bağlı!</string>
@@ -661,7 +661,7 @@
     <string name="subscribe_listitem3_description_new">Şimdi abone olarak %s\'ı elde edebilir ve her ay yeni eşyalar kazanabilirsin!</string>
     <string name="subscribe_listitem5">Özel Evcil Hayvan &amp; Daha Çok Eşya Kazanma</string>
     <string name="create_account_short">hesap oluştur</string>
-    <string name="login_incentive_short">Habitica\'ya düzenli olarak giriş yap</string>
+    <string name="login_incentive_short">Emberkeep\'ya düzenli olarak giriş yap</string>
     <string name="party_invite_short">Üye Bul</string>
     <string name="user_level_with_class_unabbreviated">Seviye %1$d %2$s</string>
     <string name="remaining_1hour">1 saat kaldı</string>
@@ -690,12 +690,12 @@
     <string name="task_title">Görev Başlığı</string>
     <string name="add_local_authentication">Yerel Kimlik Doğrulama Ekle</string>
     <string name="defeat">Yenilgi</string>
-    <string name="gift_confirmation_text_sub_g1g1">%1$s kullanıcısına %2$s-month aylık Habitica üyeliği hediye ettin ve 1 alana 1 bedava kampanyamızla aynı üyeliği sen de kazandın!</string>
-    <string name="gift_confirmation_text_sub">\@%1$s kullanıcısına %2$s aylık Habitica üyeliği hediye ettin.</string>
+    <string name="gift_confirmation_text_sub_g1g1">%1$s kullanıcısına %2$s-month aylık Emberkeep üyeliği hediye ettin ve 1 alana 1 bedava kampanyamızla aynı üyeliği sen de kazandın!</string>
+    <string name="gift_confirmation_text_sub">\@%1$s kullanıcısına %2$s aylık Emberkeep üyeliği hediye ettin.</string>
     <string name="gift_gems_subtitle">Hediye etmek istediğin elmas paketini seç!</string>
     <string name="insufficientGoldTitle">Yetersiz Altın</string>
     <string name="challenge_leave_description">Bu mücadeleden ayrılırken görevleri tutabilirsin veya silebilirsin</string>
-    <string name="login_incentive_count">Habitica\'ya %d kez giriş yaparak kilidi aç.</string>
+    <string name="login_incentive_count">Emberkeep\'ya %d kez giriş yaparak kilidi aç.</string>
     <string name="login_incentive_short_count">%d Giriş</string>
     <string name="number_responded">%1$d/%2$d Yanıtlandı</string>
     <string name="empty_title_rewards_filtered">Ödül yok</string>
@@ -721,7 +721,7 @@
     <string name="avatar_headband">Kafa bandı</string>
     <string name="support">Destek</string>
     <string name="wacky">Tuhaf</string>
-    <string name="habitica_questions">Habitica Soruları</string>
+    <string name="habitica_questions">Emberkeep Soruları</string>
     <string name="clear_cache">Önbelleği Temizleme</string>
     <string name="premium_currency">Premium Para Birimi</string>
     <string name="currency">Para birimi</string>
@@ -731,7 +731,7 @@
     <string name="view_gem_bundles">Elmas Paketlerini Görüntüle</string>
     <string name="joinedChallengeDescription">Bir mücadeleye katılarak kendini sına!</string>
     <string name="joinedChallengeTitle">Bir Mücadeleye Katıldı</string>
-    <string name="joinedGuildDescription">Bir Loncaya katılarak Habitica\'nın sosyal tarafına adım atın!</string>
+    <string name="joinedGuildDescription">Bir Loncaya katılarak Emberkeep\'nın sosyal tarafına adım atın!</string>
     <string name="joinedGuildTitle">Bir Loncaya Katıldı</string>
     <string name="beastMasterTitle">Canavar Ustası</string>
     <string name="beastMasterDescription">Tüm evcil hayvanları toplayarak \"Canavar Ustası\" Başarısını kazandın!</string>
@@ -767,7 +767,7 @@
     <string name="guild_members">Lonca Üyeleri</string>
     <string name="guild_summary">Lonca Özeti</string>
     <string name="setup_task_habit_2_notes">Veya düzenleme ekranından silin</string>
-    <string name="setup_task_habit_1">Habitica\'ya bir görev ekle</string>
+    <string name="setup_task_habit_1">Emberkeep\'ya bir görev ekle</string>
     <string name="cost">Fiyat</string>
     <string name="joined_guild">Loncaya katıldınız</string>
     <string name="left_guild">Loncadan ayrıldınız</string>
@@ -783,7 +783,7 @@
     <string name="mystery_sets">Gizem Setleri</string>
     <string name="report_message_hint">Bildirme nedeni (tercihen)</string>
     <string name="report_message_title">%s kullanıcısını ihlal nedeniyle bildir:</string>
-    <string name="report_explanation">**Sadece** [Topluluk Kuralları](https://habitica.com/static/community-guidelines)\'nı ve/veya [Kullanım Koşulları](https://habitica.com/static/terms)\' nı ihlal eden gönderileri bildirin. Aksi takdirde ceza alabilirsiniz.</string>
+    <string name="report_explanation">**Sadece** [Topluluk Kuralları](https://emberkeep.com/static/community-guidelines)\'nı ve/veya [Kullanım Koşulları](https://emberkeep.com/static/terms)\' nı ihlal eden gönderileri bildirin. Aksi takdirde ceza alabilirsiniz.</string>
     <string name="x_class">%s Sınıfı</string>
     <string name="become_x">%s ol</string>
     <string name="purchase_equipment_description">Ekipman kuşanmak, avatarını özelleştirmenin ve istatistiklerini iyileştirmenin bir yoludur</string>
@@ -818,11 +818,11 @@
     <string name="unblock_user">Oyuncunun engelini kaldır</string>
     <string name="block_user">Oyuncuyu engelle</string>
     <string name="limitations">Sınırlamalar</string>
-    <string name="gems_description">Değerli taşlar, Habitica\'da ekstra içerik satın almanıza izin veren ve aboneliklerin yanı sıra Habitica ekibi için ana finansal destek kaynaklarından biri olan gerçek parayla satın alınan bir para birimidir.
+    <string name="gems_description">Değerli taşlar, Emberkeep\'da ekstra içerik satın almanıza izin veren ve aboneliklerin yanı sıra Emberkeep ekibi için ana finansal destek kaynaklarından biri olan gerçek parayla satın alınan bir para birimidir.
 \n
 \nElmaslar aracılığıyla satın alınan tüm içerik tamamen kozmetiktir veya zamanla ücretsiz olarak elde edilebilir.
 \n
-\nAyrıca diğer oyunculardan hediyeler alarak, Mücadele ödülleri kazanarak, Habitica\'ya katkıda bulunarak veya abone olarak da Elmas alabilirsiniz.</string>
+\nAyrıca diğer oyunculardan hediyeler alarak, Mücadele ödülleri kazanarak, Emberkeep\'ya katkıda bulunarak veya abone olarak da Elmas alabilirsiniz.</string>
     <string name="leave_delete_x_tasks">Ayrıl ve %d Görevi Sil</string>
     <string name="leave_delete_task">Ayrıl ve Görevi Sil</string>
     <string name="delete_challenge_task_title">Mücadele Görevi Silinsin mi\?</string>
@@ -835,15 +835,15 @@
     <string name="first_drop_explanation1">Görevleri tamamlamak sana yumurta, kuluçka iksirleri ve evcil hayvan yemi bulma şansı verir.</string>
     <string name="could_not_find_user">Oyuncu bulunamadı</string>
     <string name="update_app_description">Sürekli olarak yeni düzeltmeler yapıyoruz, bu nedenle herhangi bir güncelleme olup olmadığını görmek için Play Store\'u kontrol ettiğinizden emin olun.</string>
-    <string name="gold_description">Altın, Habitica\'daki **ana para birimi biçimidir** ve belirli donanımları, görevleri, eşyaları ve hatta kendiniz için yaptığınız özel ödülleri satın almanıza izin verir.
+    <string name="gold_description">Altın, Emberkeep\'daki **ana para birimi biçimidir** ve belirli donanımları, görevleri, eşyaları ve hatta kendiniz için yaptığınız özel ödülleri satın almanıza izin verir.
 \n
 \nGörevleri veya görevleri tamamlayarak veya bazı Sınıf becerileriyle **Altın kazanın**. Daha yüksek **Algı istatistikleri** kazandığınız Altın miktarını artırır.
 \n
-\nHabitica\'ya abone olursanız, abone olduğunuz sürenin uzunluğuna göre belirlenen bir dizi Mücevher satın almak için Altını bile kullanabilirsiniz.</string>
+\nEmberkeep\'ya abone olursanız, abone olduğunuz sürenin uzunluğuna göre belirlenen bir dizi Mücevher satın almak için Altını bile kullanabilirsiniz.</string>
     <string name="purchasedEquipmentTitle">Satın Alınan Ekipman</string>
     <string name="completedTaskTitle">Bir yapılacak iş tamamlandı</string>
     <string name="createdTaskTitle">İlk yapılacak işini oluşturdun</string>
-    <string name="stat_description">Tüm Habitica karakterleri, Habitica\'nın oynanış özelliklerini etkileyen dört istatistiğe sahiptir.
+    <string name="stat_description">Tüm Emberkeep karakterleri, Emberkeep\'nın oynanış özelliklerini etkileyen dört istatistiğe sahiptir.
 \n
 \n**Kuvvet (STR)** kritik vuruşları etkiler ve bir Görev Patronuna verilen hasarı artırır. Savaşçılar ve Haydutlar, sınıf ekipmanlarından STR kazanır.
 \n
@@ -865,7 +865,7 @@
     <string name="sale">Satış</string>
     <string name="update_app">Uygulamayı Güncelle</string>
     <string name="overview">Genel Bakış</string>
-    <string name="how_best_habitica">Habitica\'yı en iyi şekilde nasıl kullanacağından emin değil misin\?</string>
+    <string name="how_best_habitica">Emberkeep\'yı en iyi şekilde nasıl kullanacağından emin değil misin\?</string>
     <string name="quest_completed">Görev tamamlandı!</string>
     <string name="level_unabbreviated">Düzey %d</string>
     <string name="unlock_level">%d düzeyine ulaşarak kilidi aç</string>
@@ -917,7 +917,7 @@
     <string name="copy_username">Kullanıcı adını kopyala</string>
     <string name="id_copied">Kullanıcı Kimliği panoya kopyalandı</string>
     <string name="copy_userid">Kullanıcı Kimliğini Kopyala</string>
-    <string name="gift_gems_disclaimer">Habitica asla diğer oyunculara elmas hediye etmenizi istemez. İnsanlardan değerli taşlar için yalvarmak Topluluk Kurallarını ihlal eder ve admin@habitica.com adresine bildirilmelidir.</string>
+    <string name="gift_gems_disclaimer">Emberkeep asla diğer oyunculara elmas hediye etmenizi istemez. İnsanlardan değerli taşlar için yalvarmak Topluluk Kurallarını ihlal eder ve admin@emberkeep.com adresine bildirilmelidir.</string>
     <string name="gems_gift_description">Başkasına parlak bir elmas paketi vermek mi istiyorsun\?</string>
     <string name="profile_gift_subscription">Abonelik
 \nHediye Et</string>
@@ -983,8 +983,8 @@
     <string name="animal_tail">Hayvan Kuyruğu</string>
     <string name="manual_sync_restart_description">Bazen uygulama içeriği otomatik olarak güncellemeyebilir. Uygulamayı yenilemek veya kapatıp yeniden açmayı deneyin.</string>
     <string name="manual_sync_restart">Manuel Senkronizasyon veya Yeniden Başlatma</string>
-    <string name="clear_cache_description">Önbelleğinizi temizlemek için telefonunuzun Ayarlar uygulamasını açın. Depolama&gt; Uygulamalar&gt; Habitica\'ya gidin ve Önbelleği Temizle\'ye dokunun.</string>
-    <string name="hourglasses_description">Gizemli Kum Saatleri, yalnızca Habitica\'ya abone olarak elde edebileceğin son derece nadir bir para birimidir. Bunları Zaman Yolcuları Mağazasında geçmiş Abone Ekipman setlerini, özel Evcil Hayvanları, Binekler, animasyonlu Arka Planları veya hatta özel Görevleri satın almak için kullanabilirsin! Bu ek ayrıcalıklar, yıl boyunca motive kalmanın ve iyi bir iş çıkardığın için kendinizi ödüllendirmenin harika bir yoludur.
+    <string name="clear_cache_description">Önbelleğinizi temizlemek için telefonunuzun Ayarlar uygulamasını açın. Depolama&gt; Uygulamalar&gt; Emberkeep\'ya gidin ve Önbelleği Temizle\'ye dokunun.</string>
+    <string name="hourglasses_description">Gizemli Kum Saatleri, yalnızca Emberkeep\'ya abone olarak elde edebileceğin son derece nadir bir para birimidir. Bunları Zaman Yolcuları Mağazasında geçmiş Abone Ekipman setlerini, özel Evcil Hayvanları, Binekler, animasyonlu Arka Planları veya hatta özel Görevleri satın almak için kullanabilirsin! Bu ek ayrıcalıklar, yıl boyunca motive kalmanın ve iyi bir iş çıkardığın için kendinizi ödüllendirmenin harika bir yoludur.
 \n
 \nAboneler, abonelik ayrıcalıklarına sahip oldukları her ayın başında bir Gizemli Kum Saati ve diğer birçok avantajı alırlar. Zaman Yolcularının sunduklarıyla ilgileniyorsan, abonelik seçeneklerimize göz atmayı unutma!</string>
     <string name="subscriber_currency">Abone Para Birimi</string>
@@ -1009,20 +1009,20 @@
     <string name="lets_go">Hadi Gidelim</string>
     <string name="suggestions_feedback_description">Özelliklerin nasıl daha iyi çalışabileceği veya yeni bir şey için bir fikriniz var mı\? Bize söyle!</string>
     <string name="using_habitica_description">Size hız kazandırmak için temel bilgileri açıklayacak ve sık sorulan soruları yanıtlayacağız</string>
-    <string name="using_habitica">Habitica kullanarak</string>
+    <string name="using_habitica">Emberkeep kullanarak</string>
     <string name="not_participating">Sen katılmıyorsun</string>
     <string name="unlock_previous_short">Görevi Bitir %d</string>
-    <string name="preference_email_onboarding">Habitica Hesabınızı oluştururken rehberlik</string>
+    <string name="preference_email_onboarding">Emberkeep Hesabınızı oluştururken rehberlik</string>
     <string name="g1g1_info_3_text">Bu promosyon yalnızca başka bir Habiticiye hediye ettiğinizde geçerlidir. Siz veya hediye alıcınızın halihazırda bir aboneliği varsa, hediye edilen abonelik, yalnızca mevcut abonelik iptal edildikten veya sona erdikten sonra kullanılacak aylar boyunca kredi ekleyecektir.</string>
     <string name="g1g1_info_1">Sezonun şerefine çok özel bir promosyonu geri getiriyoruz. Artık birine abonelik hediye ettiğinizde, aynı aboneliği kendiniz için ücretsiz olarak alırsınız!</string>
-    <string name="cancel_subscription_group_plan_owner">Grup Planı olan bir Partinin veya Loncanın sahibi olduğunuz için ücretsiz aboneliğiniz var. Planı iptal ederseniz bu sona erecektir. Sahip olduğunuz herhangi bir aylık ekstra abonelik kredisi Grup Planının sonunda uygulanacaktır. Habitica web sitesinden iptal edebilirsiniz.</string>
+    <string name="cancel_subscription_group_plan_owner">Grup Planı olan bir Partinin veya Loncanın sahibi olduğunuz için ücretsiz aboneliğiniz var. Planı iptal ederseniz bu sona erecektir. Sahip olduğunuz herhangi bir aylık ekstra abonelik kredisi Grup Planının sonunda uygulanacaktır. Emberkeep web sitesinden iptal edebilirsiniz.</string>
     <string name="cancel_subscription_group_plan">Grup Planı olan bir Partiye veya Loncaya üye olduğunuz için ücretsiz bir aboneliğiniz var. Ayrılırsanız veya Grup Planı sahibi tarafından iptal edilirse bu sona erecektir. Sahip olduğunuz herhangi bir aylık ekstra abonelik kredisi Grup Planının sonunda uygulanacaktır.</string>
     <string name="subscription_credit">Abonelik Kredisi</string>
     <string name="gifted">Hediye edilmiş</string>
     <string name="preference_push_unjoined_guild_mention">\@Mentions Loncalara katılmamış</string>
     <string name="preference_push_joined_guild_mention">\@Mentions katıldığı Loncalarda</string>
     <string name="preference_push_party_mention">Partide @Mentions</string>
-    <string name="more_out_of_habitica">Habitica\'dan daha fazla yararlanın</string>
+    <string name="more_out_of_habitica">Emberkeep\'dan daha fazla yararlanın</string>
     <string name="promo_subscription_buy_gems_description">Altınla Mücevher satın almak, aylık gizemli öğeler almak, düşük limitleri artırmak ve daha fazlasını yapmak için Abone olun!</string>
     <string name="preference_push_party_activity">Parti Etkinliği</string>
     <string name="search_hint">Görevleri ara</string>
@@ -1059,7 +1059,7 @@
     <string name="quest_leave_message">Görevden ayrılmak istediğinizden emin misiniz? Tüm ilerlemeniz kaybolacak.</string>
     <string name="quest_leave_message_nostart">Görevden ayrılmak istediğinizden emin misiniz? Katılamayacaksınız.</string>
     <string name="available_for">%s için mevcuttur</string>
-    <string name="login_disclaimer">Kayıt olduğunda, <a href="https://habitica.com/static/terms">Kullanım Şartları</a> ve <a href="https://habitica.com/static/privacy">Gizlilik Politikası\'nı</a> okuduğunu ve onayladığını belirtmiş oluyorsun</string>
+    <string name="login_disclaimer">Kayıt olduğunda, <a href="https://emberkeep.com/static/terms">Kullanım Şartları</a> ve <a href="https://emberkeep.com/static/privacy">Gizlilik Politikası\'nı</a> okuduğunu ve onayladığını belirtmiş oluyorsun</string>
     <string name="cant_like_own_message">Kendi mesajlarını beğenemezsin</string>
     <string name="claim_x_gems">%d Mücevher Al</string>
     <string name="congratulations">Tebrikler!</string>
@@ -1079,7 +1079,7 @@
     <string name="fortify_shop">Güçlendirme İksiri</string>
     <string name="gift_one_get_one_purchase_banner">Bir abonelik hediye edin ve %s\'e kadar ücretsiz bir abonelik kazanın</string>
     <string name="go_to_survey">Ankete Git</string>
-    <string name="survey_title">Habitica oyuncu anketi</string>
+    <string name="survey_title">Emberkeep oyuncu anketi</string>
     <string name="empty_discover_description">Katılmak için bazılarını bulmak için Keşfet sekmesine gidin!</string>
     <string name="hurray">Yaşasın!</string>
     <string name="g1g1_promo_info_prompt">Hediye sezonunun şerefine çok özel bir promosyonu geri getiriyoruz. Şimdi birine abonelik hediye ettiğinizde, aynı aboneliği kendiniz için ücretsiz olarak alırsınız!</string>
@@ -1108,7 +1108,7 @@
     <string name="fortify_shop_description">Tüm görevleri nötr değere (sarı renk) döndürün ve kaybolan tüm sağlığı geri getirin</string>
     <string name="sale_ends_in">İndirim %s içinde sona eriyor</string>
     <string name="limited_potions_available">Sezonluk ürünler mevcut</string>
-    <string name="month_reminder_text">Bazen yeni başlamak en iyi seçenektir, Habitica yardımcı olabilir!</string>
+    <string name="month_reminder_text">Bazen yeni başlamak en iyi seçenektir, Emberkeep yardımcı olabilir!</string>
     <string name="avatar_style">Stil</string>
     <string name="submit_feedback">Geri Bildirim Gönder</string>
     <string name="g1g1_promo_info_instructions">\"Abonelik Hediye Edin\"e dokunun ve hediye etmek istediğiniz hesabın kullanıcı adını yazın. Oradan, hediye etmek istediğiniz abonelik uzunluğu seçin ve kontrol edin. Hesabınız, az önce hediye ettiğiniz aboneliğin aynısı ile otomatik olarak ödüllendirilecektir.</string>
@@ -1118,9 +1118,9 @@
     <string name="theme_color">Tema Rengi</string>
     <string name="theme_mode">Tema Modu</string>
     <string name="purchase_immediately_description">Bu, satın aldıktan hemen sonra yürürlüğe girecek!</string>
-    <string name="create_guild_description">Bir Lonca oluşturmak için Habitica web sitesine giriş yapın ve ardından \"Loncalarım\" ekranındaki \"Oluştur\" düğmesine dokunun.</string>
+    <string name="create_guild_description">Bir Lonca oluşturmak için Emberkeep web sitesine giriş yapın ve ardından \"Loncalarım\" ekranındaki \"Oluştur\" düğmesine dokunun.</string>
     <string name="todo_item_checkbox">Yapılacaklar Onay Kutusu</string>
-    <string name="end_challenge_description">Bir Mücadeleyi bitirmek için, Habitica web sitesinde oturum açın ve ardından Yarışma ekranının sağındaki \"Mücadeleyi Sonlandır\" düğmesine dokunun.</string>
+    <string name="end_challenge_description">Bir Mücadeleyi bitirmek için, Emberkeep web sitesinde oturum açın ve ardından Yarışma ekranının sağındaki \"Mücadeleyi Sonlandır\" düğmesine dokunun.</string>
     <string name="you">Sen</string>
     <string name="guild_challenges">Bir Lonca Mücadelesine katılıyorsunuz</string>
     <string name="party_challenges">Bir Takım Mücadelesine katılıyorsunuz</string>
@@ -1141,8 +1141,8 @@
     <string name="x_and_y">%1$s ve %2$s</string>
     <string name="title">Başlık</string>
     <string name="enable_notifications">Bildirimleri aç</string>
-    <string name="push_notification_system_settings_description">Habitica\'dan bildirim almak için Ayarlar uygulamasından buna izin ver</string>
-    <string name="push_notification_system_settings_reminders">Habitica\'ya Ayarlar uygulamasından bildirim izni vererek hatırlatıcıları kullan</string>
+    <string name="push_notification_system_settings_description">Emberkeep\'dan bildirim almak için Ayarlar uygulamasından buna izin ver</string>
+    <string name="push_notification_system_settings_reminders">Emberkeep\'ya Ayarlar uygulamasından bildirim izni vererek hatırlatıcıları kullan</string>
     <string name="push_notification_system_settings_title">Bildirimler Kapatıldı</string>
     <string name="positive_sentence">pozitif</string>
     <string name="negative_sentence">negatif</string>
@@ -1224,7 +1224,7 @@
     <string name="death_description">Ama hepsini emeğinle geri alabilirsin! Bol şans—iyi iş çıkaracaksın.</string>
     <string name="faint_broken_equipment">Kırık ekipman yeniden alınabilir
 \nPazar\'dan</string>
-    <string name="habitica_official">Habitica Resmî</string>
+    <string name="habitica_official">Emberkeep Resmî</string>
     <string name="academics">Akademik</string>
     <string name="advocacy_causes">Savunma + Nedenleri</string>
     <string name="creativity">Yaratıcılık</string>
@@ -1249,7 +1249,7 @@
     <string name="unable_to_delete">Silinemiyor</string>
     <string name="go_to_subscription">Aboneliğe git</string>
     <string name="mor_gems_title">Bunu almak için daha fazla elmas lazım!</string>
-    <string name="gems_support">Elmas satın almak bizim küçük Habitica takımımızı destekler</string>
+    <string name="gems_support">Elmas satın almak bizim küçük Emberkeep takımımızı destekler</string>
     <string name="month_released">Yayımlandığı Ay</string>
     <string name="faint_loss_description">Seviyen <b>%1$d. seviyeye düşecek %2$d altın yitireceksin ve bir parça ekipmanın kırılacak</b>... Ancak tümünü sıkı çalışmayla yeniden kazanabilirsin!</string>
     <string name="account_reset">Hesap Sıfırlama</string>
@@ -1296,7 +1296,7 @@
     <string name="status">Durum</string>
     <string name="promote_to_manager">Yöneticiye Yükselt</string>
     <string name="manager">Yönetici</string>
-    <string name="birthday_title_description">Habitica\'nın 10\'uncu doğum gününü aşağıdaki hediye ve özel eşyalarla kutla!</string>
+    <string name="birthday_title_description">Emberkeep\'nın 10\'uncu doğum gününü aşağıdaki hediye ve özel eşyalarla kutla!</string>
     <string name="limited_edition">Sınırlı Sayıda</string>
     <string name="gryphatrice_description">Nadir bulunan, Sevinçli Gripatris doğum günü partisine katılıyor! Bu özel animasyonlu evcil hayvana sahip olma şansını kaçırma.</string>
     <string name="buy_for">için Al</string>
@@ -1334,27 +1334,27 @@
     <string name="api_token_is_password_info">Kamuya açık olarak paylaşma. Zaman zaman Kullanıcı ID\'n sorulabilir, ama asla API Token\'ini başkalarının görebileceği biçimde paylaşma, buna Github da dahil.</string>
     <string name="chat_empty_state_description">Arkadaş canlısı olmayı ve Topluluk Kuralları\'na uymayı unutma.</string>
     <string name="copy_token">Tokeni kopyala</string>
-    <string name="api_token_reset_info">Sıfırlamak için şifreni değiştirebilirsin. Sıfırladığında, kullandığın diğer cihazlarda Habitica hesabına yeniden girmen ve 3. parti araçlara yeni API Token\'ini sağlaman gerekecek.</string>
+    <string name="api_token_reset_info">Sıfırlamak için şifreni değiştirebilirsin. Sıfırladığında, kullandığın diğer cihazlarda Emberkeep hesabına yeniden girmen ve 3. parti araçlara yeni API Token\'ini sağlaman gerekecek.</string>
     <string name="api_token_reset_title">Yeni bir API Token\'e gerek duyarsan</string>
     <string name="api_token_is_password">API Token\'in bir şifre gibidir</string>
     <string name="api_token_title">API Tokeni</string>
     <string name="reset_account_description_new">Tüm seviyeni, altınını ve deneyimini yitireceksin. Tüm görevlerin ve bunların geçmiş verileri silinecek (Meydan okuma görevleri kalacak). Tüm ekipmanını, abone ürünleri ve ücretsiz anı ürünleri hariç, yitirecek, ama geri alabileceksin. Sınıfa özgü ekipmanları yeniden satın almak için o sınıfta olman gerekecek. Mevcut sınıfın, başarıların, evcil hayvanların ve bineklerin korunacak. Sıfırlamayı onaylamak için lütfen aşağıdaki alana şifreni yazın.</string>
     <string name="insufficient_level_equipment_dialog_new">Bu eşya yalnızca %s sınıfına açıktır. 10. seviyede bir sınıf seçebilirsin.</string>
-    <string name="display_name_description">Bu, Habitica avatarında gösterilecek ad. Kullanıcı adının aksine görünen adın benzersiz bir tanımlayıcı olmak zorunda değil.</string>
+    <string name="display_name_description">Bu, Emberkeep avatarında gösterilecek ad. Kullanıcı adının aksine görünen adın benzersiz bir tanımlayıcı olmak zorunda değil.</string>
     <string name="reset_account_description_no_pw">Tüm seviyeni, altınını ve deneyimini yitireceksin. Tüm görevlerin ve bunların geçmiş verileri silinecek (Meydan okuma görevleri kalacak). Tüm ekipmanını, abone ürünleri ve ücretsiz anı ürünleri hariç, yitirecek, ama geri alabileceksin. Sınıfa özgü ekipmanları yeniden satın almak için o sınıfta olman gerekecek. Mevcut sınıfın, başarıların, evcil hayvanların ve bineklerin korunacak. Sıfırlamayı onaylamak için lütfen aşağıdaki alana RESET yaz.</string>
-    <string name="photo_url_description">Buraya bir görselin bağlantısını ekleyerek Habitica profilinde bir görsel sergileyebilirsin.</string>
+    <string name="photo_url_description">Buraya bir görselin bağlantısını ekleyerek Emberkeep profilinde bir görsel sergileyebilirsin.</string>
     <string name="save_photo_url">Görsel URL\'sini kaydet</string>
-    <string name="change_email_description">Bu senin Habitica\'ya giriş yaptığın ve bildirim aldığın e-posta adresin.</string>
+    <string name="change_email_description">Bu senin Emberkeep\'ya giriş yaptığın ve bildirim aldığın e-posta adresin.</string>
     <string name="change_username_description">Kullanıcı adları 1-20 karakter arasında olmalıdır; a\'dan z\'ye harfler, 0\'dan 9\'a sayılar, tireler veya alt çizgiler içerebilir.</string>
     <string name="change_display_name">Görünen Adı Değiştir</string>
     <string name="invited_to_guild_notification">&lt;font color=#925CF3&gt;%2$s&lt;/font&gt; seni takımına çağırdı &lt;b&gt;%1$s&lt;/b&gt;</string>
     <string name="password_change_info">Şifreler 8 ya da daha çok karakter içermelidir. Şifreni değiştirmek diğer cihazlardan ve kullanıyorsan 3. parti uygulamalardan çıkış yapmana neden olur.</string>
     <string name="confirm_new_password">Yeni Şifreyi Onayla</string>
-    <string name="report_message_explanation">Yalnızca [Topluluk Kuralları](https://habitica.com/static/community-guidelines) ve/veya [Hizmet Şartlarını](https://habitica.com/static/terms) ihlal eden gönderileri bildirmelisin. Yanlış bildirimde bulunmak, Habitica\'nın Topluluk Kurallarının ihlalidir.</string>
+    <string name="report_message_explanation">Yalnızca [Topluluk Kuralları](https://emberkeep.com/static/community-guidelines) ve/veya [Hizmet Şartlarını](https://emberkeep.com/static/terms) ihlal eden gönderileri bildirmelisin. Yanlış bildirimde bulunmak, Emberkeep\'nın Topluluk Kurallarının ihlalidir.</string>
     <string name="use_on_party">Takımda kullan</string>
     <string name="class_equipment_shop_dialog_new">Bu eşya yalnızca %s sınıfındakilere açıktır. Sınıfı değiştirmek için Ayarlar\'ı aç.</string>
     <string name="need_help_description">Bizimle iletişime geçebilirsin. Ekibimizden bir üye sana yardımcı olmak için elinden gelenin en iyisini yapacaktır!</string>
-    <string name="report_challenge_explanation">Yalnızca [Topluluk Kuralları](https://habitica.com/static/community-guidelines) ve/veya [Hizmet Şartları](https://habitica.com/static/terms)\'nı ihlal eden bir sorunu bildirmelisin. Yanlış bildirim göndermek, Habitica\'nın Topluluk Kuralları\'nın ihlalidir.</string>
+    <string name="report_challenge_explanation">Yalnızca [Topluluk Kuralları](https://emberkeep.com/static/community-guidelines) ve/veya [Hizmet Şartları](https://emberkeep.com/static/terms)\'nı ihlal eden bir sorunu bildirmelisin. Yanlış bildirim göndermek, Emberkeep\'nın Topluluk Kuralları\'nın ihlalidir.</string>
     <string name="report_player_title">%s kullanıcısını bildir\?</string>
     <string name="report_reason_title_challenge">Bu meydan okumayı neden bildiriyorsun\?</string>
     <string name="report_user_description">Bu ayrıca @%s kullanıcısını engelleyecek</string>
@@ -1380,8 +1380,8 @@
     <string name="use_skill">Beceriyi kullan</string>
     <string name="cancel_subscription_apple_description">Artık abone olmak istemiyor musun\? Ödeme yöntemin nedeniyle iOS cihazındaki Apple ID abonelik ayarların üzerinden aboneliğini iptal etmen gerekecek.</string>
     <string name="report_player">Oyuncuyu Bildir</string>
-    <string name="register_tos_confirm"><a href="https://habitica.com/static/terms">Hizmet Şartları</a>\'mızı kabul ettin ve <a href="https://habitica.com/static/privacy">Gizlilik Politikası</a>\'nı okudun.</string>
-    <string name="report_user_explanation">Yalnızca [Topluluk Kuralları](https://habitica.com/static/community-guidelines) ve/veya [Hizmet Şartları](https://habitica.com/static/terms) kurallarını ihlal eden oyuncuları bildirmelisin. Yanlış bildiri göndermek, Habitica\'nın Topluluk Kurallarının ihlalidir.</string>
+    <string name="register_tos_confirm"><a href="https://emberkeep.com/static/terms">Hizmet Şartları</a>\'mızı kabul ettin ve <a href="https://emberkeep.com/static/privacy">Gizlilik Politikası</a>\'nı okudun.</string>
+    <string name="report_user_explanation">Yalnızca [Topluluk Kuralları](https://emberkeep.com/static/community-guidelines) ve/veya [Hizmet Şartları](https://emberkeep.com/static/terms) kurallarını ihlal eden oyuncuları bildirmelisin. Yanlış bildiri göndermek, Emberkeep\'nın Topluluk Kurallarının ihlalidir.</string>
     <string name="report_reason_title_message">Bu iletiyi neden bildiriyorsun\?</string>
     <string name="report_reason_title_player">Bu oyuncuyu neden bildiriyorsun\?</string>
     <string name="see_other_sub_options">Diğer abonelik seçeneklerini gör</string>
@@ -1389,7 +1389,7 @@
         <item quantity="one">her gün</item>
         <item quantity="other">her %d günde bir</item>
     </plurals>
-    <string name="about_me_description">Başkaları baktığında Habitica profilinde gözükecek kendin hakkında küçük bir tanıtım yazısı ekle.</string>
+    <string name="about_me_description">Başkaları baktığında Emberkeep profilinde gözükecek kendin hakkında küçük bir tanıtım yazısı ekle.</string>
     <string name="save_about_me">Hakkımdayı Kaydet</string>
     <string name="gem_cap">Mücevher sınırı</string>
     <string name="get_12_mystic_hourglasses">İlk 12 aylık abonelikten hemen sonra 12 Mistik Kumsaatleri al!</string>
@@ -1397,7 +1397,7 @@
     <string name="thanks_for_subscribing">Abone olduğunuz için teşekkürler</string>
     <string name="rescrubscribe_to_pick_up">Kaldığın yerden devam etmek için yeniden abone ol!</string>
     <string name="gem_cap_extra">%1$d/%2$d Mücevher Sınırı</string>
-    <string name="open_habitica_website">Habitica Websitesini Aç</string>
+    <string name="open_habitica_website">Emberkeep Websitesini Aç</string>
     <string name="valentines">Sevgililer günü</string>
     <string name="nye">Yeni Yıl Arifesi</string>
     <string name="search_equipment">Ekipman Ara</string>
@@ -1406,7 +1406,7 @@
     <string name="auth_invalid_credentials">Geçersiz bilgiler alındı.</string>
     <string name="auth_unknown_error">Doğrulama olurken bilinmeyen hata.</string>
     <string name="copy_tasks_description">Belirlenmiş ve açık görevleri kişisel görev listende göster</string>
-    <string name="g1g1_promo_info_limitations_noutc">Bu %1$s\'de başlayacak ve %2$s\'de bitecek sınırlı süreli bir etkinliktir. Bu promosyon sadece sen başka bir Habitican\'a hediye ettiğinde uygulanır. Eğer sen veya hediye ettiğin kişi zaten promosyona sahip ise, geçerli abonelik bittiğinde veya iptal edildiğinde hediye edilmiş abonelik eklenecektir.</string>
+    <string name="g1g1_promo_info_limitations_noutc">Bu %1$s\'de başlayacak ve %2$s\'de bitecek sınırlı süreli bir etkinliktir. Bu promosyon sadece sen başka bir Emberkeeper\'a hediye ettiğinde uygulanır. Eğer sen veya hediye ettiğin kişi zaten promosyona sahip ise, geçerli abonelik bittiğinde veya iptal edildiğinde hediye edilmiş abonelik eklenecektir.</string>
     <string name="set">Belirle</string>
     <string name="avatar_bangs_customization">Karakter Kahkülleri Özelleştirme</string>
     <string name="tutorial_reset_confirmation">Öğreticilerin yenilendi</string>
@@ -1488,7 +1488,7 @@
     <string name="empty_special_description_subscribed">Sezonluk Gala etkinliklerinde dönüşüm eşyaları edin ve abonelere özel sürpriz kutulardan her ayın başında al!</string>
     <string name="empty_quests_description">Seviye atlayarak, giriş bonuslarından veya [Görev Dükkanı](/shops/quests)\'ndan görevler al!</string>
     <string name="visit_faq">SSS\'i ziyaret et</string>
-    <string name="contrib_tier_description">Eğer renkli bir görünür ada ve simgeye sahip bir hesap görürsen, o bir iştirakçi rütbesidir! Rütbeler Habitica\'ya yardımcı olmuş kişilere verilir, ya çevirmeyle, kodlamayla ya da sadece yardımsever olduğu için. Rütbe ne kadar yüksekse, oyuncu o kadar katkı sağlamış demektir.</string>
+    <string name="contrib_tier_description">Eğer renkli bir görünür ada ve simgeye sahip bir hesap görürsen, o bir iştirakçi rütbesidir! Rütbeler Emberkeep\'ya yardımcı olmuş kişilere verilir, ya çevirmeyle, kodlamayla ya da sadece yardımsever olduğu için. Rütbe ne kadar yüksekse, oyuncu o kadar katkı sağlamış demektir.</string>
     <string name="empty_food_description">Stoklamak için görev tamamla, Efsunlu Gardırop satın al, ya da [Market](/shops/market/)\'e git!</string>
     <string name="item_footer_title">Doğru %s\'ı alamıyor musunuz\?</string>
     <string name="empty_eggs_description">Stoklamak için görev, yumurta görevleri tamamla, ya da [Market](/shops/market)\'e git!</string>
@@ -1638,7 +1638,7 @@
     <string name="participating">Katılımcı</string>
     <string name="not_participating_filter">Katılımcı değil</string>
     <string name="category">Kategori</string>
-    <string name="server_custom_warning">Uyarı: Özel sunuculardaki hesaplar, ana Habitica.com hesabından ayrıdır.</string>
+    <string name="server_custom_warning">Uyarı: Özel sunuculardaki hesaplar, ana Emberkeep.com hesabından ayrıdır.</string>
     <string name="server_option_default">%s (Varsayılan)</string>
     <string name="server_option_custom">Özel</string>
     <string name="server_custom_address_label">Özel sunucu adresi gir</string>
@@ -1658,7 +1658,7 @@
     <string name="server_custom_address_hint">örn. http://localhost:3000</string>
     <string name="server_url_invalid">Lütfen http:// ya da https:// ile başlayan geçerli bir URL gir</string>
     <string name="reset_server_to_default">Varsayılana Sıfırla</string>
-    <string name="reset_server_confirmation">Sunucuyu varsayılan Habitica sunucusuna sıfırlamak istediğine emin misin\? Uygulama yeniden başlatılacak.</string>
+    <string name="reset_server_confirmation">Sunucuyu varsayılan Emberkeep sunucusuna sıfırlamak istediğine emin misin\? Uygulama yeniden başlatılacak.</string>
     <string name="rebirth_shop_description">Alır almaz maceran 1. seviye Savaşçı olarak yeniden başlayacak. Başarımların, eşyaların ve ekipmanların korunacak. Görevlerin sarıya sıfırlanacak ama geçmişleri kalacak. Tüm kişisel görev serilerin sıfırlanacak. Altın, deneyim, mana ve kullandığın yeteneklerin etkileri temizlenecek.</string>
     <string name="rebirth_confirm_title">Yeniden Doğuş Küresi\'ni kullanmak istediğine emin misin\?</string>
     <string name="rebirth_confirm_reset_header">Şunları sıfırlayacaksın:</string>
@@ -1684,7 +1684,7 @@
     <string name="scroll_to_new_messages">Yeni iletiler için kaydır</string>
     <string name="rebirth_confirm_keep_item_4">Takımın ve meydan okumaların</string>
     <string name="rebirth_enabled_subtitle">Yeni bir maceraya başlayabilirsin!</string>
-    <string name="rebirth_enabled_description">Habitica maceranda her şeyi başardığını hissettiğinde, Yeniden Doğuş Küresi\'ni kullanarak macerana yeni bir soluk getir! Pazardan bulabileceğin bu özel eşya ile görevlerini, başarımlarını ve evcil hayvanlarını koruyarak 1. seviyeden yeniden başla.</string>
+    <string name="rebirth_enabled_description">Emberkeep maceranda her şeyi başardığını hissettiğinde, Yeniden Doğuş Küresi\'ni kullanarak macerana yeni bir soluk getir! Pazardan bulabileceğin bu özel eşya ile görevlerini, başarımlarını ve evcil hayvanlarını koruyarak 1. seviyeden yeniden başla.</string>
     <string name="rebirth_achievement_description">Yeni bir maceraya başladın! Bu yeniden doğuş senin için %1$d idi, ulaştığın en yüksek seviye ise %2$d oldu.</string>
     <string name="rebirth_achievement_description_max">Yeni bir maceraya başladın! Bu yeniden doğuş senin için %1$d idi, ulaştığın en yüksek seviye ise %2$d veya daha yüksekti.</string>
     <string name="new_message">Yeni ileti</string>

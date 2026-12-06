@@ -28,7 +28,7 @@
     <string name="sync_data">Sincronizar Dados</string>
     <string name="hide_task_rewards">Esconder Recompensas de Tarefas</string>
     <string name="version_info">Versão %1$s (%2$d)</string>
-    <string name="log_out_of_habitica">Sair do Habitica\?</string>
+    <string name="log_out_of_habitica">Sair do Emberkeep\?</string>
     <string name="no_tasks">Criar um %s para adicionar a essa lista</string>
     <string name="an_egg">um Ovo</string>
     <string name="a_potion">uma Poção</string>

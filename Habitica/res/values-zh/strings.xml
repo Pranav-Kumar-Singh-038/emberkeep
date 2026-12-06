@@ -11,7 +11,7 @@
     <string name="SP_APIToken_title">API令牌</string>
     <string name="SP_APIToken_summary">你的API令牌</string>
     <string name="Language_title">语言</string>
-    <string name="Language_summary">更改Habitica的语言</string>
+    <string name="Language_summary">更改Emberkeep的语言</string>
     <string name="PS_contact_title">联系我</string>
     <string name="pref_account_header">账号</string>
     <string name="pref_first_day_of_the_week_title">每周的起始日</string>
@@ -33,7 +33,7 @@
     <string name="preference_push_invited_to_quest">你被邀请参加副本</string>
     <!--Adding tasks-->
     <string name="about_libraries">资源库</string>
-    <string name="about_habitica_open_source">Habitica是发布在Github上的开源软件</string>
+    <string name="about_habitica_open_source">Emberkeep是发布在Github上的开源软件</string>
     <string name="about_rate_our_app">给我们的应用打分</string>
     <string name="about_give_us_feedback">向我们发送反馈！</string>
     <string name="about_bugreport">提交Bug</string>
@@ -209,7 +209,7 @@
     <string name="notification_pet_fed">你喂食了你的%s！</string>
     <string name="notification_purchase_reward">你购买了一个奖励</string>
     <string name="world_quest">世界副本</string>
-    <string name="inn_description">需要休息一下？到Daniel的客栈暂停 Habitica 中一些难度较高的游戏机制：
+    <string name="inn_description">需要休息一下？到Daniel的客栈暂停 Emberkeep 中一些难度较高的游戏机制：
 \n
 \n • 你未完成的日常任务不会对你造成伤害（Boss仍会因其他队友未完成的日常任务而造成伤害）
 \n • 你的任务连击和习惯计数器将不会重置
@@ -238,14 +238,14 @@
     <string name="invite_existing_users">邀请现有玩家</string>
     <string name="send">发送</string>
     <string name="invite">寻找队友</string>
-    <string name="invite_username_description">如果你有朋友已经在使用Habitica，请在此处通过用户名邀请他们。</string>
-    <string name="invite_email_description">如果你的朋友通过你的邮件加入Habitica，他们将自动被邀请加入你的队伍！</string>
+    <string name="invite_username_description">如果你有朋友已经在使用Emberkeep，请在此处通过用户名邀请他们。</string>
+    <string name="invite_email_description">如果你的朋友通过你的邮件加入Emberkeep，他们将自动被邀请加入你的队伍！</string>
     <string name="add_invites">添加邀请</string>
     <string name="email">电子邮件</string>
     <string name="share_using">分享通过</string>
-    <string name="share_levelup">我通过改善现实生活中的习惯，在 #Habitica 中升到了 %d 级！</string>
-    <string name="share_hatched">我刚刚通过完成现实生活中的任务，在 #Habitica 中孵化了一只%1$s %2$s宠物！</string>
-    <string name="share_raised">我刚刚通过完成现实生活中的任务，在 #Habitica 中获得了一只%1$s坐骑！</string>
+    <string name="share_levelup">我通过改善现实生活中的习惯，在 #Emberkeep 中升到了 %d 级！</string>
+    <string name="share_hatched">我刚刚通过完成现实生活中的任务，在 #Emberkeep 中孵化了一只%1$s %2$s宠物！</string>
+    <string name="share_raised">我刚刚通过完成现实生活中的任务，在 #Emberkeep 中获得了一只%1$s坐骑！</string>
     <string name="open_in_store">打开Play商店</string>
     <string name="change_class_confirmation">你想要花费3颗宝石更改你的职业吗？</string>
     <string name="change_class_equipment_warning">这将退还你的属性点数，切换商店中解锁的装备，并改变你可使用的技能。</string>
@@ -255,7 +255,7 @@
     <string name="seasonalShop">季节商店</string>
     <string name="empty_inbox">你还没有任何信息。你可以通过玩家的公共聊天信息向其发送新信息！</string>
     <string name="party_invite">邀请好友可解锁</string>
-    <string name="login_incentive">定期登录Habitica可解锁</string>
+    <string name="login_incentive">定期登录Emberkeep可解锁</string>
     <string name="create_account">创建账号后解锁</string>
     <string name="successful_purchase">已购买%1$s</string>
     <string name="chat_message_copied">信息已复制到剪贴板</string>
@@ -266,38 +266,38 @@
     <string name="choose_recipient_title">选择收信人</string>
     <string name="action_continue">继续</string>
     <string name="invited_to_party">你被邀请加入队伍！</string>
-    <string name="stats_widget_label">Habitica属性</string>
+    <string name="stats_widget_label">Emberkeep属性</string>
     <string name="add_task">添加任务</string>
     <string name="add_habit">添加习惯</string>
     <string name="add_daily">添加日常任务</string>
     <string name="add_todo">添加待办事项</string>
     <string name="add_reward">添加奖励</string>
     <string name="all_dailies_completed">你已完成全部日常任务。干得好！</string>
-    <string name="widget_habit_button">Habitica完成习惯</string>
-    <string name="widget_dailies">Habitica日常任务</string>
-    <string name="widget_todo_list">Habitica待办事项</string>
+    <string name="widget_habit_button">Emberkeep完成习惯</string>
+    <string name="widget_dailies">Emberkeep日常任务</string>
+    <string name="widget_todo_list">Emberkeep待办事项</string>
     <string name="google_services_missing">找不到Google Play服务。</string>
     <string name="gem_purchase_toolbartitle">购买</string>
-    <string name="gem_purchase_title">购买宝石可为开发人员提供支持，并帮助Habitica维持运营</string>
+    <string name="gem_purchase_title">购买宝石可为开发人员提供支持，并帮助Emberkeep维持运营</string>
     <string name="gem_purchase_subtitle">你可以使用宝石为自己的账户购买有趣的额外物品</string>
     <string name="gem_purchase_listitem1">角色头像的炫酷装扮</string>
     <string name="gem_purchase_listitem2">超棒的背景</string>
     <string name="gem_purchase_listitem3">奖励宠物蛋的副本</string>
     <string name="gem_purchase_listitem4">可在100级以前更改职业</string>
-    <string name="support_habitica">支持Habitica</string>
+    <string name="support_habitica">支持Emberkeep</string>
     <string name="skill_transformation_use">使用</string>
     <string name="hatching_market_info">没有得到想要的掉落物品？去市场看看！</string>
     <string name="feeding_market_info">需要不同的食物？从市场可以买到更多！</string>
     <string name="open_market">打开市场</string>
-    <string name="cds_description">你的日常任务会在%1$s后第一次打开Habitica时重置。请确保在此之前完成了你的日常任务！</string>
+    <string name="cds_description">你的日常任务会在%1$s后第一次打开Emberkeep时重置。请确保在此之前完成了你的日常任务！</string>
     <string name="AudioTheme_title">音效主题</string>
-    <string name="AudioTheme_summary">更改Habitica的音效主题</string>
+    <string name="AudioTheme_summary">更改Emberkeep的音效主题</string>
     <!--Login Incentives-->
     <string name="see_you_tomorrow">明天见！</string>
     <string name="belongs_to_challenge">来自挑战</string>
     <string name="has_reminder">有提醒</string>
     <string name="has_tag">有标签</string>
-    <string name="subscribe_title">购买订阅支持我们的小团队以及帮助维持Habitica运作</string>
+    <string name="subscribe_title">购买订阅支持我们的小团队以及帮助维持Emberkeep运作</string>
     <string name="subscribe_prompt">订阅即享更多奖励，助您时刻保持动力</string>
     <string name="subscribe_listitem1">月度免费宝石</string>
     <string name="subscribe_listitem2">月度神秘沙漏</string>
@@ -320,7 +320,7 @@
     <string name="cancel_subscription">取消订阅</string>
     <string name="cancel_subscription_google_description">不想继续订阅了？你可以在GooglePlay商店的付款和订阅栏目找到取消订阅的选项。任何结存的订阅将会被累加到你取消前的最后一天。</string>
     <string name="cancel_subscription_notgoogle_description">不想继续订阅了？由于手机支付的限制，您只能通过我们的网站取消订阅。请点击下方按钮登录您的账号，点击右上角的用户图标，然后转到订阅。任何结存的订阅都将在订阅结束后生效。我们会想念您的！</string>
-    <string name="visit_habitica_website">访问Habitica网页版</string>
+    <string name="visit_habitica_website">访问Emberkeep网页版</string>
     <string name="current_bonuses">现有的奖励</string>
     <string name="months_subscribed">订阅月数</string>
     <string name="current_hourclasses">现有的神秘沙漏</string>
@@ -341,11 +341,11 @@
     <string name="official">官方</string>
     <string name="challenge">挑战</string>
     <string name="not_part_of_a_challenge">你现在没有参加任何挑战！</string>
-    <string name="join_a_challenge">加入一个挑战，在你的任务列表中添加一组精心策划的任务，然后与其他Habitica居民展开竞争，赢得成就及宝石！</string>
+    <string name="join_a_challenge">加入一个挑战，在你的任务列表中添加一组精心策划的任务，然后与其他Emberkeep居民展开竞争，赢得成就及宝石！</string>
     <string name="check_the_public_challenge_tab">点击“公开”标签，寻找最适合你的挑战！</string>
     <string name="inbox">信息</string>
     <string name="special">特殊</string>
-    <string name="gem_for_gold_description">因为你订阅了Habitica，所以你每月可以使用金币购买一定数量的宝石。</string>
+    <string name="gem_for_gold_description">因为你订阅了Emberkeep，所以你每月可以使用金币购买一定数量的宝石。</string>
     <string name="gem_shop">宝石</string>
     <string name="mystery_item">神秘物品</string>
     <string name="myster_item_notes">订阅者每个月都能收到一件神秘物品。该物品通常在月底前一周左右发布。</string>
@@ -362,7 +362,7 @@
     <string name="not_owned">未拥有</string>
     <string name="login_btn_fb">Facebook登录</string>
     <string name="action_back">背部</string>
-    <string name="welcome_text">哦，你一定是新来的。我叫Justin，是你在Habitica的向导。
+    <string name="welcome_text">哦，你一定是新来的。我叫Justin，是你在Emberkeep的向导。
 \n
 \n首先，我们该怎么称呼你呢？你可以随意选择我为你生成的名字，等你设置好后，我们就可以开始创建你的角色形象！</string>
     <string name="randomize">随机</string>
@@ -392,8 +392,8 @@
     <string name="maintenance">维护</string>
     <string name="reload_content">重新加载内容</string>
     <string name="dailyDueDefaultView">默认显示日常任务为“激活”页面</string>
-    <string name="no_billing_gems">你的设备不支持任何支付方式。如果你想要购买宝石，请使用Habitica网页版。</string>
-    <string name="no_billing_subscriptions">你的设备不支持任何支付方式。如果你想要购买订阅，请使用Habitica网页版。</string>
+    <string name="no_billing_gems">你的设备不支持任何支付方式。如果你想要购买宝石，请使用Emberkeep网页版。</string>
+    <string name="no_billing_subscriptions">你的设备不支持任何支付方式。如果你想要购买订阅，请使用Emberkeep网页版。</string>
     <string name="save">保存</string>
     <string name="location">位置</string>
     <string name="gem_reward">宝石奖励</string>
@@ -463,7 +463,7 @@
     <string name="fix_character_values">修复角色数值</string>
     <string name="saving">保存</string>
     <string name="forgot_password_title">发送密码重置链接至电子邮箱</string>
-    <string name="forgot_password_description">请输入你的用户名或注册Habitica帐号时使用的电子邮箱地址。</string>
+    <string name="forgot_password_description">请输入你的用户名或注册Emberkeep帐号时使用的电子邮箱地址。</string>
     <string name="profile">简介</string>
     <string name="profile_summary">编辑你的公开简介。</string>
     <string name="display_name">昵称</string>
@@ -508,12 +508,12 @@
     <string name="check_into_inn">入住客栈</string>
     <string name="community_guidelines">社区准则</string>
     <string name="view_community_guidelines">查看社区准则</string>
-    <string name="guidelines_description">Habitica努力为不同年龄和背景的玩家创造一个友好的环境。如果您有疑问，请查阅我们的准则。</string>
+    <string name="guidelines_description">Emberkeep努力为不同年龄和背景的玩家创造一个友好的环境。如果您有疑问，请查阅我们的准则。</string>
     <string name="helpful_links">帮助链接</string>
     <string name="view_faq">查看常见问题</string>
     <string name="report_bug">提交Bug</string>
     <string name="player_tiers">贡献者等级</string>
-    <string name="tiers_descriptions">你在聊天中看到的彩色用户名代表了一个人的贡献者等级。等级越高，表示此人通过艺术、代码、社区等方式为habitica做出的贡献越大！</string>
+    <string name="tiers_descriptions">你在聊天中看到的彩色用户名代表了一个人的贡献者等级。等级越高，表示此人通过艺术、代码、社区等方式为emberkeep做出的贡献越大！</string>
     <string name="navigation_drawer_open">打开导航栏</string>
     <string name="navigation_drawer_close">关闭导航栏</string>
     <string name="world_boss">世界Boss</string>
@@ -528,7 +528,7 @@
     <string name="stable_owner_long">驯兽师Matt</string>
     <string name="hide_boss_art">隐藏boss图像</string>
     <string name="active_world_boss">活跃的世界Boss</string>
-    <string name="no_party_title">和队友一起玩Habitica</string>
+    <string name="no_party_title">和队友一起玩Emberkeep</string>
     <string name="join_party_title">想要加入队伍？</string>
     <string name="world_boss_description_title">世界boss是什么？</string>
     <string name="world_boss_description_1">通过完成任务来攻击Boss</string>
@@ -567,7 +567,7 @@
     <string name="world_boss_description_2">Boss不会因为你没完成任务而攻击你，但是会积累怒气值，如果怒气值蓄满，Boss会随机攻击一个店主！</string>
     <string name="world_boss_description_3">你可以同时挑战普通副本的Boss们，伤害对两者都有效</string>
     <string name="world_boss_description_4">在酒馆可以看到Boss攻略进度和怒气伤害</string>
-    <string name="world_boss_action_prompt">打败Boss就能获得特殊奖励！快来从%s的手里拯救Habitica吧！</string>
+    <string name="world_boss_action_prompt">打败Boss就能获得特殊奖励！快来从%s的手里拯救Emberkeep吧！</string>
     <string name="seasonalShop_owner_long">季节女巫</string>
     <string name="challenge_categories">挑战类型</string>
     <string name="joined">加入时间</string>
@@ -589,13 +589,13 @@
     <string name="collapse_notes">收起</string>
     <string name="reset_streak">重置连击次数</string>
     <string name="week_reminder_title">任务完成了吗？</string>
-    <string name="week_reminder_text">现在就在Habitica中勾选它们以获得奖励和经验值！</string>
+    <string name="week_reminder_text">现在就在Emberkeep中勾选它们以获得奖励和经验值！</string>
     <string name="last_login">最近一次签到</string>
     <string name="total_checkins">总签到次数</string>
     <string name="usernamePromptTitle">是时候设置用户名了！</string>
     <string name="usernamePromptBody">登录名现在是唯一的用户名，它将显示在你的昵称旁边，用于邀请、聊天时的@提及和发送信息。</string>
-    <string name="usernamePromptWiki">如果你想了解更多有关此变动的信息，<a href="https://habitica.wikia.com/wiki/Player_Names">请访问我们的维基。</a></string>
-    <string name="usernamePromptDisclaimer">用户名应当符合我们的<a href="https://habitica.com/static/terms">服务条款</a>和<a href="https://habitica.com/static/community-guidelines">社区准则</a>。如果你之前没有设置登录名，你的用户名将自动生成。</string>
+    <string name="usernamePromptWiki">如果你想了解更多有关此变动的信息，<a href="https://emberkeep.wikia.com/wiki/Player_Names">请访问我们的维基。</a></string>
+    <string name="usernamePromptDisclaimer">用户名应当符合我们的<a href="https://emberkeep.com/static/terms">服务条款</a>和<a href="https://emberkeep.com/static/community-guidelines">社区准则</a>。如果你之前没有设置登录名，你的用户名将自动生成。</string>
     <string name="confirm_username_title">你确定要使用你当前的用户名吗？</string>
     <string name="confirm_username_description">用户名一经确认就会显示在邀请、@提及和私信中。你可以随时在设置中更改用户名。</string>
     <string name="cancel">取消</string>
@@ -606,7 +606,7 @@
     <string name="username_copied">用户名已复制到剪贴板</string>
     <string name="welcomeNameTitle">我们该怎么称呼你呢？</string>
     <string name="display_name_length_error">昵称长度必须介于1至30个字符之间</string>
-    <string name="setup_task_join_habitica">加入Habitica（勾选我以完成！）</string>
+    <string name="setup_task_join_habitica">加入Emberkeep（勾选我以完成！）</string>
     <string name="setup_task_join_habitica_notes">你可以完成、编辑或删除此待办事项。</string>
     <string name="setup_task_reward">自我奖励</string>
     <string name="setup_task_reward_notes">看电视、玩游戏、吃零食，一切由你决定！</string>
@@ -674,8 +674,8 @@
     <string name="from_balance">来自余额</string>
     <string name="purchase">购买</string>
     <string name="preference_push_party_mention">在队伍中被@提及</string>
-    <string name="more_out_of_habitica">从Habitica中得到更多</string>
-    <string name="gift_gems_disclaimer">Habitica决不会要求你向其他玩家赠送宝石。向他人讨要宝石是一种违反社区准则的行为，应举报至admin@habitica.com。</string>
+    <string name="more_out_of_habitica">从Emberkeep中得到更多</string>
+    <string name="gift_gems_disclaimer">Emberkeep决不会要求你向其他玩家赠送宝石。向他人讨要宝石是一种违反社区准则的行为，应举报至admin@emberkeep.com。</string>
     <string name="gems_gift_description">想要将闪闪发光的宝石赠送别人吗？</string>
     <string name="profile_gift_subscription">赠送
 \n订阅</string>
@@ -700,7 +700,7 @@
     <string name="inviteFriendTitle">邀请朋友</string>
     <string name="joinedChallengeDescription">你通过参加一个挑战来考验自己！</string>
     <string name="joinedChallengeTitle">参加挑战</string>
-    <string name="joinedGuildDescription">通过加入一个公会涉足了Habitica的社交领域！</string>
+    <string name="joinedGuildDescription">通过加入一个公会涉足了Emberkeep的社交领域！</string>
     <string name="joinedGuildTitle">加入公会</string>
     <string name="triadBingoDescription">你找到了所有宠物，驯服了所有坐骑，并再次找到所有宠物，获得了“大三元”成就！</string>
     <string name="triadBingoTitle">大三元</string>
@@ -753,7 +753,7 @@
     <string name="setup_task_habit_2_notes">或在编辑界面删除</string>
     <string name="setup_task_habit_2">点击此处将其编辑为一个你想要戒掉的坏习惯</string>
     <string name="setup_task_habit_1_notes">习惯、日常任务或待办事项</string>
-    <string name="setup_task_habit_1">在Habitica中添加一项任务</string>
+    <string name="setup_task_habit_1">在Emberkeep中添加一项任务</string>
     <string name="cost">价格</string>
     <string name="joined_guild">你加入了公会</string>
     <string name="left_guild">你离开了公会</string>
@@ -769,7 +769,7 @@
     <string name="mystery_sets">神秘套装</string>
     <string name="report_message_hint">举报理由</string>
     <string name="report_message_title">举报%s违规：</string>
-    <string name="report_explanation">你**只能**举报违反[社区准则]（https://habitica.com/static/community-guidelines）和/或[服务条款]（https://habitica.com/static/terms）的信息。不当的举报是违规行为。</string>
+    <string name="report_explanation">你**只能**举报违反[社区准则]（https://emberkeep.com/static/community-guidelines）和/或[服务条款]（https://emberkeep.com/static/terms）的信息。不当的举报是违规行为。</string>
     <string name="gems_to_gift">要赠送的宝石</string>
     <string name="preference_push_joined_guild_mention">在已加入的公会中被@提及</string>
     <string name="preference_push_unjoined_guild_mention">在未加入的公会中被@提及</string>
@@ -789,14 +789,14 @@
     <string name="not_recurring">关闭续订</string>
     <string name="ending_on">于%s结束</string>
     <string name="subscribe_options_title">选择适合你的订阅长度</string>
-    <string name="thanks_for_supporting">感谢你对Habitica的支持</string>
+    <string name="thanks_for_supporting">感谢你对Emberkeep的支持</string>
     <string name="renew_subscription">续订</string>
     <string name="resubscribe">恢复订阅</string>
     <string name="resubscribe_description">想要继续享受福利？您可以在当前订阅到期前开始新的订阅以继续享受您的福利。</string>
     <string name="save_20">节省20%</string>
     <string name="gifted">已赠送</string>
-    <string name="gift_confirmation_text_sub">你向@%1$s赠送了一份为期%2$s个月的Habitica订阅。</string>
-    <string name="gift_confirmation_text_sub_g1g1">你向%1$s赠送了一份为期%2$s个月的Habitica订阅，由于我们的赠一得一促销活动，相同的订阅也已添加至你的账号！</string>
+    <string name="gift_confirmation_text_sub">你向@%1$s赠送了一份为期%2$s个月的Emberkeep订阅。</string>
+    <string name="gift_confirmation_text_sub_g1g1">你向%1$s赠送了一份为期%2$s个月的Emberkeep订阅，由于我们的赠一得一促销活动，相同的订阅也已添加至你的账号！</string>
     <string name="gift_gems_subtitle">在下方选择你想要赠送的宝石包！</string>
     <string name="subscription_credit">结存订阅</string>
     <string name="group_plan">团队计划</string>
@@ -804,7 +804,7 @@
     <string name="empty_description_dailies_filtered">没有符合你当前筛选条件的日常任务。</string>
     <string name="empty_description_habits_filtered">没有符合你当前筛选条件的习惯。</string>
     <string name="cancel_subscription_group_plan">因为您的队伍或公会拥有团队计划，所以您将得到免费的订阅资格。如果您离开团队或团队计划被所有者取消，您的订阅便会被取消。您购买的订阅将会在团队计划后顺延。</string>
-    <string name="cancel_subscription_group_plan_owner">因为您是队伍或公会的团队计划的所有者，所以您将得到免费的订阅资格。如果您取消团队计划，您的订阅便会被取消。您购买的订阅将会在团队计划后顺延。你可以在Habitica的网页版中取消团队计划。</string>
+    <string name="cancel_subscription_group_plan_owner">因为您是队伍或公会的团队计划的所有者，所以您将得到免费的订阅资格。如果您取消团队计划，您的订阅便会被取消。您购买的订阅将会在团队计划后顺延。你可以在Emberkeep的网页版中取消团队计划。</string>
     <string name="owner">所有者</string>
     <string name="member_group_plan">团队计划成员</string>
     <string name="member">成员</string>
@@ -816,7 +816,7 @@
     <string name="gift_a_subscription">赠送订阅</string>
     <string name="g1g1_info_2_text">点击“赠送订阅”，输入你想要赠送的账号的用户名。然后选择要赠送的订阅长度并付款。你的账号将自动获得与你刚刚赠送的订阅相同的订阅。</string>
     <string name="g1g1_info_2">如何使用</string>
-    <string name="g1g1_info_3_text">本促销仅适用于你向另一位Habitica居民赠送订阅。如果你或你的礼物接收人已经拥有一份订阅，赠送的订阅将增加至结存订阅，只有在当前订阅被取消或过期后才会生效。</string>
+    <string name="g1g1_info_3_text">本促销仅适用于你向另一位Emberkeep居民赠送订阅。如果你或你的礼物接收人已经拥有一份订阅，赠送的订阅将增加至结存订阅，只有在当前订阅被取消或过期后才会生效。</string>
     <string name="g1g1_info_3">限制事项</string>
     <string name="limited_event">限时活动</string>
     <string name="g1g1_duration">12月17日至1月6日</string>
@@ -827,7 +827,7 @@
     <string name="pref_emails_checkbox">开启邮件通知</string>
     <string name="preference_email_subscription_reminder">订阅提醒</string>
     <string name="preference_email_kicked_group">已被踢出团队</string>
-    <string name="preference_email_onboarding">Habitica账号设置指导</string>
+    <string name="preference_email_onboarding">Emberkeep账号设置指导</string>
     <string name="skill_unlocks_at">技能将在%d级解锁</string>
     <string name="locked">未解锁</string>
     <string name="unlock_previous">完成副本%d后解锁</string>
@@ -847,9 +847,9 @@
     <string name="subscribe_listitem5">特殊宠物，物品掉落率的提高</string>
     <string name="create_account_short">创建一个账号</string>
     <string name="login_incentive_short_count">%d次签到</string>
-    <string name="login_incentive_short">定期登录Habitica</string>
+    <string name="login_incentive_short">定期登录Emberkeep</string>
     <string name="party_invite_short">寻找队友</string>
-    <string name="login_incentive_count">签到Habitica%d次后解锁。</string>
+    <string name="login_incentive_count">签到Emberkeep%d次后解锁。</string>
     <string name="remaining_1hour">剩余1小时</string>
     <string name="remaining_hours">剩余%dh小时</string>
     <string name="remaining_1Minute">剩余1分钟</string>
@@ -867,7 +867,7 @@
     <string name="skill_progress_title">使用技能</string>
     <string name="authentication_error_body">你的用户名或密码不正确。</string>
     <string name="network_error_no_network_body">你没有连接互联网。</string>
-    <string name="stat_description">所有Habitica角色都有四个影响Habitica游戏玩法的属性。
+    <string name="stat_description">所有Emberkeep角色都有四个影响Emberkeep游戏玩法的属性。
 \n
 \n**力量（STR）**会增加暴击几率并提高对副本Boss造成的伤害。战士和盗贼可通过他们的职业装备提升力量。
 \n
@@ -881,16 +881,16 @@
     <string name="mana_description">法力值在10级时通过职业系统解锁，并在你11级开始学习技能后允许你**使用技能**。
 \n
 \n每日重置时会**恢复一些法力值**，你也可以通过完成任务或使用法师的职业技能恢复更多法力值。</string>
-    <string name="gems_description">宝石是一种用真实货币购买的货币，可用于购买Habitica中的附加内容，是Habitica团队除订阅之外的主要收入来源之一。
+    <string name="gems_description">宝石是一种用真实货币购买的货币，可用于购买Emberkeep中的附加内容，是Emberkeep团队除订阅之外的主要收入来源之一。
 \n
 \n所有用宝石购买的内容都是纯粹的装饰，或者可以随时间的推移而免费获得。
 \n
-\n你还可以通过其他玩家的赠送、挑战奖励、对Habitica做出贡献或订阅来获得宝石。</string>
-    <string name="gold_description">金币是Habitica中的**主要货币**，可用于购买某些装备、副本、物品，甚至是你自己的自定义奖励。
+\n你还可以通过其他玩家的赠送、挑战奖励、对Emberkeep做出贡献或订阅来获得宝石。</string>
+    <string name="gold_description">金币是Emberkeep中的**主要货币**，可用于购买某些装备、副本、物品，甚至是你自己的自定义奖励。
 \n
 \n通过完成任务或副本，或通过某些职业技能可以**获得金币**。更高的**感知属性**会提高你获取的金币数量。
 \n
-\n如果你订阅了Habitica，你可以使用金币购买一定数量的宝石，具体数量由你的订阅时长决定。</string>
+\n如果你订阅了Emberkeep，你可以使用金币购买一定数量的宝石，具体数量由你的订阅时长决定。</string>
     <string name="game_mechanics">游戏机制</string>
     <string name="subscriber_currency">订阅者货币</string>
     <string name="common_questions">常见问题</string>
@@ -907,14 +907,14 @@
     <string name="hourglasses_description">神秘沙漏是一种极为稀有的货币，仅限订阅用户获取。你可在时空旅行者商店中购买往期订阅专属装备套装、专属宠物、坐骑、动画背景甚至特殊副本！这些超值特权将助您全年保持高效，为每个成就加冕！
 \n
 \n订阅用户将在每个享有订阅福利的月初收到1枚神秘沙漏，并享有多项特权。若对时空旅者提供的服务感兴趣，请务必查看我们的订阅选项！</string>
-    <string name="clear_cache_description">要清除缓存，请打开手机的应用设置。前往存储&gt;应用&gt;Habitica，然后点击清除缓存。</string>
+    <string name="clear_cache_description">要清除缓存，请打开手机的应用设置。前往存储&gt;应用&gt;Emberkeep，然后点击清除缓存。</string>
     <string name="clear_cache">清除缓存</string>
     <string name="manual_sync_restart">手动同步或重启</string>
     <string name="update_app_description">我们会不断发布新的修复补丁，请查看Play Store以确认是否有可用的更新。</string>
     <string name="update_app">更新应用</string>
     <string name="support">支持</string>
     <string name="wacky">搞怪</string>
-    <string name="habitica_questions">Habitica常见问题</string>
+    <string name="habitica_questions">Emberkeep常见问题</string>
     <string name="could_not_find_user">找不到玩家</string>
     <string name="animal_ears">动物耳朵</string>
     <string name="animal_tail">动物尾巴</string>
@@ -932,7 +932,7 @@
 \n如果你的**生命值降到0**，你将降低一级，失去所有金币和一件装备。丢失的装备可以重新购买。</string>
     <string name="health_points">生命值</string>
     <string name="stats_currency">属性与货币</string>
-    <string name="how_best_habitica">不知道如何更好地使用Habitica？</string>
+    <string name="how_best_habitica">不知道如何更好地使用Emberkeep？</string>
     <string name="send_bug_prompt">向我们发送错误报告，我们会尽快给您回复！</string>
     <string name="overview">教程</string>
     <string name="support_bug_title">我们一直在努力根据玩家的反馈来改进我们的应用程序，但有时也会有一些错误出现……</string>
@@ -945,7 +945,7 @@
     <string name="suggestions_feedback_description">如果你愿意给我们反馈或想请求新的功能，请告诉我们！</string>
     <string name="contact_us">联系我们</string>
     <string name="using_habitica_description">我们将为你讲解基础知识并回答常见问题，帮助你快速入门</string>
-    <string name="using_habitica">使用Habitica</string>
+    <string name="using_habitica">使用Emberkeep</string>
     <string name="level_unabbreviated">%d级</string>
     <string name="delete_reminder">删除提醒</string>
     <string name="number_responded">%1$d/%2$d已回应</string>
@@ -1043,17 +1043,17 @@
     <string name="congratulations">恭喜！</string>
     <string name="you_won_challenge">你赢得了一项挑战</string>
     <string name="hurray">好耶！</string>
-    <string name="end_challenge_description">要结束挑战，请登录Habitica网页版，然后点击挑战页面右侧的“结束挑战”按钮。</string>
+    <string name="end_challenge_description">要结束挑战，请登录Emberkeep网页版，然后点击挑战页面右侧的“结束挑战”按钮。</string>
     <string name="action_end_challenge">结束挑战</string>
     <string name="open_website">打开网页版</string>
-    <string name="create_guild_description">要创建公会，请登录Habitica网页版，然后点击“我的公会”页面中的“创建”按钮。</string>
+    <string name="create_guild_description">要创建公会，请登录Emberkeep网页版，然后点击“我的公会”页面中的“创建”按钮。</string>
     <string name="create_guild">创建公会</string>
     <string name="purchase_immediately_description">购买后立即生效！</string>
     <string name="fortify_shop_description">将所有任务恢复至中性状态（黄色），并回满生命值</string>
     <string name="fortify_shop">稳固药水</string>
     <string name="invitation_title_no_leader">你被邀请加入队伍</string>
     <string name="you">你</string>
-    <string name="login_disclaimer">注册即表示你已阅读并同意<a href="https://habitica.com/static/terms">服务条款</a>和<a href="https://habitica.com/static/privacy">隐私政策。</a></string>
+    <string name="login_disclaimer">注册即表示你已阅读并同意<a href="https://emberkeep.com/static/terms">服务条款</a>和<a href="https://emberkeep.com/static/privacy">隐私政策。</a></string>
     <string name="finish">结束</string>
     <string name="user_is_blocked_explanation">被拉黑玩家无法向你发送私信，但你仍可以看到他的帖子</string>
     <string name="user_is_blocked">你已拉黑此玩家</string>
@@ -1066,7 +1066,7 @@
     <string name="rejoin_guild">你可以在公会：发现页面重新加入此公会</string>
     <string name="leave_guild_challenges_confirmation">离开公会后，你还想保留已加入的挑战吗？</string>
     <string name="leave_party_challenges_confirmation">离开队伍后，你还想保留已加入的挑战吗？</string>
-    <string name="month_reminder_text">有时重新开始是最好的选择，Habitica可以提供帮助！</string>
+    <string name="month_reminder_text">有时重新开始是最好的选择，Emberkeep可以提供帮助！</string>
     <string name="month_reminder_title">需要改变生活作息吗？</string>
     <string name="available_for">购买时间剩余%s</string>
     <string name="reloaded_content">已重新加载内容</string>
@@ -1094,7 +1094,7 @@
     <string name="caused_damage">你对boss造成了伤害</string>
     <string name="locked_equipment_shop_dialog">你必须依次购买前面的商品后才能解锁此物品</string>
     <string name="survey_menu_description">花费5分钟填写这份调查问卷来帮助我们成长，并获得一项成就！</string>
-    <string name="survey_title">Habitica玩家问卷调查</string>
+    <string name="survey_title">Emberkeep玩家问卷调查</string>
     <string name="go_to_survey">前往填写调查问卷</string>
     <string name="no_longer_available">已下架</string>
     <string name="open_for">%s后关闭</string>
@@ -1223,10 +1223,10 @@
     <string name="delete_account_subscription_active">你不能在处于订阅状态中时删除你的账号。请先取消订阅。</string>
     <string name="go_to_subscription">前往订阅</string>
     <string name="mor_gems_title">你需要更多宝石才能购买它！</string>
-    <string name="gems_support">购买宝石支持我们的Habitica小团队</string>
+    <string name="gems_support">购买宝石支持我们的Emberkeep小团队</string>
     <string name="month_released">发布月份</string>
     <string name="incorrect_password">密码错误</string>
-    <string name="habitica_official">Habitica官方</string>
+    <string name="habitica_official">Emberkeep官方</string>
     <string name="creativity">创作</string>
     <string name="health_fitness">健康和健身</string>
     <string name="finance">理财</string>
@@ -1250,12 +1250,12 @@
         <item quantity="other">%d人</item>
     </plurals>
     <string name="level_abbreviated">%d级</string>
-    <string name="push_notification_system_settings_reminders">在系统设置中允许Habitica发送通知以接收提醒</string>
+    <string name="push_notification_system_settings_reminders">在系统设置中允许Emberkeep发送通知以接收提醒</string>
     <string name="title">标题</string>
     <string name="positive_sentence">增加</string>
     <string name="negative_sentence">减少</string>
     <string name="push_notification_system_settings_title">通知已关闭</string>
-    <string name="push_notification_system_settings_description">在系统设置中允许Habitica发送通知以接收推送</string>
+    <string name="push_notification_system_settings_description">在系统设置中允许Emberkeep发送通知以接收推送</string>
     <string name="enable_notifications">开启通知</string>
     <string name="find_new_member">寻找队友</string>
     <string name="find_more_members">寻找更多队友</string>
@@ -1353,11 +1353,11 @@
     </plurals>
     <string name="change_class_message">这将移除你当前的职业并退还所有属性点数，然后你可以选择一个新职业</string>
     <string name="reset_account_description_no_pw">你将会失去所有的等级、金币和经验。你设置的所有任务及其任务历史数据将会被删除（挑战任务除外）。你将失去除了订阅者物品和免费纪念物品外的所有装备，但你之后可以重新购买被删除的物品。重新购买职业专属装备需要对应的职业。你当前的职业、成就、宠物和坐骑将会保留。如果你已确定要重置数据，请在下方输入“RESET”。</string>
-    <string name="report_message_explanation">您只能举报违反[社区准则](https://habitica.com/static/community-guidelines)和/或[服务条款](https://habitica.com/static/terms)的帖子。提交虚假报告违反了 Habitica 社区准则。</string>
+    <string name="report_message_explanation">您只能举报违反[社区准则](https://emberkeep.com/static/community-guidelines)和/或[服务条款](https://emberkeep.com/static/terms)的帖子。提交虚假报告违反了 Emberkeep 社区准则。</string>
     <string name="todo_summary_description">这是一项没有截止日期的 **%1$s** 任务。</string>
     <string name="shadow_mute_user">禁言</string>
     <string name="plenty_of_potions_description">我们返场了 10 种最受社区欢迎的魔法孵化药水。前往 \"市场 \"来完善你的收藏吧！</string>
-    <string name="report_user_explanation">您只能举报违反[社区准则](https://habitica.com/static/community-guidelines)和/或[服务条款](https://habitica.com/static/terms)的玩家。提交虚假报告是违反 Habitica 社区准则的行为。</string>
+    <string name="report_user_explanation">您只能举报违反[社区准则](https://emberkeep.com/static/community-guidelines)和/或[服务条款](https://emberkeep.com/static/terms)的玩家。提交虚假报告是违反 Emberkeep 社区准则的行为。</string>
     <string name="message_flagged">信息已被举报 %d 次。</string>
     <string name="birthday_limitations">这是一个限时活动，从 %1$s 开始，到 %2$s 结束。在此期间可以购买限定版欢腾的狮鹫蛇和十种魔法孵化药水。“四件免费礼品”部分中列出的其他礼品将自动发送到礼品发送日前 30 天内活跃的所有帐户。礼品发送后创建的账户将无法领取礼品。</string>
     <string name="ban_user_confirm">你想要封禁此玩家吗？</string>
@@ -1369,7 +1369,7 @@
     <string name="amazon">亚马逊</string>
     <string name="x_and_y">%1$s和%2$s</string>
     <string name="animated_gryphatrice_pet">欢沁狮鹫蛇宠物</string>
-    <string name="birthday_title_description">收下以下礼物和专属物品，庆祝Habitica的10岁生日！</string>
+    <string name="birthday_title_description">收下以下礼物和专属物品，庆祝Emberkeep的10岁生日！</string>
     <string name="limited_edition">限定版</string>
     <string name="thanks_for_support">感谢你的支持！</string>
     <string name="plenty_of_potions">大量药水</string>
@@ -1501,13 +1501,13 @@
     <string name="customization_shop_check_out">前往个性商店探索更多头像装扮方案！</string>
     <string name="switches_in_x">切换%s</string>
     <string name="tap_to_reload">刷新以查看新物品</string>
-    <string name="report_challenge_explanation">您只能举报违反[《社区准则》](https://habitica.com/static/community-guidelines)和/或[《服务条款》](https://habitica.com/static/terms)的挑战。虚假举报行为本身是违反Habitica社区规范的。</string>
+    <string name="report_challenge_explanation">您只能举报违反[《社区准则》](https://emberkeep.com/static/community-guidelines)和/或[《服务条款》](https://emberkeep.com/static/terms)的挑战。虚假举报行为本身是违反Emberkeep社区规范的。</string>
     <string name="report_reason_title_challenge">您举报该挑战任务的原因是？</string>
     <string name="see_other_sub_options">查看其他订阅方案</string>
     <string name="benefits_end">额外奖励将于%s结束</string>
     <string name="resubscribe_description_gift">希望继续享受订阅权益？开启自动续订即可保持权益生效。</string>
     <string name="change_class_to_x">修改职业为%s</string>
-    <string name="contrib_tier_description">若您看到带有彩色昵称和图标的账号，那便是贡献者等级！无论是通过翻译或编码等，为Habitica做出贡献的成员都会被授予等级。等级越高，代表该玩家的贡献越大。</string>
+    <string name="contrib_tier_description">若您看到带有彩色昵称和图标的账号，那便是贡献者等级！无论是通过翻译或编码等，为Emberkeep做出贡献的成员都会被授予等级。等级越高，代表该玩家的贡献越大。</string>
     <string name="visit_faq">查看常见问题</string>
     <string name="empty_quests_description">通过升级、登录奖励或[副本商店](/shops/quests)获得副本！</string>
     <string name="empty_special_description_subscribed">在季节盛典期间和订阅用户月初发放的专属的神秘装备礼盒中获取变身道具！</string>
@@ -1522,7 +1522,7 @@
     <string name="empty_food_description">完成任务、购买宝箱，或前往[市场](/shops/market)囤货！</string>
     <string name="item_footer_title">没有从副本中获得正确的奖励：%s？</string>
     <string name="item_footer_description">前往[市场](/shops/market)选购所需物品！</string>
-    <string name="g1g1_promo_info_limitations_noutc">本次限时活动期限为 %1$s 至，%2$s。此促销仅适用于向其他Habitica用户赠送订阅。如您或受赠人为订阅用户，则所获赠时长将转为预存权益，将于现订阅服务终止后启用。</string>
+    <string name="g1g1_promo_info_limitations_noutc">本次限时活动期限为 %1$s 至，%2$s。此促销仅适用于向其他Emberkeep用户赠送订阅。如您或受赠人为订阅用户，则所获赠时长将转为预存权益，将于现订阅服务终止后启用。</string>
     <string name="by_invite">通过邀请</string>
     <string name="habiticans_looking_party">这些玩家正在寻找队伍</string>
     <string name="habiticans_looking_party_empty">当前暂无玩家申请组队，稍后再来看看吧！</string>
@@ -1575,7 +1575,7 @@
     <string name="subscribe_listitem2_description_2">随时间累积获得时之沙漏，即可在时空旅人商店兑换物品</string>
     <string name="max_gem_cap">宝石持有上限</string>
     <string name="max_gem_cap_text">立即以最大宝石持有上限开始游戏</string>
-    <string name="open_habitica_website">访问Habitica网站</string>
+    <string name="open_habitica_website">访问Emberkeep网站</string>
     <string name="gem_cap_extra">%1$d/%2$d宝石上限</string>
     <string name="gem_cap">宝石上限</string>
     <string name="set">套装</string>
@@ -1593,7 +1593,7 @@
     <string name="empty_potions_description">完成任务、孵化药水副本，或直接前往 [Market](/shops/market)去购买所需物品吧！</string>
     <string name="next_switch_in_x">下次切换在%s后</string>
     <string name="rescrubscribe_to_pick_up">重新订阅即可继续您的旅程！</string>
-    <string name="register_tos_confirm">您同意我们的 <a href="https://habitica.com/static/terms">服务条款</a> 并且已经阅读了我们的 <a href="https://habitica.com/static/privacy">隐私政策</a>.</string>
+    <string name="register_tos_confirm">您同意我们的 <a href="https://emberkeep.com/static/terms">服务条款</a> 并且已经阅读了我们的 <a href="https://emberkeep.com/static/privacy">隐私政策</a>.</string>
     <string name="popular">热门</string>
     <string name="enjoy_benefits">享受你的订阅者专属奖励</string>
     <string name="customizations_owner">Felicitus</string>
@@ -1601,24 +1601,24 @@
     <string name="unlocks_x_gems_per_month">他们每月可在商店解锁%d颗宝石</string>
     <string name="two_gems_per_month_gift">他们在订阅期间每月可获取+2宝石</string>
     <string name="use_skill">使用技能</string>
-    <string name="change_email_description">此邮箱用于登录 Habitica 及接收系统通知。</string>
+    <string name="change_email_description">此邮箱用于登录 Emberkeep 及接收系统通知。</string>
     <string name="change_username_description">用户名长度应为 1-20 个字符，仅可使用：英文小写字母 a 至 z、数字 0 至 9、连字符 (-) 或下划线 (_)。</string>
     <string name="change_display_name">修改昵称</string>
-    <string name="display_name_description">此名称将作为您在 Habitica 中的角色名称显示。与用户名不同，昵称无需唯一。</string>
+    <string name="display_name_description">此名称将作为您在 Emberkeep 中的角色名称显示。与用户名不同，昵称无需唯一。</string>
     <string name="password_change_info">密码需要至少为8位字符。修改密码后，系统将自动登出您在其他设备及第三方工具中的所有会话。</string>
     <string name="confirm_new_password">确认新密码</string>
     <string name="use_on_party">在队伍中使用</string>
     <string name="save_about_me">保存个人简介</string>
-    <string name="about_me_description">添加个人简介，它将显示于 Habitica 个人资料中供其他玩家查看。</string>
+    <string name="about_me_description">添加个人简介，它将显示于 Emberkeep 个人资料中供其他玩家查看。</string>
     <string name="api_token_title">API 令牌</string>
     <string name="api_token_is_password">你的API令牌功能相当于密码</string>
     <string name="api_token_reset_title">如您需要新的API令牌</string>
     <string name="api_token_is_password_info">切勿公开分享此令牌。 他人可能要求您提供用户ID，但绝对不可在 GitHub 等公开平台发布API令牌。</string>
     <string name="copy_token">复制令牌</string>
     <string name="save_photo_url">保存照片链接</string>
-    <string name="photo_url_description">您可在 Habitica 个人资料中添加图片链接，向其他玩家展示您的专属形象。</string>
+    <string name="photo_url_description">您可在 Emberkeep 个人资料中添加图片链接，向其他玩家展示您的专属形象。</string>
     <string name="chat_empty_state_title">开始畅聊吧！</string>
-    <string name="api_token_reset_info">通过修改密码即可重置令牌。重置后需要：在所有设备重新登录Habitica、向您使用的第三方工具提供新令牌。</string>
+    <string name="api_token_reset_info">通过修改密码即可重置令牌。重置后需要：在所有设备重新登录Emberkeep、向您使用的第三方工具提供新令牌。</string>
     <string name="chat_empty_state_description">请务必保持友善并遵循社区准则。</string>
     <string name="faint_broken_gear_info">损坏的装备可在市场中重新购买</string>
     <string name="quest_rejected">拒绝了副本邀请</string>
@@ -1672,9 +1672,9 @@
     <string name="membership">参加状态</string>
     <string name="participating">参加中</string>
     <string name="not_participating_filter">未参与</string>
-    <string name="server_custom_warning">警告：您在自定义服务器上的账户独立于您的 Habitica.com 主账户。</string>
-    <string name="reset_server_confirmation">确定要将服务器重置为默认的 Habitica 服务器吗？此操作将导致应用重启。</string>
+    <string name="server_custom_warning">警告：您在自定义服务器上的账户独立于您的 Emberkeep.com 主账户。</string>
+    <string name="reset_server_confirmation">确定要将服务器重置为默认的 Emberkeep 服务器吗？此操作将导致应用重启。</string>
     <string name="rebirth_shop_description">你将立即作为一名1级战士重新开始冒险，但会保留所有的成就、物品与装备。你的任务会重置为黄色，但历史记录不会被重置。所有个人任务的连击次数也将清零。同时，你的金币、经验值、法力值及所有技能效果均会被移除。</string>
-    <string name="rebirth_enabled_description">当你感觉已征服Habitica的全部内容时，不妨使用重生之球为你的冒险注入新活力！通过在商店获取的这个特殊道具，你将重启旅程回到1级，同时保留所有任务、成就和宠物。</string>
+    <string name="rebirth_enabled_description">当你感觉已征服Emberkeep的全部内容时，不妨使用重生之球为你的冒险注入新活力！通过在商店获取的这个特殊道具，你将重启旅程回到1级，同时保留所有任务、成就和宠物。</string>
     <string name="auth_invalid_credential_type">提供的凭证类型有误。</string>
 </resources>

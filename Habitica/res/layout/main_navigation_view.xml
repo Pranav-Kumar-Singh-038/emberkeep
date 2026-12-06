@@ -101,6 +101,17 @@
             android:foreground="?selectableItemBackground"
             android:paddingTop="@dimen/spacing_small"
             android:paddingBottom="@dimen/spacing_small"/>
+        <com.habitrpg.android.habitica.ui.views.navigation.BottomNavigationItem
+            android:id="@+id/calendar_tab"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            app:title="@string/calendar"
+            app:iconDrawable="@drawable/icon_calendar"
+            app:selectedIconDrawable="@drawable/icon_calendar"
+            android:foreground="?selectableItemBackground"
+            android:paddingTop="@dimen/spacing_small"
+            android:paddingBottom="@dimen/spacing_small"/>
     </LinearLayout>
 
     <FrameLayout

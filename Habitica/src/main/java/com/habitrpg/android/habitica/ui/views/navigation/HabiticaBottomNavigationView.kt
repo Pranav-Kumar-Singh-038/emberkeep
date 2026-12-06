@@ -30,6 +30,8 @@ interface HabiticaBottomNavigationViewListener {
     )
 
     fun onAdd(taskType: TaskType)
+
+    fun onCalendarSelected()
 }
 
 class HabiticaBottomNavigationView
@@ -44,30 +46,50 @@ class HabiticaBottomNavigationView
         private var isShowingSubmenu: Boolean = false
         var selectedPosition: Int
             get() {
-                return when (activeTaskType) {
-                    TaskType.DAILY -> 1
-                    TaskType.REWARD -> 2
-                    TaskType.TODO -> 3
-                    else -> 0
+                return if (isCalendarActive) {
+                    4
+                } else {
+                    when (activeTaskType) {
+                        TaskType.DAILY -> 1
+                        TaskType.TODO -> 2
+                        TaskType.REWARD -> 3
+                        else -> 0
+                    }
                 }
             }
             set(value) {
-                activeTaskType =
-                    when (value) {
-                        1 -> TaskType.DAILY
-                        2 -> TaskType.TODO
-                        3 -> TaskType.REWARD
-                        else -> TaskType.HABIT
-                    }
+                if (value == 4) {
+                    isCalendarActive = true
+                } else {
+                    isCalendarActive = false
+                    activeTaskType =
+                        when (value) {
+                            1 -> TaskType.DAILY
+                            2 -> TaskType.TODO
+                            3 -> TaskType.REWARD
+                            else -> TaskType.HABIT
+                        }
+                }
             }
         var listener: HabiticaBottomNavigationViewListener? = null
         var activeTaskType: TaskType = TaskType.HABIT
             set(value) {
                 val wasChanged = field != value
+                val wasCalendarActive = isCalendarActive
+                field = value
+                isCalendarActive = false
+                if (wasChanged || wasCalendarActive) {
+                    updateItemSelection()
+                    listener?.onTabSelected(value, true)
+                }
+            }
+        var isCalendarActive: Boolean = false
+            set(value) {
+                val wasChanged = field != value
                 field = value
                 if (wasChanged) {
                     updateItemSelection()
-                    listener?.onTabSelected(value, true)
+                    if (value) listener?.onCalendarSelected()
                 }
             }
 
@@ -102,6 +124,7 @@ class HabiticaBottomNavigationView
             binding.dailiesTab.setOnClickListener { activeTaskType = TaskType.DAILY }
             binding.todosTab.setOnClickListener { activeTaskType = TaskType.TODO }
             binding.rewardsTab.setOnClickListener { activeTaskType = TaskType.REWARD }
+            binding.calendarTab.setOnClickListener { isCalendarActive = true }
             binding.addButton.setOnClickListener {
                 if (isShowingSubmenu) {
                     hideSubmenu()
@@ -306,9 +329,10 @@ class HabiticaBottomNavigationView
             }
 
         private fun updateItemSelection() {
-            binding.habitsTab.isActive = activeTaskType == TaskType.HABIT
-            binding.dailiesTab.isActive = activeTaskType == TaskType.DAILY
-            binding.todosTab.isActive = activeTaskType == TaskType.TODO
-            binding.rewardsTab.isActive = activeTaskType == TaskType.REWARD
+            binding.habitsTab.isActive = !isCalendarActive && activeTaskType == TaskType.HABIT
+            binding.dailiesTab.isActive = !isCalendarActive && activeTaskType == TaskType.DAILY
+            binding.todosTab.isActive = !isCalendarActive && activeTaskType == TaskType.TODO
+            binding.rewardsTab.isActive = !isCalendarActive && activeTaskType == TaskType.REWARD
+            binding.calendarTab.isActive = isCalendarActive
         }
     }
