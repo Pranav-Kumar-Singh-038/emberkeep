@@ -1,6 +1,7 @@
 package com.habitrpg.android.emberkeep.data.offline
 
 import android.content.Context
+import android.content.SharedPreferences
 import com.google.gson.Gson
 import com.habitrpg.android.emberkeep.api.GSonFactoryCreator
 import com.habitrpg.android.emberkeep.interactors.ScoreTaskLocallyInteractor
@@ -30,9 +31,15 @@ class OfflineData(
         const val USER_ID = "MOCK"
         const val API_TOKEN = "emberkeep-offline-token"
         private const val ASSET_DIR = "offline"
+        private const val PREFERENCES_NAME = "emberkeep.offline"
+        private const val KEY_LAST_DAILY_RESET = "lastDailyResetDay"
     }
 
     private val gson: Gson by lazy { GSonFactoryCreator.createGson() }
+
+    private val preferences: SharedPreferences by lazy {
+        context.getSharedPreferences(PREFERENCES_NAME, Context.MODE_PRIVATE)
+    }
 
     @Volatile
     private var lastDailyRefresh: LocalDate? = null
@@ -103,13 +110,16 @@ class OfflineData(
         }
 
     /**
-     * Recomputes which dailies are due today from their real emberkeep schedule and
-     * resets dailies completed on a previous day. Without this the imported schedules
-     * would be frozen at the export date.
+     * Recomputes which dailies are due today from their real emberkeep schedule, resets
+     * dailies completed on a previous day, and unchecks their checklist items on the
+     * first refresh of a new day. Without this the imported schedules would be frozen
+     * at the export date and checklist items would stay ticked forever.
      */
     fun refreshDailyState(force: Boolean = false) {
         val today = LocalDate.now(ZoneId.systemDefault())
         if (!force && lastDailyRefresh == today) return
+
+        val isNewDay = preferences.getLong(KEY_LAST_DAILY_RESET, Long.MIN_VALUE) != today.toEpochDay()
 
         val realm =
             try {
@@ -134,8 +144,14 @@ class OfflineData(
                     if (task.completed && completedOn != null && completedOn.isBefore(today)) {
                         task.completed = false
                     }
+                    if (isNewDay) {
+                        task.checklist?.forEach { item -> item.completed = false }
+                    }
                     task.isDue = isDailyDue(task, today, start)
                 }
+            }
+            if (isNewDay) {
+                preferences.edit().putLong(KEY_LAST_DAILY_RESET, today.toEpochDay()).apply()
             }
             lastDailyRefresh = today
         } finally {

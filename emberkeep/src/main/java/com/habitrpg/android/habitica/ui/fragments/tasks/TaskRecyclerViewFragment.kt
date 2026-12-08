@@ -52,7 +52,6 @@ import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.distinctUntilChanged
-import kotlinx.coroutines.flow.distinctUntilChangedBy
 import kotlinx.coroutines.flow.firstOrNull
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.onEach
@@ -161,11 +160,6 @@ open class TaskRecyclerViewFragment :
             scoreChecklistItem(task, item)
         }
         recyclerAdapter?.brokenTaskEvents = { showBrokenChallengeDialog(it) }
-        recyclerAdapter?.adventureGuideOpenEvents = {
-            MainNavigationController.navigate(
-                R.id.adventureGuideActivity,
-            )
-        }
 
         viewModel.ownerID.observe(viewLifecycleOwner) {
             canScoreTasks = viewModel.isPersonalBoard
@@ -353,10 +347,6 @@ open class TaskRecyclerViewFragment :
                                     ) - 1
                                 }
                         }
-                        // Factor in if adventure guide is shown.
-                        if (recyclerAdapter?.showAdventureGuide == true) {
-                            newPosition -= 1
-                        }
                         lifecycleScope.launchCatching {
                             taskRepository.updateTaskPosition(
                                 taskType,
@@ -397,16 +387,6 @@ open class TaskRecyclerViewFragment :
             },
         )
 
-        viewLifecycleOwner.lifecycleScope.launchCatching {
-            userRepository
-                .getUser()
-                .distinctUntilChangedBy { it?.hasCompletedOnboarding }
-                .onEach { recyclerAdapter?.showAdventureGuide = it?.hasCompletedOnboarding != true }
-                .takeWhile { it?.hasCompletedOnboarding != true }
-                .collect {
-                    recyclerAdapter?.user = it
-                }
-        }
         setPreferenceTaskFilters()
     }
 

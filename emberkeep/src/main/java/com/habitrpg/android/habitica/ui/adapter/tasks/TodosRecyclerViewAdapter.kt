@@ -13,20 +13,16 @@ class TodosRecyclerViewAdapter(
         parent: ViewGroup,
         viewType: Int,
     ): RecyclerView.ViewHolder =
-        if (viewType == 0) {
-            TodoViewHolder(
-                getContentView(parent),
-                { task, direction -> taskScoreEvents?.invoke(task, direction) },
-                { task, item -> checklistItemScoreEvents?.invoke(task, item) },
-                { task, view ->
-                    taskOpenEvents?.invoke(task, view)
-                },
-                { task ->
-                    brokenTaskEvents?.invoke(task)
-                },
-                viewModel,
-            )
-        } else {
-            super.onCreateViewHolder(parent, viewType)
-        }
+        TodoViewHolder(
+            getContentView(parent),
+            { task, direction -> taskScoreEvents?.invoke(task, direction) },
+            { task, item -> checklistItemScoreEvents?.invoke(task, item) },
+            { task, view ->
+                taskOpenEvents?.invoke(task, view)
+            },
+            { task ->
+                brokenTaskEvents?.invoke(task)
+            },
+            viewModel,
+        )
 }

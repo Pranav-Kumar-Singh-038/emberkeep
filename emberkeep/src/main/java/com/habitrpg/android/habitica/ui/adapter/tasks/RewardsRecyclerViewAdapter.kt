@@ -29,15 +29,12 @@ class RewardsRecyclerViewAdapter(
             field = value
             notifyDataSetChanged()
         }
-    override var showAdventureGuide: Boolean = false
     private var inAppRewards: List<ShopItem>? = null
-
     override var errorButtonEvents: ((String) -> Unit)? = null
     override var taskScoreEvents: ((Task, TaskDirection) -> Unit)? = null
     override var checklistItemScoreEvents: ((Task, ChecklistItem) -> Unit)? = null
     override var taskOpenEvents: ((Task, View) -> Unit)? = null
     override var brokenTaskEvents: ((Task) -> Unit)? = null
-    override var adventureGuideOpenEvents: ((Boolean) -> Unit)? = null
     var purchaseCardEvents: ((ShopItem) -> Unit)? = null
     var onShowPurchaseDialog: ((ShopItem, Boolean) -> Unit)? = null
     var goldGemsLeft: Int? = null

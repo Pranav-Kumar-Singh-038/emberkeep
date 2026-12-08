@@ -3,21 +3,13 @@ package com.habitrpg.android.emberkeep.ui.adapter.tasks
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
-import android.widget.ProgressBar
-import android.widget.TextView
-import androidx.core.graphics.drawable.toDrawable
 import androidx.recyclerview.widget.RecyclerView
-import com.habitrpg.android.emberkeep.R
-import com.habitrpg.android.emberkeep.databinding.AdventureGuideMenuBannerBinding
 import com.habitrpg.android.emberkeep.models.tasks.ChecklistItem
 import com.habitrpg.android.emberkeep.models.tasks.Task
 import com.habitrpg.android.emberkeep.models.user.User
 import com.habitrpg.android.emberkeep.ui.adapter.BaseRecyclerViewAdapter
 import com.habitrpg.android.emberkeep.ui.viewHolders.tasks.BaseTaskViewHolder
 import com.habitrpg.android.emberkeep.ui.viewmodels.TasksViewModel
-import com.habitrpg.android.emberkeep.ui.views.emberkeepIconsHelper
-import com.habitrpg.common.emberkeep.extensions.dpToPx
-import com.habitrpg.common.emberkeep.extensions.layoutInflater
 import com.habitrpg.shared.emberkeep.models.responses.TaskDirection
 import io.realm.OrderedRealmCollection
 
@@ -27,12 +19,6 @@ abstract class RealmBaseTasksRecyclerViewAdapter(
 ) : BaseRecyclerViewAdapter<Task, RecyclerView.ViewHolder>(),
     TaskRecyclerViewAdapter {
     private var unfilteredData: List<Task>? = null
-    override var showAdventureGuide = false
-        set(value) {
-            if (field == value) return
-            field = value
-            notifyDataSetChanged()
-        }
     override var user: User? = null
         set(value) {
             field = value
@@ -52,7 +38,6 @@ abstract class RealmBaseTasksRecyclerViewAdapter(
     override var checklistItemScoreEvents: ((Task, ChecklistItem) -> Unit)? = null
     override var taskOpenEvents: ((Task, View) -> Unit)? = null
     override var brokenTaskEvents: ((Task) -> Unit)? = null
-    override var adventureGuideOpenEvents: ((Boolean) -> Unit)? = null
 
     override fun getItemId(index: Int): Long = index.toLong()
 
@@ -60,15 +45,6 @@ abstract class RealmBaseTasksRecyclerViewAdapter(
         unfilteredData = data
         this.data = data ?: emptyList()
         filter()
-    }
-
-    override fun onCreateViewHolder(
-        parent: ViewGroup,
-        viewType: Int,
-    ): RecyclerView.ViewHolder {
-        val binding =
-            AdventureGuideMenuBannerBinding.inflate(parent.context.layoutInflater, parent, false)
-        return AdventureGuideViewHolder(binding.root)
     }
 
     override fun onBindViewHolder(
@@ -83,26 +59,7 @@ abstract class RealmBaseTasksRecyclerViewAdapter(
             holder.errorButtonClicked = {
                 errorButtonEvents?.invoke("")
             }
-        } else if (holder is AdventureGuideViewHolder) {
-            holder.itemView.setOnClickListener { adventureGuideOpenEvents?.invoke(true) }
-            user?.let { holder.update(it) }
         }
-    }
-
-    override fun getItemCount(): Int = data.size + if (showAdventureGuide) 1 else 0
-
-    override fun getItem(position: Int): Task? {
-        if (showAdventureGuide && position == 0) {
-            return null
-        } else if (showAdventureGuide) {
-            return super.getItem(position - 1)
-        }
-        return super.getItem(position)
-    }
-
-    override fun getItemViewType(position: Int): Int {
-        if (showAdventureGuide && position == 0) return 1
-        return super.getItemViewType(position)
     }
 
     internal fun getContentView(parent: ViewGroup): View = getContentView(parent, layoutResource)
@@ -123,31 +80,5 @@ abstract class RealmBaseTasksRecyclerViewAdapter(
         } else {
             data = unfilteredData
         }
-    }
-}
-
-class AdventureGuideViewHolder(
-    itemView: View,
-) : RecyclerView.ViewHolder(itemView) {
-    private var progressBar: ProgressBar = itemView.findViewById(R.id.progress_bar)
-    private var countView: TextView = itemView.findViewById(R.id.count_view)
-
-    init {
-        itemView.findViewById<TextView>(R.id.gold_textview).setCompoundDrawablesWithIntrinsicBounds(
-            emberkeepIconsHelper.imageOfGold().toDrawable(itemView.resources),
-            null,
-            null,
-            null,
-        )
-        itemView.findViewById<TextView>(R.id.gold_textview).compoundDrawablePadding =
-            4.dpToPx(itemView.context)
-    }
-
-    fun update(user: User) {
-        val achievements = user.onboardingAchievements
-        val completed = achievements.count { it.earned }
-        progressBar.max = achievements.size
-        progressBar.progress = completed
-        countView.text = "$completed / ${achievements.size}"
     }
 }

@@ -13,19 +13,15 @@ class HabitsRecyclerViewAdapter(
         parent: ViewGroup,
         viewType: Int,
     ): RecyclerView.ViewHolder =
-        if (viewType == 0) {
-            HabitViewHolder(
-                getContentView(parent),
-                { task, direction -> taskScoreEvents?.invoke(task, direction) },
-                { task, view ->
-                    taskOpenEvents?.invoke(task, view)
-                },
-                { task ->
-                    brokenTaskEvents?.invoke(task)
-                },
-                viewModel,
-            )
-        } else {
-            super.onCreateViewHolder(parent, viewType)
-        }
+        HabitViewHolder(
+            getContentView(parent),
+            { task, direction -> taskScoreEvents?.invoke(task, direction) },
+            { task, view ->
+                taskOpenEvents?.invoke(task, view)
+            },
+            { task ->
+                brokenTaskEvents?.invoke(task)
+            },
+            viewModel,
+        )
 }

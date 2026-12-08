@@ -8,7 +8,6 @@ import com.habitrpg.shared.emberkeep.models.responses.TaskDirection
 
 interface TaskRecyclerViewAdapter {
     var user: User?
-    var showAdventureGuide: Boolean
     var data: List<Task>
 
     var errorButtonEvents: ((String) -> Unit)?
@@ -32,5 +31,4 @@ interface TaskRecyclerViewAdapter {
     var checklistItemScoreEvents: ((Task, ChecklistItem) -> Unit)?
     var taskOpenEvents: ((Task, View) -> Unit)?
     var brokenTaskEvents: ((Task) -> Unit)?
-    var adventureGuideOpenEvents: ((Boolean) -> Unit)?
 }
