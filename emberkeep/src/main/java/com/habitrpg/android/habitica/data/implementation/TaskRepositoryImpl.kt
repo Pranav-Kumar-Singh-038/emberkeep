@@ -5,6 +5,7 @@ import com.habitrpg.android.emberkeep.data.TagRepository
 import com.habitrpg.android.emberkeep.data.TaskRepository
 import com.habitrpg.android.emberkeep.data.local.TaskLocalRepository
 import com.habitrpg.android.emberkeep.helpers.AppConfigManager
+import com.habitrpg.android.emberkeep.helpers.TaskSchedule
 import com.habitrpg.android.emberkeep.interactors.ScoreTaskLocallyInteractor
 import com.habitrpg.android.emberkeep.models.BaseMainObject
 import com.habitrpg.android.emberkeep.models.responses.BulkTaskScoringData
@@ -27,6 +28,7 @@ import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.withTimeoutOrNull
 import java.text.SimpleDateFormat
+import java.time.LocalDate
 import java.util.Date
 import java.util.Locale
 import java.util.UUID
@@ -236,6 +238,7 @@ class TaskRepositoryImpl(
         if (task.id == null) {
             task.id = UUID.randomUUID().toString()
         }
+        updateDailyDueState(task)
         localRepository.save(task)
 
         val savedTask =
@@ -250,6 +253,7 @@ class TaskRepositoryImpl(
             savedTask.isSaving = false
             savedTask.isCreating = false
             savedTask.hasErrored = false
+            updateDailyDueState(savedTask)
             localRepository.save(savedTask)
         } else {
             task.hasErrored = true
@@ -273,6 +277,7 @@ class TaskRepositoryImpl(
         val unmanagedTask = localRepository.getUnmanagedCopy(task)
         unmanagedTask.isSaving = true
         unmanagedTask.hasErrored = false
+        updateDailyDueState(unmanagedTask)
         localRepository.save(unmanagedTask)
         val savedTask = apiClient.updateTask(id, unmanagedTask)
         savedTask?.position = task.position
@@ -282,6 +287,7 @@ class TaskRepositoryImpl(
             savedTask.tags = task.tags
             savedTask.isSaving = false
             savedTask.hasErrored = false
+            updateDailyDueState(savedTask)
             localRepository.save(savedTask)
         } else {
             unmanagedTask.hasErrored = true
@@ -298,7 +304,14 @@ class TaskRepositoryImpl(
     }
 
     override fun saveTask(task: Task) {
+        updateDailyDueState(task)
         localRepository.save(task)
+    }
+
+    private fun updateDailyDueState(task: Task) {
+        if (task.type == TaskType.DAILY) {
+            task.isDue = TaskSchedule.isDue(task, LocalDate.now())
+        }
     }
 
     override suspend fun createTasks(newTasks: List<Task>) = apiClient.createTasks(newTasks)

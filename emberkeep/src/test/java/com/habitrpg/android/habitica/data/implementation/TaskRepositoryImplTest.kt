@@ -7,6 +7,7 @@ import com.habitrpg.android.emberkeep.data.local.TaskLocalRepository
 import com.habitrpg.android.emberkeep.models.BaseObject
 import com.habitrpg.android.emberkeep.models.Tag
 import com.habitrpg.android.emberkeep.models.tasks.ChecklistItem
+import com.habitrpg.android.emberkeep.models.tasks.Days
 import com.habitrpg.android.emberkeep.models.tasks.GroupAssignedDetails
 import com.habitrpg.android.emberkeep.models.tasks.Task
 import com.habitrpg.android.emberkeep.models.tasks.TaskGroupPlan
@@ -15,6 +16,7 @@ import com.habitrpg.android.emberkeep.models.user.Stats
 import com.habitrpg.android.emberkeep.models.user.User
 import com.habitrpg.android.emberkeep.modules.AuthenticationHandler
 import com.habitrpg.shared.emberkeep.models.responses.TaskDirectionData
+import com.habitrpg.shared.emberkeep.models.tasks.Frequency
 import com.habitrpg.shared.emberkeep.models.tasks.TaskType
 import com.habitrpg.shared.emberkeep.models.tasks.TasksOrder
 import io.kotest.assertions.nondeterministic.eventually
@@ -288,6 +290,20 @@ class TaskRepositoryImplTest :
                 verify { localRepository.save(created) }
             }
 
+            "compute the due state for a new daily starting today" {
+                val task =
+                    Task().apply {
+                        type = TaskType.DAILY
+                        frequency = Frequency.DAILY
+                        everyX = 1
+                        repeat = Days()
+                        startDate = Date()
+                    }
+                coEvery { apiClient.createTask(task) } returns task
+                repository.createTask(task, false)
+                task.isDue shouldBe true
+            }
+
             "create group tasks in their group" {
                 val task = Task().apply { group = TaskGroupPlan().apply { groupID = "group-1" } }
                 coEvery { apiClient.createGroupTask("group-1", task) } returns Task()
@@ -332,6 +348,21 @@ class TaskRepositoryImplTest :
                 updated.position shouldBe 3
                 updated.ownerID shouldBe "user-1"
                 verify { localRepository.save(updated) }
+            }
+
+            "recompute the due state when a daily's schedule changes" {
+                val task =
+                    Task().apply {
+                        id = "task-1"
+                        type = TaskType.DAILY
+                        frequency = Frequency.DAILY
+                        everyX = 1
+                        repeat = Days()
+                        startDate = Date(System.currentTimeMillis() + 24 * 60 * 60 * 1000L)
+                    }
+                coEvery { apiClient.updateTask("task-1", task) } returns task
+                repository.updateTask(task, false)
+                task.isDue shouldBe false
             }
 
             "mark the task as errored if updating failed" {
