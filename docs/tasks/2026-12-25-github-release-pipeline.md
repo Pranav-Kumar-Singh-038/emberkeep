@@ -1,8 +1,8 @@
 # 2026-12-25 — GitHub Android release pipeline
 
-**Status:** in progress
+**Status:** done
 **Owner:** opencode
-**Related commit(s):** see `git log` for this date
+**Related commit(s):** `7bb9c78e6` (pipeline), `a33c589ea` (Temurin JDK fix); later docs-only commits rebuild the rolling release
 
 ## Goal
 
@@ -30,7 +30,13 @@ Build and publish a signed `ProdRelease` APK automatically from GitHub Actions: 
 
 ## Verification
 
-- Pending first workflow run and download-link verification.
+- Local release build: `./gradlew :emberkeep:assembleProdRelease -PdisablePreDex --no-daemon --offline -x uploadCrashlyticsMappingFileProdRelease` — `BUILD SUCCESSFUL`; test-signed APK verified with `apksigner` and `aapt2` (`com.emberkeep.app`, version `4.11.3` / `29910`).
+- First workflow run `51807742093` failed at `actions/setup-java@v6` because it no longer supports `distribution: adopt`; changed the release workflow to `temurin` in `a33c589ea`.
+- Workflow run [`51807866130`](https://github.com/Pranav-Kumar-Singh-038/emberkeep/actions/runs/51807866130) on `a33c589ea` succeeded (all steps green; build step `BUILD SUCCESSFUL in 9m 38s`).
+- GitHub Release `latest` exists as `Latest Build` (not draft, not prerelease), tag `latest` moved to `a33c589eaa7927364d171084243d09dc35e833e3`, asset `emberkeep.apk` = 50,467,832 bytes, SHA-256 `fbfbe4f964e38a10cd672e7d32cd96115117c243e6ab893173002e7d571807f6`; release notes include version, commit, run link, and checksum.
+- README link `https://github.com/Pranav-Kumar-Singh-038/emberkeep/releases/latest/download/emberkeep.apk` resolves `302 → 302 → 200` (`application/vnd.android.package-archive`) and downloads the same 50,467,832-byte APK with matching SHA-256.
+- Downloaded APK verified with `apksigner`: v2 signature valid, signer `CN=Emberkeep, OU=Mobile, O=Emberkeep, C=IN`, RSA 4096, certificate SHA-256 `bcf72137b45b924866b2f514b39fa218b967a3e691933bf80822a9192fb3aaad` (matches the generated release keystore). `aapt2 dump badging`: package `com.emberkeep.app`, versionName `4.11.3`, versionCode `29910`, launchable activity `com.habitrpg.android.emberkeep.ui.activities.MainActivity`.
+- GitHub secrets configured: `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`. Local keystore and credentials backup: `~/.config/emberkeep/signing/` (mode `600`, outside the repo).
 
 ## Follow-ups
 

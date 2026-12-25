@@ -160,7 +160,7 @@ gh secret set ANDROID_KEY_ALIAS --repo Pranav-Kumar-Singh-038/emberkeep
 gh secret set ANDROID_KEY_PASSWORD --repo Pranav-Kumar-Singh-038/emberkeep
 ```
 
-The workflow fails early with a list of missing secrets if any are absent. Never commit a keystore, `*.jks`, or `signingrelease.properties`. Release builds are signed with the CI key, which differs from a local debug key; moving from a debug-signed install to the CI release APK requires one uninstall (which wipes app data), and all later CI updates must keep using the same keystore.
+The workflow fails early with a list of missing secrets if any are absent. Never commit a keystore, `*.jks`, or `signingrelease.properties`. Release builds are signed with the CI key, which differs from a local debug key; moving from a debug-signed install to the CI release APK requires one uninstall (which wipes app data), and all later CI updates must keep using the same keystore. Current release certificate SHA-256: `BC:F7:21:37:B4:5B:92:48:66:B2:F5:14:B3:9F:A2:18:B9:67:A3:E6:91:93:3B:F8:08:22:A9:19:2F:B3:AA:AD` (DN `CN=Emberkeep, OU=Mobile, O=Emberkeep, C=IN`, RSA 4096).
 
 ## Git hygiene before committing
 
