@@ -27,5 +27,8 @@
 -dontwarn com.caverock.androidsvg.SVGParseException
 -dontwarn pl.droidsonroids.gif.GifDrawable
 -dontwarn java.lang.invoke.StringConcatFactory
+# Markwon's optional network image handler references OkHttp, which the app module provides.
+-dontwarn okhttp3.Call$Factory
+-dontwarn okhttp3.OkHttpClient
 -keep class com.habitrpg.common.emberkeep.** { *; }
 -keep class com.habitrpg.shared.emberkeep.** { *; }

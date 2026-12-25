@@ -1,0 +1,178 @@
+name: Android Release
+
+on:
+  push:
+    branches:
+      - '**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build signed release APK
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v6
+        with:
+          java-version: '21'
+          distribution: 'adopt'
+          cache: gradle
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v6
+        with:
+          cache-read-only: ${{ github.ref != 'refs/heads/main' }}
+
+      - name: Prepare build configuration
+        run: ./.github/prepare-workflow
+
+      - name: Configure release signing
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          missing=()
+          for name in ANDROID_KEYSTORE_BASE64 ANDROID_KEYSTORE_PASSWORD ANDROID_KEY_ALIAS ANDROID_KEY_PASSWORD; do
+            if [ -z "${!name:-}" ]; then
+              missing+=("$name")
+            fi
+          done
+          if [ "${#missing[@]}" -gt 0 ]; then
+            echo "::error::Missing required repository secrets: ${missing[*]}"
+            echo "Add them under Settings > Secrets and variables > Actions. See docs/RUNBOOK.md."
+            exit 1
+          fi
+
+          KEYSTORE_PATH="$RUNNER_TEMP/emberkeep-release.keystore"
+          umask 077
+          printf '%s' "$ANDROID_KEYSTORE_BASE64" | base64 --decode > "$KEYSTORE_PATH"
+          if [ ! -s "$KEYSTORE_PATH" ]; then
+            echo "::error::Decoded keystore is empty; check ANDROID_KEYSTORE_BASE64"
+            exit 1
+          fi
+
+          KEYSTORE_PATH="$KEYSTORE_PATH" python3 - <<'PY'
+          import os
+
+
+          def escape_property(value: str) -> str:
+              return (
+                  value.replace("\\", "\\\\")
+                  .replace("\n", "\\n")
+                  .replace("\r", "\\r")
+                  .replace("\t", "\\t")
+              )
+
+
+          entries = {
+              "STORE_FILE": os.environ["KEYSTORE_PATH"],
+              "STORE_PASSWORD": os.environ["ANDROID_KEYSTORE_PASSWORD"],
+              "KEY_ALIAS": os.environ["ANDROID_KEY_ALIAS"],
+              "KEY_PASSWORD": os.environ["ANDROID_KEY_PASSWORD"],
+          }
+          with open("signingrelease.properties", "w", encoding="utf-8") as handle:
+              for key, value in entries.items():
+                  handle.write(f"{key}={escape_property(value)}\n")
+          PY
+          echo "Release signing configuration is ready."
+
+      - name: Build signed ProdRelease APK
+        # Crashlytics mapping upload is disabled for this offline fork; without -x it fails
+        # the build because the placeholder Firebase project rejects the upload.
+        run: >-
+          ./gradlew :emberkeep:assembleProdRelease -PdisablePreDex --no-daemon --stacktrace
+          -x uploadCrashlyticsMappingFileProdRelease
+
+      - name: Verify and stage APK
+        run: |
+          set -euo pipefail
+          release_dir="emberkeep/build/outputs/apk/prod/release"
+          apk="$(find "$release_dir" -maxdepth 1 -type f -name '*-release.apk' ! -name '*unsigned*' -print -quit)"
+          if [ -z "$apk" ]; then
+            echo "::error::No signed release APK found in $release_dir"
+            ls -la "$release_dir" || true
+            exit 1
+          fi
+
+          mkdir -p dist
+          cp "$apk" dist/emberkeep.apk
+
+          sdk_root="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-}}"
+          if [ -z "$sdk_root" ]; then
+            echo "::error::ANDROID_SDK_ROOT / ANDROID_HOME is not set"
+            exit 1
+          fi
+          apksigner="$(find "$sdk_root/build-tools" -type f -name apksigner | sort -V | tail -n 1)"
+          if [ -z "$apksigner" ]; then
+            echo "::error::apksigner not found under $sdk_root/build-tools"
+            exit 1
+          fi
+          "$apksigner" verify --verbose dist/emberkeep.apk
+
+          ls -lh dist/emberkeep.apk
+          echo "APK_SHA256=$(sha256sum dist/emberkeep.apk | cut -d ' ' -f1)" >> "$GITHUB_ENV"
+
+      - name: Upload workflow artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: emberkeep-prod-release
+          path: dist/emberkeep.apk
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Publish rolling latest release
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+
+          version_name="$(sed -n 's/^NAME=//p' version.properties)"
+          version_code="$(sed -n 's/^CODE=//p' version.properties)"
+          short_sha="${GITHUB_SHA:0:7}"
+          built_at="$(date -u +'%Y-%m-%d %H:%M UTC')"
+          run_url="${GITHUB_SERVER_URL}/${GH_REPO}/actions/runs/${GITHUB_RUN_ID}"
+          commit_url="https://github.com/${GH_REPO}/commit/${GITHUB_SHA}"
+          download_url="https://github.com/${GH_REPO}/releases/latest/download/emberkeep.apk"
+
+          {
+            printf 'Automated Emberkeep release build from `main`.\n\n'
+            printf -- '- **Version:** %s (build %s)\n' "$version_name" "$version_code"
+            printf -- '- **Package:** `com.emberkeep.app`\n'
+            printf -- '- **Commit:** [`%s`](%s)\n' "$short_sha" "$commit_url"
+            printf -- '- **Built:** %s\n' "$built_at"
+            printf -- '- **Workflow run:** [#%s](%s)\n' "$GITHUB_RUN_ID" "$run_url"
+            printf -- '- **APK SHA-256:** `%s`\n' "$APK_SHA256"
+            printf -- '- **Signing:** release keystore from repository secrets\n\n'
+            printf 'Download: [emberkeep.apk](%s)\n\n' "$download_url"
+            printf 'This release is rebuilt in place on every push to `main`.\n'
+          } > dist/release-notes.md
+
+          if gh release view latest >/dev/null 2>&1; then
+            gh release upload latest "dist/emberkeep.apk#Emberkeep APK" --clobber
+            gh release edit latest --title "Latest Build" --notes-file dist/release-notes.md --latest
+            gh api --method PATCH "repos/${GH_REPO}/git/refs/tags/latest" \
+              -f sha="${GITHUB_SHA}" -F force=true >/dev/null
+          else
+            gh release create latest "dist/emberkeep.apk#Emberkeep APK" \
+              --target "${GITHUB_SHA}" \
+              --title "Latest Build" \
+              --notes-file dist/release-notes.md \
+              --latest
+          fi
+
+          echo "Published ${download_url}"

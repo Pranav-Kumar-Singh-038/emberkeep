@@ -129,6 +129,39 @@ Rename-related tests (`MarkdownProcessingTest`, `TaskRepositoryImplTest`, `Subsc
 | `Unresolved reference 'usingemberkeepWrapper'` | View-binding camelCase is wrong | Use the generated name, e.g. `usingEmberkeepWrapper`. |
 | `Unresolved reference 'SUBSCRIPTION_...'` | Property name shadows enum class name | Give the property a distinct name (e.g. `emberkeepProductPlan`). |
 
+## GitHub release builds
+
+`.github/workflows/android-release.yml` runs on every branch push and on manual dispatch:
+
+1. Decodes the release keystore from repository secrets and writes the ignored root `signingrelease.properties` file (`STORE_FILE` points into `$RUNNER_TEMP`).
+2. Runs `./gradlew :emberkeep:assembleProdRelease -PdisablePreDex --no-daemon --stacktrace -x uploadCrashlyticsMappingFileProdRelease` (the Crashlytics mapping upload is skipped because the offline fork's placeholder Firebase project rejects it).
+3. Verifies the signed `ProdRelease` APK with `apksigner`, stages it as `emberkeep.apk`, and uploads it as the `emberkeep-prod-release` workflow artifact.
+4. On `main` only, publishes a single rolling GitHub Release at tag `latest`, titled `Latest Build`, and replaces its `emberkeep.apk` asset. The release tag is moved to the pushed commit and the release notes record the version, commit, run link and APK SHA-256.
+
+The README download link is static and resolves through GitHub's latest-release redirect:
+
+`https://github.com/Pranav-Kumar-Singh-038/emberkeep/releases/latest/download/emberkeep.apk`
+
+Required repository secrets (`Settings → Secrets and variables → Actions`):
+
+| Secret | Value |
+| --- | --- |
+| `ANDROID_KEYSTORE_BASE64` | Base64 of the release keystore, e.g. `base64 -w0 emberkeep-release.keystore` |
+| `ANDROID_KEYSTORE_PASSWORD` | Keystore (store) password |
+| `ANDROID_KEY_ALIAS` | Key alias inside the keystore |
+| `ANDROID_KEY_PASSWORD` | Key password |
+
+Example setup (keep the keystore file outside the repository and back it up securely — losing it prevents upgrading an installed build without uninstalling and losing Realm data):
+
+```sh
+gh secret set ANDROID_KEYSTORE_BASE64 --repo Pranav-Kumar-Singh-038/emberkeep < <(base64 -w0 /path/to/emberkeep-release.keystore)
+gh secret set ANDROID_KEYSTORE_PASSWORD --repo Pranav-Kumar-Singh-038/emberkeep
+gh secret set ANDROID_KEY_ALIAS --repo Pranav-Kumar-Singh-038/emberkeep
+gh secret set ANDROID_KEY_PASSWORD --repo Pranav-Kumar-Singh-038/emberkeep
+```
+
+The workflow fails early with a list of missing secrets if any are absent. Never commit a keystore, `*.jks`, or `signingrelease.properties`. Release builds are signed with the CI key, which differs from a local debug key; moving from a debug-signed install to the CI release APK requires one uninstall (which wipes app data), and all later CI updates must keep using the same keystore.
+
 ## Git hygiene before committing
 
 - `git status` must not include `emberkeep-old/`, local properties/resources, google-services files, APKs, or `/tmp` backups.

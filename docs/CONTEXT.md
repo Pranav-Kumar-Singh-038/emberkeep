@@ -70,6 +70,13 @@ Failure mode fixed on 2026-12-06: `updateTask`/`createTask` set `isSaving = true
 - UI: PIN login + 5 mobile-style tabs (Habits, Dailies, To-do's, Rewards, Calendar), Create Task sheet, default Dailies **Due today** filter, default To-do's **Active** filter (hides completed), checklist subtasks visible under cards (expanded by default, collapsible, interactive), and mobile palette/task tones from the Android colour resources. Polls `/api/state` every 3 s while visible.
 - See `DECISIONS.md` D11 for the non-negotiable constraints (opt-in/offline-only, no external network calls or new HTTP dependencies, default filters, palette alignment, verification expectations).
 
+## CI and releases
+
+- `.github/workflows/android.yml` is the existing CI workflow (debug assemble + unit-test coverage jobs). The `:emberkeep:testProdDebugUnitTest` failures documented in `RUNBOOK.md` are pre-existing, so treat that workflow as informational until those tests are fixed.
+- `.github/workflows/android-release.yml` builds a release-signed `ProdRelease` APK on every branch push (and manual dispatch). Every push uploads the `emberkeep-prod-release` workflow artifact; only `main` updates the rolling GitHub Release tagged `latest` (title `Latest Build`, asset `emberkeep.apk`). Branch builds do not publish.
+- Signing comes from four repository secrets (`ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`); the workflow writes the ignored `signingrelease.properties` at runtime. Setup and caveats live in `RUNBOOK.md`.
+- The README download link is `https://github.com/Pranav-Kumar-Singh-038/emberkeep/releases/latest/download/emberkeep.apk`; it relies on the rolling release being marked Latest and the asset keeping the exact name `emberkeep.apk`.
+
 ## Testing conventions
 
 - Prefer a clean build: `./gradlew :emberkeep:assembleProdDebug --offline --no-daemon`.

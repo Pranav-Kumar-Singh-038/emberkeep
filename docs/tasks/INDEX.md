@@ -4,6 +4,7 @@ Newest first. One line per task record; open the file for detail.
 
 | Date | Task | Status | Summary |
 | --- | --- | --- | --- |
+| 2026-12-25 | [GitHub Android release pipeline](2026-12-25-github-release-pipeline.md) | in progress | Per-push signed `ProdRelease` build workflow, rolling `latest` GitHub Release with APK on `main` only, and README download link. |
 | 2026-12-25 | [Optional local web UI on port 5100](2026-12-25-local-web-ui.md) | done | Opt-in embedded HTTP server + foreground service + PIN-protected 5-tab mobile-style web UI with calendar, task creation, interactive subtasks, To-do active/completed filter, and Android matching palette synced through Realm. |
 | 2026-12-22 | [New dailies starting today appear in today's dailies](2026-12-22-new-daily-due-today.md) | done | Recompute `isDue` when a daily is created or updated so it shows immediately in the Due view. |
 | 2026-12-08 | [Daily checklist reset + banner removal](2026-12-08-daily-checklist-reset-and-banner-removal.md) | done | Reset daily subtasks on a new day; removed the Starting Objectives task-list banner. |
