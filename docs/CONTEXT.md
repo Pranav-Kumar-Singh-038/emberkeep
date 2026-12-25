@@ -61,6 +61,15 @@ Failure mode fixed on 2026-12-06: `updateTask`/`createTask` set `isSaving = true
 - Bottom navigation is `emberkeep/.../ui/views/navigation/HabiticaBottomNavigationView.kt` (class name retained from the rename).
 - Theme/colors live under `emberkeep/res/values`, with additional resource overlays per flavor/source set.
 
+## Optional local web UI
+
+- Files: `emberkeep/.../web/WebDtos.kt`, `WebTaskStore.kt`, `EmberkeepWebServer.kt`, `EmberkeepWebService.kt`, `WebUiPreferences.kt`; single-page asset `emberkeep/src/main/assets/web/index.html`; Settings toggle/summary/copy-PIN in `PreferencesFragment.kt` and `res/xml/preferences_fragment.xml`; manifest permissions/service; autostart in `MainActivity.kt`.
+- Disabled by default (`web_ui_enabled`), enabled from Settings with a generated six-digit PIN. Serves on port `5100` over `0.0.0.0` via a raw `ServerSocket`; reachable from laptop via `adb forward tcp:5100 tcp:5100` and, with `ACCESS_LOCAL_NETWORK` on API 37+, the USB-tethering address shown in Settings. Notification shows reachable URL and has a Stop action.
+- API auth: `/api/*` requires `X-Emberkeep-Token: <pin>` or `Authorization: Bearer <pin>`. Routes: `GET /`, `GET /api/state`, `POST /api/tasks`, `POST /api/tasks/{id}/score`, `POST /api/tasks/{id}/checklist/{itemId}`.
+- Data flow: `WebTaskStore` uses short-lived Realm instances per operation against the same local DB as Android; scoring shares offline logic and intentionally keeps existing quirks. Checklist toggle only updates the item's `completed` flag. Web DTOs carry schedule fields so the Calendar tab can mirror `TaskSchedule.isDue`.
+- UI: PIN login + 5 mobile-style tabs (Habits, Dailies, To-do's, Rewards, Calendar), Create Task sheet, default Dailies **Due today** filter, default To-do's **Active** filter (hides completed), checklist subtasks visible under cards (expanded by default, collapsible, interactive), and mobile palette/task tones from the Android colour resources. Polls `/api/state` every 3 s while visible.
+- See `DECISIONS.md` D11 for the non-negotiable constraints (opt-in/offline-only, no external network calls or new HTTP dependencies, default filters, palette alignment, verification expectations).
+
 ## Testing conventions
 
 - Prefer a clean build: `./gradlew :emberkeep:assembleProdDebug --offline --no-daemon`.

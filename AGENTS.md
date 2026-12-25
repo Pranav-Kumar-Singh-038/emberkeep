@@ -46,11 +46,12 @@ If Gradle complains about a missing `emberkeep-flavor.json`, a module's flavor f
 4. **Keep `applicationId = com.emberkeep.app`.** Changing it creates a different app and orphans the existing install/data.
 5. **Do not rename the `com.habitrpg.*` package prefix.** It is deliberately retained for tooling and Realm compatibility.
 6. Verify a build with `:emberkeep:assembleProdDebug` before claiming it works. Do not rely on IDE-only or partial compilation.
+7. **Keep the optional local web UI opt-in and offline-only.** It uses a raw `ServerSocket` on port 5100 with PIN auth, no external network calls, and no new HTTP dependencies; follow the mobile palette and filter defaults documented in `docs/DECISIONS.md` D11 and `docs/CONTEXT.md`.
 
 ## Where to look next
 
-- Architecture, data flow, and module notes: `docs/CONTEXT.md`
-- Why the rename looks the way it does: `docs/DECISIONS.md`
+- Architecture, data flow, and module notes: `docs/CONTEXT.md` (including the optional local web UI)
+- Why the rename looks the way it does and web UI constraints: `docs/DECISIONS.md` (see D11 for the local web UI)
 - Build/install/backup/recovery procedures: `docs/RUNBOOK.md`
 - Current and past work records: `docs/tasks/INDEX.md`
 

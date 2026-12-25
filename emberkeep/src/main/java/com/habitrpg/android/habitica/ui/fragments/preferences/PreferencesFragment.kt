@@ -1,9 +1,17 @@
 package com.habitrpg.android.emberkeep.ui.fragments.preferences
 
+import android.Manifest
+import android.content.ClipData
+import android.content.ClipboardManager
+import android.content.Context
 import android.content.Intent
 import android.content.SharedPreferences
+import android.content.pm.PackageManager
+import android.os.Build
 import android.os.Bundle
 import android.view.View
+import android.widget.Toast
+import androidx.core.content.ContextCompat
 import androidx.appcompat.app.AppCompatDelegate
 import androidx.core.content.edit
 import androidx.core.os.LocaleListCompat
@@ -23,6 +31,8 @@ import com.habitrpg.android.emberkeep.ui.activities.PrefsActivity
 import com.habitrpg.android.emberkeep.ui.views.emberkeepSnackbar
 import com.habitrpg.android.emberkeep.ui.views.SnackbarActivity
 import com.habitrpg.android.emberkeep.ui.views.dialogs.emberkeepAlertDialog
+import com.habitrpg.android.emberkeep.web.EmberkeepWebService
+import com.habitrpg.android.emberkeep.web.WebUiPreferences
 import com.habitrpg.android.emberkeep.widget.glance.work.WidgetRefreshWorker
 import com.habitrpg.common.emberkeep.helpers.LanguageHelper
 import com.habitrpg.common.emberkeep.helpers.launchCatching
@@ -82,6 +92,38 @@ class PreferencesFragment :
         } else {
             taskDisplayPreference?.isVisible = false
         }
+
+        updateWebUiPreferences()
+    }
+
+    private fun updateWebUiPreferences() {
+        val context = context ?: return
+        val enabled = preferenceManager.sharedPreferences?.getBoolean(WebUiPreferences.KEY_ENABLED, false) == true
+        val pinPreference = findPreference<Preference>("web_ui_pin")
+        pinPreference?.isVisible = enabled
+        if (enabled) {
+            val pin = WebUiPreferences.getOrCreatePin(context)
+            val addresses = WebUiPreferences.addresses()
+            val addressText =
+                if (addresses.isEmpty()) {
+                    context.getString(R.string.web_ui_pin_fallback_url)
+                } else {
+                    addresses.joinToString("  ·  ")
+                }
+            var summary = context.getString(R.string.web_ui_pin_summary, addressText, pin)
+            if (!WebUiPreferences.hasLocalNetworkPermission(context)) {
+                summary += " " + context.getString(R.string.web_ui_permission_short)
+            }
+            pinPreference?.summary = summary
+        }
+    }
+
+    private fun copyWebUiPin() {
+        val context = context ?: return
+        val pin = WebUiPreferences.getOrCreatePin(context)
+        val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager
+        clipboard?.setPrimaryClip(ClipData.newPlainText("Emberkeep web UI PIN", pin))
+        Toast.makeText(context, R.string.web_ui_pin_copied, Toast.LENGTH_SHORT).show()
     }
 
     private fun updatePreferenceEnabledView(preference: Preference) {
@@ -121,6 +163,11 @@ class PreferencesFragment :
                         reloadContent(true)
                     }
                 }
+            }
+
+            "web_ui_pin" -> {
+                copyWebUiPin()
+                return true
             }
         }
         return super.onPreferenceTreeClick(preference)
@@ -227,6 +274,53 @@ class PreferencesFragment :
                 val preference = findPreference<ListPreference>(key)
                 preference?.summary = preference.entry ?: "Habits"
             }
+
+            "web_ui_enabled" -> {
+                val enabled = sharedPreferences.getBoolean(key, false)
+                val context = context ?: return
+                if (enabled) {
+                    WebUiPreferences.getOrCreatePin(context)
+                    val missingPermissions = mutableListOf<String>()
+                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+                        ContextCompat.checkSelfPermission(
+                            context,
+                            Manifest.permission.POST_NOTIFICATIONS,
+                        ) != PackageManager.PERMISSION_GRANTED
+                    ) {
+                        missingPermissions.add(Manifest.permission.POST_NOTIFICATIONS)
+                    }
+                    if (Build.VERSION.SDK_INT >= 37 &&
+                        ContextCompat.checkSelfPermission(
+                            context,
+                            Manifest.permission.ACCESS_LOCAL_NETWORK,
+                        ) != PackageManager.PERMISSION_GRANTED
+                    ) {
+                        missingPermissions.add(Manifest.permission.ACCESS_LOCAL_NETWORK)
+                    }
+                    if (missingPermissions.isNotEmpty()) {
+                        requestPermissions(missingPermissions.toTypedArray(), 9001)
+                    }
+                    EmberkeepWebService.start(context)
+                } else {
+                    EmberkeepWebService.stop(context)
+                }
+                updateWebUiPreferences()
+            }
+        }
+    }
+
+    override fun onRequestPermissionsResult(
+        requestCode: Int,
+        permissions: Array<out String>,
+        grantResults: IntArray,
+    ) {
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+        if (requestCode != 9001) return
+        val context = context ?: return
+        updateWebUiPreferences()
+        if (WebUiPreferences.isEnabled(context)) {
+            // Refresh the foreground notification with the granted address/permission state.
+            EmberkeepWebService.start(context)
         }
     }
 

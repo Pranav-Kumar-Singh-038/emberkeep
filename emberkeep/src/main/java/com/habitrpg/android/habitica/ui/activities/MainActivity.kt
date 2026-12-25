@@ -294,6 +294,7 @@ open class MainActivity :
         }
 
         applyLaunchCredentials()
+        com.habitrpg.android.emberkeep.web.EmberkeepWebService.startIfEnabled(this)
 
         val preferences = PreferenceManager.getDefaultSharedPreferences(this)
         val step = preferences.getInt("last_onboarding_step", 0)

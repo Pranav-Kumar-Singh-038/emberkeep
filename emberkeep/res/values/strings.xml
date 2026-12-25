@@ -1724,4 +1724,21 @@
     <string name="calendar_today">Today</string>
     <string name="calendar_no_tasks">No tasks scheduled for this day</string>
     <string name="calendar_tasks_on">Tasks on %1$s</string>
+
+    <!-- Local web UI -->
+    <string name="web_ui_category">Web UI</string>
+    <string name="web_ui_enabled_title">Local web UI</string>
+    <string name="web_ui_enabled_summary">View and tick tasks from your computer on port 5100 (USB tethering or adb forward)</string>
+    <string name="web_ui_pin_title">Web UI access</string>
+    <string name="web_ui_pin_fallback_url">http://&lt;phone-ip&gt;:5100</string>
+    <string name="web_ui_pin_summary">%1$s — PIN %2$s (tap to copy PIN)</string>
+    <string name="web_ui_pin_copied">Web UI PIN copied</string>
+    <string name="web_ui_localhost_text">localhost:%1$d via adb forward</string>
+    <string name="web_ui_permission_short">Needs Nearby devices permission for USB tethering.</string>
+    <string name="web_ui_notification_channel">Emberkeep web UI</string>
+    <string name="web_ui_notification_channel_description">Keeps the local web UI server running</string>
+    <string name="web_ui_notification_title">Emberkeep web UI is running</string>
+    <string name="web_ui_notification_stop">Stop</string>
+    <string name="web_ui_starting">Starting local server…</string>
+    <string name="web_ui_start_failed">Could not start on port %1$d</string>
 </resources>

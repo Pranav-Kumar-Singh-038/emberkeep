@@ -6,8 +6,15 @@
     android:installLocation="auto" >
 
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-    <!-- Emberkeep is fully offline: strip INTERNET even if a dependency declares it. -->
-    <uses-permission android:name="android.permission.INTERNET" tools:node="remove" />
+    <!--
+      Emberkeep has no external backend, but Android requires INTERNET to open a listening
+      socket for the optional local-only web UI (USB tethering / adb forward on port 5100).
+    -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Android 17+ requires this runtime permission for local-network traffic (USB tethering). -->
+    <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
     <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
     <uses-permission android:name="android.permission.VIBRATE" />
     <uses-permission android:name="com.android.vending.BILLING" tools:node="remove" />
@@ -188,6 +195,15 @@
         </activity>
         <activity android:name=".ui.activities.MaintenanceActivity"
                   android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+        <service
+            android:name=".web.EmberkeepWebService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Local offline web UI server for tasks on port 5100" />
+        </service>
+
         <receiver android:name=".receivers.NotificationPublisher" />
 
         <receiver android:name=".receivers.TaskReceiver" android:enabled="true" android:exported="true">

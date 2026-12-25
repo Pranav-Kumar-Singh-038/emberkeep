@@ -79,6 +79,21 @@
     </PreferenceCategory>
 
     <PreferenceCategory
+        android:title="@string/web_ui_category"
+        android:layout="@layout/preference_category">
+        <CheckBoxPreference
+            android:key="web_ui_enabled"
+            android:defaultValue="false"
+            android:title="@string/web_ui_enabled_title"
+            android:summary="@string/web_ui_enabled_summary"
+            android:layout="@layout/preference_child_summary" />
+        <Preference
+            android:key="web_ui_pin"
+            android:title="@string/web_ui_pin_title"
+            android:layout="@layout/preference_child_summary" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:title="@string/maintenance"
         android:layout="@layout/preference_category">
         <Preference
