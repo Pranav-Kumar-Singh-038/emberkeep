@@ -44,6 +44,7 @@ import com.habitrpg.android.emberkeep.data.SocialRepository
 import com.habitrpg.android.emberkeep.data.TagRepository
 import com.habitrpg.android.emberkeep.data.TaskRepository
 import com.habitrpg.android.emberkeep.databinding.ActivityTaskFormBinding
+import com.habitrpg.android.emberkeep.extensions.DateUtils
 import com.habitrpg.android.emberkeep.extensions.OnChangeTextWatcher
 import com.habitrpg.android.emberkeep.extensions.addCancelButton
 import com.habitrpg.android.emberkeep.extensions.openBrowserLink
@@ -340,6 +341,9 @@ class TaskFormActivity : BaseActivity() {
                             },
                         ),
                     )
+                if (taskType == TaskType.DAILY) {
+                    binding.taskSchedulingControls.startDate = DateUtils.startOfDay()
+                }
                 initialTaskInstance = configureTask(Task())
             }
         }
@@ -677,7 +681,8 @@ class TaskFormActivity : BaseActivity() {
             }
 
             TaskType.DAILY -> {
-                binding.taskSchedulingControls.startDate = task.startDate ?: Date()
+                binding.taskSchedulingControls.startDate =
+                    task.startDate ?: DateUtils.startOfDay()
                 binding.taskSchedulingControls.everyX = task.everyX ?: 1
                 task.repeat?.let { binding.taskSchedulingControls.weeklyRepeat = it }
                 binding.taskSchedulingControls.daysOfMonth = task.getDaysOfMonth()

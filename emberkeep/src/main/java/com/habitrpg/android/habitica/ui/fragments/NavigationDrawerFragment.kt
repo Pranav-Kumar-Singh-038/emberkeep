@@ -23,8 +23,8 @@ import com.habitrpg.common.emberkeep.helpers.MainNavigationController
 import dagger.hilt.android.AndroidEntryPoint
 
 /**
- * Minimal navigation drawer for Emberkeep. Only the task list, About screen and settings
- * remain; inventory, social, subscription and promotional sections have been removed.
+ * Minimal navigation drawer for Emberkeep. Only the task list, stats overview, About screen
+ * and settings remain; inventory, social, subscription and promotional sections have been removed.
  */
 @AndroidEntryPoint
 class NavigationDrawerFragment : DialogFragment() {
@@ -137,6 +137,13 @@ class NavigationDrawerFragment : DialogFragment() {
             )
             items.add(
                 emberkeepDrawerItem(
+                    R.id.statsOverviewFragment,
+                    SIDEBAR_STATS,
+                    context.getString(R.string.sidebar_stats),
+                ),
+            )
+            items.add(
+                emberkeepDrawerItem(
                     R.id.aboutFragment,
                     SIDEBAR_ABOUT,
                     context.getString(R.string.about),
@@ -238,6 +245,7 @@ class NavigationDrawerFragment : DialogFragment() {
         private const val PERSISTENT_DRAWER_MIN_WIDTH_DP = 600
 
         const val SIDEBAR_TASKS = "tasks"
+        const val SIDEBAR_STATS = "stats"
         const val SIDEBAR_ABOUT = "about"
 
     }

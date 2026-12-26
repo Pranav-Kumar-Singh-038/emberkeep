@@ -153,6 +153,23 @@ class DateExtensionsTest :
                 calendar[Calendar.MILLISECOND] shouldBe 0
             }
 
+            "contains dates at the start of their local day" {
+                val calendar = Calendar.getInstance().apply {
+                    time = DateUtils.createDate(2026, Calendar.MARCH, 5)
+                    add(Calendar.HOUR_OF_DAY, 15)
+                    add(Calendar.MINUTE, 42)
+                    add(Calendar.SECOND, 18)
+                }
+                val result = Calendar.getInstance().apply { time = DateUtils.startOfDay(calendar.time) }
+                result[Calendar.YEAR] shouldBe 2026
+                result[Calendar.MONTH] shouldBe Calendar.MARCH
+                result[Calendar.DAY_OF_MONTH] shouldBe 5
+                result[Calendar.HOUR_OF_DAY] shouldBe 0
+                result[Calendar.MINUTE] shouldBe 0
+                result[Calendar.SECOND] shouldBe 0
+                result[Calendar.MILLISECOND] shouldBe 0
+            }
+
             "detect dates on the same day" {
                 val morning = DateUtils.createDate(2026, Calendar.MARCH, 5)
                 val evening = Date(morning.time + 23.hours.inWholeMilliseconds)

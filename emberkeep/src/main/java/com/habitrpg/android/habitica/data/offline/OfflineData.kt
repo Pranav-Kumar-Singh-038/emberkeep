@@ -9,6 +9,7 @@ import com.habitrpg.android.emberkeep.models.ContentResult
 import com.habitrpg.android.emberkeep.models.WorldState
 import com.habitrpg.android.emberkeep.models.tasks.Task
 import com.habitrpg.android.emberkeep.models.tasks.TaskList
+import com.habitrpg.android.emberkeep.models.user.Profile
 import com.habitrpg.android.emberkeep.models.user.User
 import com.habitrpg.shared.emberkeep.models.responses.TaskDirection
 import com.habitrpg.shared.emberkeep.models.responses.TaskDirectionData
@@ -99,6 +100,49 @@ class OfflineData(
                 .findFirst()
                 ?.let { realm.copyFromRealm(it) }
         }
+
+    /**
+     * Applies a subset of user update paths (currently profile fields) to the stored offline
+     * user so edits such as the display name survive app restarts.
+     */
+    fun updateUser(updateDictionary: Map<String, Any?>): User? {
+        val storedUser = currentUser()
+        val updatedUser = storedUser ?: user()
+        updateDictionary.forEach { (path, value) ->
+            applyProfileUpdate(updatedUser, path, value)
+        }
+        if (storedUser != null) {
+            withRealm { realm ->
+                val liveUser =
+                    realm
+                        .where(User::class.java)
+                        .equalTo("id", USER_ID)
+                        .findFirst() ?: return@withRealm null
+                realm.executeTransaction {
+                    updateDictionary.forEach { (path, value) ->
+                        applyProfileUpdate(liveUser, path, value)
+                    }
+                }
+                null
+            }
+        }
+        return updatedUser
+    }
+
+    private fun applyProfileUpdate(
+        user: User,
+        path: String,
+        value: Any?,
+    ) {
+        if (!path.startsWith("profile.")) return
+        val profile = user.profile ?: Profile().also { user.profile = it }
+        val text = value?.toString()
+        when (path) {
+            "profile.name" -> profile.name = text
+            "profile.blurb" -> profile.blurb = text
+            "profile.imageUrl" -> profile.imageUrl = text
+        }
+    }
 
     fun currentTask(id: String): Task? =
         withRealm { realm ->

@@ -84,6 +84,11 @@
         android:label="@string/stats">
     </fragment>
     <fragment
+        android:id="@+id/statsOverviewFragment"
+        android:name="com.habitrpg.android.emberkeep.ui.fragments.StatsOverviewFragment"
+        android:label="@string/sidebar_stats">
+    </fragment>
+    <fragment
         android:id="@+id/challengesOverviewFragment"
         android:name="com.habitrpg.android.emberkeep.ui.fragments.social.challenges.ChallengesOverviewFragment"
         android:label="@string/sidebar_challenges" >

@@ -21,6 +21,7 @@ import androidx.core.content.ContextCompat
 import androidx.core.view.children
 import com.habitrpg.android.emberkeep.R
 import com.habitrpg.android.emberkeep.databinding.TaskFormTaskSchedulingBinding
+import com.habitrpg.android.emberkeep.extensions.DateUtils
 import com.habitrpg.android.emberkeep.models.tasks.Days
 import com.habitrpg.android.emberkeep.ui.adapter.SimpleSpinnerAdapter
 import com.habitrpg.common.emberkeep.extensions.dpToPx
@@ -57,7 +58,7 @@ class TaskSchedulingControls
                     dueDate = null
                 }
             }
-        var startDate = Date()
+        var startDate = DateUtils.startOfDay()
             set(value) {
                 field = value
                 binding.startDateTextview.text = dateFormatter.format(value)
@@ -141,7 +142,7 @@ class TaskSchedulingControls
             binding.repeatsEverySpinner.adapter = frequencyAdapter
 
             frequency = Frequency.WEEKLY
-            startDate = Date()
+            startDate = DateUtils.startOfDay()
             everyX = 1
             weeklyRepeat = Days()
 
@@ -203,9 +204,9 @@ class TaskSchedulingControls
                     resources.getString(R.string.today),
                 ) { _, _ ->
                     if (taskType == TaskType.TODO) {
-                        dueDate = Date()
+                        dueDate = DateUtils.startOfDay()
                     } else {
-                        startDate = Date()
+                        startDate = DateUtils.startOfDay()
                     }
                 }
 

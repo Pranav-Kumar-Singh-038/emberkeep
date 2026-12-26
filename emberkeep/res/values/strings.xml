@@ -1725,6 +1725,9 @@
     <string name="calendar_no_tasks">No tasks scheduled for this day</string>
     <string name="calendar_tasks_on">Tasks on %1$s</string>
 
+    <!-- Stats overview -->
+    <string name="stats_overview_experience_value">%1$d / %2$d</string>
+
     <!-- Local web UI -->
     <string name="web_ui_category">Web UI</string>
     <string name="web_ui_enabled_title">Local web UI</string>

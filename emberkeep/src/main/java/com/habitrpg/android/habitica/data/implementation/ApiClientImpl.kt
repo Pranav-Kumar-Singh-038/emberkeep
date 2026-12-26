@@ -531,7 +531,7 @@ class ApiClientImpl(
 
     override suspend fun getContent(language: String?): ContentResult? = offlineData.content()
 
-    override suspend fun updateUser(updateDictionary: Map<String, Any?>): User? = offlineData.currentUser() ?: offlineData.user()
+    override suspend fun updateUser(updateDictionary: Map<String, Any?>): User? = offlineData.updateUser(updateDictionary)
 
     override suspend fun registrationLanguage(registrationLanguage: String): User? =
         process {

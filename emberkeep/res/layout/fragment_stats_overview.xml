@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.habitrpg.android.emberkeep.ui.views.emberkeepScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nested_scroll_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:scrollbarSize="3dp"
+    android:scrollbarThumbVertical="@color/scrollbarThumb"
+    android:scrollbars="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingTop="24dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="32dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/display_name"
+            android:textColor="?textColorSecondary"
+            android:textSize="@dimen/card_small_text" />
+
+        <TextView
+            android:id="@+id/displayName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="?textColorPrimary"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            tools:text="Emberkeep User" />
+
+        <Button
+            android:id="@+id/editDisplayNameButton"
+            style="@style/emberkeepButton.Gray"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/change_display_name" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/layout_rounded_bg_window"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/level"
+                android:textColor="?textColorSecondary"
+                android:textSize="@dimen/card_small_text" />
+
+            <TextView
+                android:id="@+id/levelValue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="?textColorPrimary"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                tools:text="Level 1" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/layout_rounded_bg_window"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/experience_points"
+                android:textColor="?textColorSecondary"
+                android:textSize="@dimen/card_small_text" />
+
+            <TextView
+                android:id="@+id/experienceValue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="?textColorPrimary"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                tools:text="0 / 20" />
+
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/experienceProgress"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:max="100"
+                android:progressBackgroundTint="@color/offset_background"
+                android:progressTint="@color/brand_400"
+                app:trackCornerRadius="4dp"
+                app:trackThickness="8dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/layout_rounded_bg_window"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/gold_capitalized"
+                android:textColor="?textColorSecondary"
+                android:textSize="@dimen/card_small_text" />
+
+            <TextView
+                android:id="@+id/goldValue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="?textColorPrimary"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                tools:text="0" />
+        </LinearLayout>
+    </LinearLayout>
+</com.habitrpg.android.emberkeep.ui.views.emberkeepScrollView>
